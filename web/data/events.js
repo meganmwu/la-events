@@ -1,5 +1,5 @@
 window.EVENTS_DATA = {
- "scrapedAt": "2026-12-06T21:34:22+00:00",
+ "scrapedAt": "2026-12-08T03:15:55+00:00",
  "categories": {
   "music": "Music",
   "nightlife": "Nightlife & Parties",
@@ -7,1989 +7,12 @@ window.EVENTS_DATA = {
   "film": "Film"
  },
  "counts": {
-  "eventbrite": 378,
-  "ohmyrockness": 293,
+  "eventbrite": 329,
+  "ohmyrockness": 285,
   "lafunevents": 5,
   "capucla": 23
  },
  "events": [
-  {
-   "source": "eventbrite",
-   "sourceLabel": "Eventbrite",
-   "org": null,
-   "title": "PopRock Winter 2026 Music Recital A",
-   "artists": [],
-   "url": "https://www.eventbrite.com/e/poprock-winter-2026-music-recital-a-tickets-2004879628940",
-   "ticketUrl": "https://www.eventbrite.com/checkout-external?eid=2004879628940",
-   "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198053826%2F273222583240%2F1%2Foriginal.png?w=640&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C940%2C470&s=6f7dff4c03c13213412373d99c478bf2",
-   "date": "2026-12-06",
-   "time": "09:45",
-   "venue": "PopRock Academy | Acting, Dance, Music Classes for Kids & Adults",
-   "address": "9657 East Las Tunas Drive, Temple City, CA 91780",
-   "isFree": false,
-   "priceText": "",
-   "category": "music",
-   "subcategory": "Concert",
-   "genres": [],
-   "description": "Join us in person for PopRock Winter 2026 Music Recital A and enjoy an evening of awesome live music!",
-   "soldOut": false,
-   "id": 1,
-   "shortDesc": "Join us in person for PopRock Winter 2026 Music Recital A and enjoy an evening of awesome live music! — via Eventbrite"
-  },
-  {
-   "source": "eventbrite",
-   "sourceLabel": "Eventbrite",
-   "org": null,
-   "title": "PopRock Winter 2026 Music Recital B",
-   "artists": [],
-   "url": "https://www.eventbrite.com/e/poprock-winter-2026-music-recital-b-tickets-2004879694135",
-   "ticketUrl": "https://www.eventbrite.com/checkout-external?eid=2004879694135",
-   "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198053826%2F273222583240%2F1%2Foriginal.png?w=640&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C940%2C470&s=6f7dff4c03c13213412373d99c478bf2",
-   "date": "2026-12-06",
-   "time": "11:00",
-   "venue": "PopRock Academy | Acting, Dance, Music Classes for Kids & Adults",
-   "address": "9657 East Las Tunas Drive, Temple City, CA 91780",
-   "isFree": false,
-   "priceText": "",
-   "category": "music",
-   "subcategory": "Concert",
-   "genres": [],
-   "description": "Join us in person for PopRock Winter 2026 Music Recital B and enjoy an evening of awesome live music!",
-   "soldOut": false,
-   "id": 2,
-   "shortDesc": "Join us in person for PopRock Winter 2026 Music Recital B and enjoy an evening of awesome live music! — via Eventbrite"
-  },
-  {
-   "source": "eventbrite",
-   "sourceLabel": "Eventbrite",
-   "org": null,
-   "title": "Lacy Park Ecstatic Dance at 11am EVERY SUNDAY",
-   "artists": [],
-   "url": "https://www.eventbrite.com/e/lacy-park-ecstatic-dance-at-11am-every-sunday-tickets-2003637816646",
-   "ticketUrl": "https://www.eventbrite.com/checkout-external?eid=2003637816646",
-   "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196148976%2F176879303285%2F1%2Foriginal.20261020-003625?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.735&fp-y=0.586&s=f737f8eb73821ca9dcfcd07cf84254a9",
-   "date": "2026-12-06",
-   "time": "11:00",
-   "venue": "Lacy Park",
-   "address": "1485 Virginia Road, San Marino, CA 91108",
-   "isFree": false,
-   "priceText": "",
-   "category": "music",
-   "subcategory": "Party",
-   "genres": [
-    "Electronic"
-   ],
-   "description": "Dance with your toes in the grass + sound bath + picnic after!",
-   "soldOut": false,
-   "id": 3,
-   "shortDesc": "Dance with your toes in the grass + sound bath + picnic after! — via Eventbrite"
-  },
-  {
-   "source": "eventbrite",
-   "sourceLabel": "Eventbrite",
-   "org": null,
-   "title": "Serj Tankian | In-Store Meet & Greet + Signed Skate Deck",
-   "artists": [],
-   "url": "https://www.eventbrite.com/e/serj-tankian-in-store-meet-greet-signed-skate-deck-tickets-2005107421273",
-   "ticketUrl": "https://www.eventbrite.com/checkout-external?eid=2005107421273",
-   "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198515344%2F168769101510%2F1%2Foriginal.20261123-074541?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.93&fp-y=0.625&s=82827b10158a42b23887d89ffc9606e1",
-   "date": "2026-12-06",
-   "time": "11:00",
-   "venue": "Kavat Cafe",
-   "address": "1638 Colorado Blvd, Eagle Rock, CA",
-   "isFree": false,
-   "priceText": "",
-   "category": "music",
-   "subcategory": null,
-   "genres": [
-    "Rock"
-   ],
-   "description": "Join us for an exclusive meet & greet and walk away with a custom skate deck personally signed by Serj.",
-   "soldOut": false,
-   "id": 4,
-   "shortDesc": "Join us for an exclusive meet & greet and walk away with a custom skate deck personally signed by Serj. — via Eventbrite"
-  },
-  {
-   "source": "eventbrite",
-   "sourceLabel": "Eventbrite",
-   "org": null,
-   "title": "California Art Club 2026 Holiday Lunch & Fundraiser",
-   "artists": [],
-   "url": "https://www.eventbrite.com/e/california-art-club-2026-holiday-lunch-fundraiser-tickets-2003311987081",
-   "ticketUrl": "https://www.eventbrite.com/checkout-external?eid=2003311987081",
-   "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F616548659%2F152828035732%2F1%2Foriginal.20231009-190017?w=640&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C131%2C900%2C450&s=0b450b7d87200784894f448ae0c6ebba",
-   "date": "2026-12-06",
-   "time": "11:30",
-   "venue": "The Valley Hunt Club",
-   "address": "520 South Orange Grove Boulevard, Pasadena, CA 91105",
-   "isFree": false,
-   "priceText": "",
-   "category": "arts",
-   "subcategory": "Dinner",
-   "genres": [],
-   "description": "The California Art Club invites you to join us for a joyous Holiday Lunch & Fundraiser at the Valley Hunt Club",
-   "soldOut": false,
-   "id": 5,
-   "shortDesc": "The California Art Club invites you to join us for a joyous Holiday Lunch & Fundraiser at the Valley Hunt Club — via Eventbrite"
-  },
-  {
-   "source": "eventbrite",
-   "sourceLabel": "Eventbrite",
-   "org": null,
-   "title": "✨ Marina V Sings Holiday Favorites in West Hollywood ✨",
-   "artists": [],
-   "url": "https://www.eventbrite.com/e/marina-v-sings-holiday-favorites-in-west-hollywood-tickets-2005027010763",
-   "ticketUrl": "https://www.eventbrite.com/checkout-external?eid=2005027010763",
-   "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198236418%2F170069241224%2F1%2Foriginal.20261118-123913?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=748dc1518294f747d435474b3980da1c",
-   "date": "2026-12-06",
-   "time": "12:00",
-   "venue": "Fiesta Hall",
-   "address": "1200 North Vista Street, West Hollywood, CA 90046",
-   "isFree": false,
-   "priceText": "",
-   "category": "music",
-   "subcategory": "Concert",
-   "genres": [],
-   "description": "Join award-winning singer Marina V for holiday favorites in English and Russian, plus songs to celebrate Hanukkah, live at Fiesta Hall.",
-   "soldOut": false,
-   "id": 6,
-   "shortDesc": "Join award-winning singer Marina V for holiday favorites in English and Russian, plus songs to celebrate… — via Eventbrite"
-  },
-  {
-   "source": "eventbrite",
-   "sourceLabel": "Eventbrite",
-   "org": null,
-   "title": "LINE DANCE BRUNCH - COWGIRL DENIM EDITION",
-   "artists": [],
-   "url": "https://www.eventbrite.com/e/line-dance-brunch-cowgirl-denim-edition-tickets-2001778012923",
-   "ticketUrl": "https://www.eventbrite.com/checkout-external?eid=2001778012923",
-   "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1183256285%2F555966543817%2F1%2Foriginal.20260428-183424?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.499&fp-y=0.604&s=0d6be4fcb979d3bf43dda3698cacc847",
-   "date": "2026-12-06",
-   "time": "12:00",
-   "venue": "Sunset RoofTop",
-   "address": "6099 Sunset Blvd, Hollywood, CA 90028",
-   "isFree": false,
-   "priceText": "",
-   "category": "music",
-   "subcategory": "Party",
-   "genres": [
-    "Hip-Hop / R&B"
-   ],
-   "description": "FIRST SUNDAYS LINE DANCE BRUNCH - DENIM EDITION",
-   "soldOut": false,
-   "id": 7,
-   "shortDesc": "FIRST SUNDAYS LINE DANCE BRUNCH - DENIM EDITION — via Eventbrite"
-  },
-  {
-   "source": "eventbrite",
-   "sourceLabel": "Eventbrite",
-   "org": null,
-   "title": "Marie's Tiki My Christmas",
-   "artists": [],
-   "url": "https://www.eventbrite.com/e/maries-tiki-my-christmas-tickets-2000315441332",
-   "ticketUrl": "https://www.eventbrite.com/checkout-external?eid=2000315441332",
-   "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198260560%2F3020119470137%2F1%2Foriginal.20261118-181032?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=77eb5973d8cc027b4c47ad65a128eb6e",
-   "date": "2026-12-06",
-   "time": "12:00",
-   "venue": "Roxanne's",
-   "address": "1115 East Wardlow Road, Long Beach, CA 90807",
-   "isFree": false,
-   "priceText": "",
-   "category": "music",
-   "subcategory": "Concert",
-   "genres": [
-    "Indie / Alt"
-   ],
-   "description": "A one-day Tiki surf Christmas session at Roxanne's. DJ sets from Jeff Hanson (\"Big Tiki Dude\") and live brands",
-   "soldOut": false,
-   "id": 8,
-   "shortDesc": "A one-day Tiki surf Christmas session at Roxanne's. DJ sets from Jeff Hanson (\"Big Tiki Dude\") and live brands — via Eventbrite"
-  },
-  {
-   "source": "eventbrite",
-   "sourceLabel": "Eventbrite",
-   "org": null,
-   "title": "Dominican Bachata 4-Week Series - Footwork",
-   "artists": [],
-   "url": "https://www.eventbrite.com/e/dominican-bachata-4-week-series-footwork-tickets-2005410510822",
-   "ticketUrl": "https://www.eventbrite.com/checkout-external?eid=2005410510822",
-   "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198628139%2F339321421781%2F1%2Foriginal.20261124-182051?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=92540f4129c061009598b94c405e608b",
-   "date": "2026-12-06",
-   "time": "13:00",
-   "venue": "7330 N Figueroa St",
-   "address": "7330 North Figueroa Street, Los Angeles, CA 90041",
-   "isFree": false,
-   "priceText": "",
-   "category": "music",
-   "subcategory": "Workshop",
-   "genres": [
-    "Latin"
-   ],
-   "description": "Come and learn how to move and groove through the roots of bachata through grounded movement and footwork",
-   "soldOut": false,
-   "id": 9,
-   "shortDesc": "Come and learn how to move and groove through the roots of bachata through grounded movement and footwork — via Eventbrite"
-  },
-  {
-   "source": "ohmyrockness",
-   "sourceLabel": "Oh My Rockness",
-   "org": null,
-   "title": "Ryan Schreiber + Fred Armisen",
-   "artists": [
-    "Ryan Schreiber",
-    "Fred Armisen"
-   ],
-   "url": "http://ohmyrockness.com/shows/482447-ryan-schreiber-fred-armisen-dynasty-typewriter",
-   "ticketUrl": "https://calendar.dynastytypewriter.com/shows/ryan-schreiber-s-weird-era-l-a-launch-event-ft-fred-armisen-06-dec#tickets",
-   "imageUrl": null,
-   "date": "2026-12-06",
-   "time": "14:00",
-   "venue": "Dynasty Typewriter",
-   "address": "2511 Wilshire Boulevard, Los Angeles, CA 90057",
-   "isFree": null,
-   "priceText": "",
-   "category": "music",
-   "subcategory": null,
-   "genres": [
-    "Indie / Alt"
-   ],
-   "description": "21+",
-   "soldOut": false,
-   "id": 10,
-   "shortDesc": "Indie / Alt show at Dynasty Typewriter · 21+ — via Oh My Rockness"
-  },
-  {
-   "source": "ohmyrockness",
-   "sourceLabel": "Oh My Rockness",
-   "org": null,
-   "title": "The Kinison + Ughh + Stalemate",
-   "artists": [
-    "The Kinison",
-    "Ughh",
-    "Stalemate"
-   ],
-   "url": "https://losangeles.ohmyrockness.com/shows/478384-the-kinison-ughh-stalemate-zebulon",
-   "ticketUrl": "https://dice.fm/event/923vqn-the-kinison-ughh-stalemate-6th-dec-zebulon-los-angeles-tickets",
-   "imageUrl": null,
-   "date": "2026-12-06",
-   "time": "14:00",
-   "venue": "Zebulon",
-   "address": "2478 N Fletcher Drive, Los Angeles, CA 90039",
-   "isFree": null,
-   "priceText": "",
-   "category": "music",
-   "subcategory": null,
-   "genres": [
-    "Indie / Alt"
-   ],
-   "description": "21+",
-   "soldOut": false,
-   "id": 11,
-   "shortDesc": "Indie / Alt show at Zebulon · 21+ — via Oh My Rockness"
-  },
-  {
-   "source": "eventbrite",
-   "sourceLabel": "Eventbrite",
-   "org": null,
-   "title": "Screenplay Awards Ceremony - SOFF 2026",
-   "artists": [],
-   "url": "https://www.eventbrite.com/e/screenplay-awards-ceremony-soff-2026-tickets-2004326102327",
-   "ticketUrl": "https://www.eventbrite.com/checkout-external?eid=2004326102327",
-   "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197210661%2F220320148396%2F1%2Foriginal.20261103-212852?w=640&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C2160%2C1080&s=7becda7f7ad6dbc0380a9b6c4bb3c73a",
-   "date": "2026-12-06",
-   "time": "14:00",
-   "venue": "LOOK Dine-In Cinemas, Glendale - Theater 9",
-   "address": "128 N Artsakh Ave Theater 9, Glendale, CA 91206",
-   "isFree": false,
-   "priceText": "",
-   "category": "film",
-   "subcategory": "Dinner",
-   "genres": [],
-   "description": "",
-   "soldOut": false,
-   "id": 12,
-   "shortDesc": "Dinner at LOOK Dine-In Cinemas, Glendale - Theater 9 — via Eventbrite"
-  },
-  {
-   "source": "eventbrite",
-   "sourceLabel": "Eventbrite",
-   "org": null,
-   "title": "Collective Chaos",
-   "artists": [],
-   "url": "https://www.eventbrite.com/e/collective-chaos-tickets-2004991896736",
-   "ticketUrl": "https://www.eventbrite.com/checkout-external?eid=2004991896736",
-   "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198215989%2F241618008073%2F1%2Foriginal.20261118-033338?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.495&fp-y=0.512&s=41307759978e579f3aa67ff6c7c902e7",
-   "date": "2026-12-06",
-   "time": "14:00",
-   "venue": "Rock Coffee House",
-   "address": "4808 Townsend Avenue, Los Angeles, CA 90041",
-   "isFree": false,
-   "priceText": "",
-   "category": "arts",
-   "subcategory": "Concert",
-   "genres": [],
-   "description": "Join us for an eclectic afternoon of original works & questionable levels of chaos. Come curious, leave inspired.",
-   "soldOut": false,
-   "id": 13,
-   "shortDesc": "Join us for an eclectic afternoon of original works & questionable levels of chaos. Come curious, leave… — via Eventbrite"
-  },
-  {
-   "source": "eventbrite",
-   "sourceLabel": "Eventbrite",
-   "org": null,
-   "title": "Homeboy Art Academy & Mike Stoller's Music Heals Vinyl Release Party",
-   "artists": [],
-   "url": "https://www.eventbrite.com/e/homeboy-art-academy-mike-stollers-music-heals-vinyl-release-party-tickets-2004153302478",
-   "ticketUrl": "https://www.eventbrite.com/checkout-external?eid=2004153302478",
-   "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197281247%2F187621313658%2F1%2Foriginal.20261104-182418?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=0db72086529caf92a7ae2f080df98561",
-   "date": "2026-12-06",
-   "time": "15:00",
-   "venue": "Audio Graph Beer Co.",
-   "address": "1203 S Olive St, Los Angeles, CA 90015",
-   "isFree": false,
-   "priceText": "",
-   "category": "music",
-   "subcategory": "Party",
-   "genres": [],
-   "description": "Join us on Sunday, December 6th for a celebration of Homeboy Art Academy and Mike Stoller's Music Heals vinyl album release party!",
-   "soldOut": false,
-   "id": 14,
-   "shortDesc": "Join us on Sunday, December 6th for a celebration of Homeboy Art Academy and Mike Stoller's Music Heals vinyl… — via Eventbrite"
-  },
-  {
-   "source": "eventbrite",
-   "sourceLabel": "Eventbrite",
-   "org": null,
-   "title": "Holiday Concert: Merry and Bright",
-   "artists": [],
-   "url": "https://www.eventbrite.com/e/holiday-concert-merry-and-bright-tickets-2003625678340",
-   "ticketUrl": "https://www.eventbrite.com/checkout-external?eid=2003625678340",
-   "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197802924%2F158225569830%2F1%2Foriginal.20261111-215835?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=694d2484fc91ba55f6a4629e6949a107",
-   "date": "2026-12-06",
-   "time": "16:00",
-   "venue": "St. Francis De Sales Church",
-   "address": "13360 Valleyheart Drive, Los Angeles, CA 91423",
-   "isFree": false,
-   "priceText": "",
-   "category": "music",
-   "subcategory": "Concert",
-   "genres": [
-    "Classical"
-   ],
-   "description": "Join us for a festive holiday program of choral masterworks, beloved carols, and seasonal favorites.",
-   "soldOut": false,
-   "id": 15,
-   "shortDesc": "Join us for a festive holiday program of choral masterworks, beloved carols, and seasonal favorites. — via Eventbrite"
-  },
-  {
-   "source": "eventbrite",
-   "sourceLabel": "Eventbrite",
-   "org": null,
-   "title": "Fried Music Presents: The Nutcracker",
-   "artists": [],
-   "url": "https://www.eventbrite.com/e/fried-music-presents-the-nutcracker-tickets-2004095778422",
-   "ticketUrl": "https://www.eventbrite.com/checkout-external?eid=2004095778422",
-   "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198111937%2F1124326727043%2F1%2Foriginal.20261116-214107?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.019&fp-y=0.138&s=ec542668389e512e9a6da61a6769fbc1",
-   "date": "2026-12-06",
-   "time": "16:00",
-   "venue": "301 W Main St",
-   "address": "301 West Main Street, Alhambra, CA 91801",
-   "isFree": false,
-   "priceText": "",
-   "category": "arts",
-   "subcategory": "Concert",
-   "genres": [],
-   "description": "Join pianist Motti Fang-Bentov and keyboardist / composer Tomer Rozen for an interactive concert of solo piano and narration for ages 4-12!",
-   "soldOut": false,
-   "id": 16,
-   "shortDesc": "Join pianist Motti Fang-Bentov and keyboardist / composer Tomer Rozen for an interactive concert of solo… — via Eventbrite"
-  },
-  {
-   "source": "eventbrite",
-   "sourceLabel": "Eventbrite",
-   "org": null,
-   "title": "Viaje: A Queer Latin Dance Social",
-   "artists": [],
-   "url": "https://www.eventbrite.com/e/viaje-a-queer-latin-dance-social-tickets-1993641502401",
-   "ticketUrl": "https://www.eventbrite.com/checkout-external?eid=1993641502401",
-   "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1188591644%2F1365136920723%2F1%2Foriginal.20260710-045330?w=640&auto=format%2Ccompress&q=75&sharp=10&s=53137e5e0211586b406a17c4039d47f5",
-   "date": "2026-12-06",
-   "time": "16:00",
-   "venue": "The Abbey Food & Bar",
-   "address": "692 North Robertson Boulevard, West Hollywood, CA 90069",
-   "isFree": false,
-   "priceText": "",
-   "category": "music",
-   "subcategory": "Party",
-   "genres": [
-    "Latin"
-   ],
-   "description": "Aviation-themed open-air salsa, bachata & merengue dance social",
-   "soldOut": false,
-   "id": 17,
-   "shortDesc": "Aviation-themed open-air salsa, bachata & merengue dance social — via Eventbrite"
-  },
-  {
-   "source": "eventbrite",
-   "sourceLabel": "Eventbrite",
-   "org": null,
-   "title": "Sessions at Stained Glass Vol. 24 | featuring Maya and John Proulx",
-   "artists": [],
-   "url": "https://www.eventbrite.com/e/sessions-at-stained-glass-vol-24-featuring-maya-and-john-proulx-tickets-2004082121574",
-   "ticketUrl": "https://www.eventbrite.com/checkout-external?eid=2004082121574",
-   "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F954968883%2F223454773241%2F1%2Foriginal.20250207-021923?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.495265151515&fp-y=0.533802816901&s=6ef225ffd1ba7c72be4a08c2a2797de2",
-   "date": "2026-12-06",
-   "time": "16:00",
-   "venue": "75 North Marengo Avenue, Pasadena, CA, USA",
-   "address": "75 North Marengo Avenue, Pasadena, CA 91101",
-   "isFree": false,
-   "priceText": "",
-   "category": "arts",
-   "subcategory": "Concert",
-   "genres": [],
-   "description": "Features John Proulx (piano/vocal), Maya Proulx (guitar/vocal), Jonathan Richards (bass), Reggie Quinerly (drums), and Peter Smith.",
-   "soldOut": false,
-   "id": 18,
-   "shortDesc": "Features John Proulx (piano/vocal), Maya Proulx (guitar/vocal), Jonathan Richards (bass), Reggie Quinerly… — via Eventbrite"
-  },
-  {
-   "source": "eventbrite",
-   "sourceLabel": "Eventbrite",
-   "org": null,
-   "title": "A New Jazz — Piano Sonata Premiere and Live Composition",
-   "artists": [],
-   "url": "https://www.eventbrite.de/e/a-new-jazz-piano-sonata-premiere-and-live-composition-tickets-2004540246839",
-   "ticketUrl": "https://www.eventbrite.com/checkout-external?eid=2004540246839",
-   "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197543594%2F1032983680413%2F1%2Foriginal.20261108-191447?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=ed4b64b9d45f2e493d434fd82f8a90c7",
-   "date": "2026-12-06",
-   "time": "17:30",
-   "venue": "Kasimoff Blüthner Piano Co.",
-   "address": "337 North Larchmont Boulevard, Los Angeles, CA 90004",
-   "isFree": false,
-   "priceText": "",
-   "category": "music",
-   "subcategory": "Concert",
-   "genres": [
-    "Classical",
-    "Jazz"
-   ],
-   "description": "Composer and pianist David Karapetyan will premiere his Sonata No. 1 in E-flat minor, subtitled “A New Jazz\", and live-compose.",
-   "soldOut": false,
-   "id": 19,
-   "shortDesc": "Composer and pianist David Karapetyan will premiere his Sonata No. 1 in E-flat minor, subtitled “A New Jazz\"… — via Eventbrite"
-  },
-  {
-   "source": "eventbrite",
-   "sourceLabel": "Eventbrite",
-   "org": null,
-   "title": "FREE Salsa Bachata at Third Street Promenade - Social Dancing",
-   "artists": [],
-   "url": "https://www.eventbrite.com/e/free-salsa-bachata-at-third-street-promenade-social-dancing-tickets-1984579846745",
-   "ticketUrl": "https://www.eventbrite.com/checkout-external?eid=1984579846745",
-   "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F873507519%2F2242221262733%2F1%2Foriginal.20241013-201939?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.005&fp-y=0.005&s=7be326b148c064ff77b6abb67bbc691d",
-   "date": "2026-12-06",
-   "time": "18:00",
-   "venue": "Downtown Santa Monica",
-   "address": "1351 3rd Street Promenade, Santa Monica, CA 90401",
-   "isFree": false,
-   "priceText": "",
-   "category": "arts",
-   "subcategory": "Concert",
-   "genres": [],
-   "description": "FREE 6PM by Cabo Cantina-Third Street Promenade. JOiN the 2nd half FREE 8PM to 10PM! Reserve ONLY *No refunds for mistaken orders/donations.",
-   "soldOut": false,
-   "id": 20,
-   "shortDesc": "FREE 6PM by Cabo Cantina-Third Street Promenade. JOiN the 2nd half FREE 8PM to 10PM! Reserve ONLY *No refunds… — via Eventbrite"
-  },
-  {
-   "source": "eventbrite",
-   "sourceLabel": "Eventbrite",
-   "org": null,
-   "title": "Social FREE - Social dance 3rd Street Promenade, Santa Monica - Salsa",
-   "artists": [],
-   "url": "https://www.eventbrite.com/e/social-free-social-dance-3rd-street-promenade-santa-monica-salsa-tickets-1984580815643",
-   "ticketUrl": "https://www.eventbrite.com/checkout-external?eid=1984580815643",
-   "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F892654613%2F2242221262733%2F1%2Foriginal.20241105-234920?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.0492424242424&fp-y=0.774253731343&s=8236fdcf3c71ef9e9fa9c8fdbdb19ed1",
-   "date": "2026-12-06",
-   "time": "18:00",
-   "venue": "3rd Street Promenade",
-   "address": "3rd Street Promenade, Santa Monica, CA 90401",
-   "isFree": false,
-   "priceText": "",
-   "category": "arts",
-   "subcategory": "Party",
-   "genres": [],
-   "description": "Join FREE 3rd Street Promenade, Santa Monica! Connect, social dance every Sundays! Reserve ONLY *No refunds for mistaken orders/donations*",
-   "soldOut": false,
-   "id": 21,
-   "shortDesc": "Join FREE 3rd Street Promenade, Santa Monica! Connect, social dance every Sundays! Reserve ONLY *No refunds… — via Eventbrite"
-  },
-  {
-   "source": "ohmyrockness",
-   "sourceLabel": "Oh My Rockness",
-   "org": null,
-   "title": "Exhumed + Jarhead Fertilizer + Savage Master",
-   "artists": [
-    "Exhumed",
-    "Jarhead Fertilizer",
-    "Savage Master"
-   ],
-   "url": "https://losangeles.ohmyrockness.com/shows/481242-exhumed-jarhead-fertilizer-savage-master-the-observatory",
-   "ticketUrl": "https://ticketmaster.evyy.net/c/255026/264167/4272?subId1=la&u=https%3A%2F%2Fwww.ticketmaster.com%2Fexhumed-santa-ana-california-12-06-2026%2Fevent%2F0900650B9ABD6A70",
-   "imageUrl": null,
-   "date": "2026-12-06",
-   "time": "18:30",
-   "venue": "The Observatory",
-   "address": "3503 S. Harbor Blvd., Santa Ana, CA 92704",
-   "isFree": null,
-   "priceText": "",
-   "category": "music",
-   "subcategory": null,
-   "genres": [
-    "Indie / Alt"
-   ],
-   "description": "All Ages",
-   "soldOut": false,
-   "id": 22,
-   "shortDesc": "Indie / Alt show at The Observatory · All Ages — via Oh My Rockness"
-  },
-  {
-   "source": "ohmyrockness",
-   "sourceLabel": "Oh My Rockness",
-   "org": null,
-   "title": "Elijah Fox + Dani Offline",
-   "artists": [
-    "Elijah Fox",
-    "Dani Offline"
-   ],
-   "url": "https://losangeles.ohmyrockness.com/shows/478975-elijah-fox-dani-offline-echoplex",
-   "ticketUrl": "https://ticketmaster.evyy.net/c/255026/264167/4272?subId1=la&u=https%3A%2F%2Fwww.ticketmaster.com%2Felijah-fox-los-angeles-california-12-06-2026%2Fevent%2F0900652D500C55CE",
-   "imageUrl": null,
-   "date": "2026-12-06",
-   "time": "19:00",
-   "venue": "Echoplex",
-   "address": "1154 Glendale Blvd, Los Angeles, CA 90026",
-   "isFree": null,
-   "priceText": "",
-   "category": "music",
-   "subcategory": null,
-   "genres": [
-    "Indie / Alt"
-   ],
-   "description": "All Ages",
-   "soldOut": false,
-   "id": 23,
-   "shortDesc": "Indie / Alt show at Echoplex · All Ages — via Oh My Rockness"
-  },
-  {
-   "source": "ohmyrockness",
-   "sourceLabel": "Oh My Rockness",
-   "org": null,
-   "title": "Snow on the Dance Floor",
-   "artists": [
-    "Snow on the Dance Floor"
-   ],
-   "url": "https://losangeles.ohmyrockness.com/shows/481968-snow-on-the-dance-floor-gold-diggers",
-   "ticketUrl": "https://dice.fm/event/g7o975-iconique-presents-snow-on-the-dance-floor-6th-dec-gold-diggers-los-angeles-tickets?lng=en-US",
-   "imageUrl": null,
-   "date": "2026-12-06",
-   "time": "19:00",
-   "venue": "Gold-Diggers",
-   "address": "5632 Santa Monica Blvd, Los Angeles, CA 90038",
-   "isFree": null,
-   "priceText": "",
-   "category": "music",
-   "subcategory": null,
-   "genres": [
-    "Indie / Alt"
-   ],
-   "description": "21+",
-   "soldOut": false,
-   "id": 24,
-   "shortDesc": "Indie / Alt show at Gold-Diggers · 21+ — via Oh My Rockness"
-  },
-  {
-   "source": "ohmyrockness",
-   "sourceLabel": "Oh My Rockness",
-   "org": null,
-   "title": "Shaki Tavi + Aluminum + standingandlookingaround",
-   "artists": [
-    "Shaki Tavi",
-    "Aluminum",
-    "standingandlookingaround"
-   ],
-   "url": "https://losangeles.ohmyrockness.com/shows/480253-shaki-tavi-aluminum-standingandlookingaround-oblivion",
-   "ticketUrl": "https://dice.fm/event/8edyrr-shaki-tavi-aluminum-standingandlookingaround-6th-dec-oblivion-los-angeles-tickets",
-   "imageUrl": null,
-   "date": "2026-12-06",
-   "time": "19:00",
-   "venue": "Oblivion ",
-   "address": "6118 N Figueroa St, Los Angeles, CA 90042",
-   "isFree": null,
-   "priceText": "",
-   "category": "music",
-   "subcategory": null,
-   "genres": [
-    "Indie / Alt"
-   ],
-   "description": "All Ages",
-   "soldOut": false,
-   "id": 25,
-   "shortDesc": "Indie / Alt show at Oblivion  · All Ages — via Oh My Rockness"
-  },
-  {
-   "source": "ohmyrockness",
-   "sourceLabel": "Oh My Rockness",
-   "org": null,
-   "title": "P.E.E. + The Ritornello Form + Spring Breeding + Punxsutawney",
-   "artists": [
-    "P.E.E.",
-    "The Ritornello Form",
-    "Spring Breeding",
-    "Punxsutawney"
-   ],
-   "url": "https://losangeles.ohmyrockness.com/shows/480891-p-e-e-the-ritornello-form-spring-breeding-punxsutawney-teragram-ballroom",
-   "ticketUrl": "https://ticketmaster.evyy.net/c/255026/264167/4272?subId1=la&u=https%3A%2F%2Fwww.ticketmaster.com%2Fyour-renaissance-presents-pee-los-angeles-california-12-06-2026%2Fevent%2F09006531DD23FA37",
-   "imageUrl": null,
-   "date": "2026-12-06",
-   "time": "19:00",
-   "venue": "Teragram Ballroom",
-   "address": "1234 West 7th Street, Los Angeles, CA 90017",
-   "isFree": null,
-   "priceText": "",
-   "category": "music",
-   "subcategory": null,
-   "genres": [
-    "Indie / Alt"
-   ],
-   "description": "All Ages",
-   "soldOut": false,
-   "id": 26,
-   "shortDesc": "Indie / Alt show at Teragram Ballroom · All Ages — via Oh My Rockness"
-  },
-  {
-   "source": "ohmyrockness",
-   "sourceLabel": "Oh My Rockness",
-   "org": null,
-   "title": "Fatt Smaxk",
-   "artists": [
-    "Fatt Smaxk"
-   ],
-   "url": "https://losangeles.ohmyrockness.com/shows/481249-fatt-smaxk-the-observatory",
-   "ticketUrl": "https://ticketmaster.evyy.net/c/255026/264167/4272?subId1=la&u=https%3A%2F%2Fwww.ticketmaster.com%2Ffatt-smaxk-santa-ana-california-12-06-2026%2Fevent%2F0900654B092DE7E8",
-   "imageUrl": null,
-   "date": "2026-12-06",
-   "time": "19:00",
-   "venue": "The Observatory",
-   "address": "3503 S. Harbor Blvd., Santa Ana, CA 92704",
-   "isFree": null,
-   "priceText": "",
-   "category": "music",
-   "subcategory": null,
-   "genres": [
-    "Indie / Alt"
-   ],
-   "description": "All Ages",
-   "soldOut": false,
-   "id": 27,
-   "shortDesc": "Indie / Alt show at The Observatory · All Ages — via Oh My Rockness"
-  },
-  {
-   "source": "ohmyrockness",
-   "sourceLabel": "Oh My Rockness",
-   "org": null,
-   "title": "The Womack Sisters",
-   "artists": [
-    "The Womack Sisters"
-   ],
-   "url": "https://losangeles.ohmyrockness.com/shows/477483-the-womack-sisters-the-peppermint-club",
-   "ticketUrl": "https://ticketmaster.evyy.net/c/255026/264167/4272?subId1=la&u=https%3A%2F%2Fwww.ticketmaster.com%2Fthe-womack-sisters-los-angeles-california-12-06-2026%2Fevent%2F0900650EED7F1B3B",
-   "imageUrl": null,
-   "date": "2026-12-06",
-   "time": "19:00",
-   "venue": "The Peppermint Club",
-   "address": "8713 Beverly Blvd., West Hollywood, CA 90048",
-   "isFree": null,
-   "priceText": "",
-   "category": "music",
-   "subcategory": null,
-   "genres": [
-    "Indie / Alt"
-   ],
-   "description": "21+",
-   "soldOut": false,
-   "id": 28,
-   "shortDesc": "Indie / Alt show at The Peppermint Club · 21+ — via Oh My Rockness"
-  },
-  {
-   "source": "eventbrite",
-   "sourceLabel": "Eventbrite",
-   "org": null,
-   "title": "PCC Vox presents “Home for the Holidays” - Winter Choral Concert",
-   "artists": [],
-   "url": "https://www.eventbrite.com/e/pcc-vox-presents-home-for-the-holidays-winter-choral-concert-tickets-2005105127412",
-   "ticketUrl": "https://www.eventbrite.com/checkout-external?eid=2005105127412",
-   "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199020859%2F575445387897%2F1%2Foriginal.20261201-215811?w=640&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C1200%2C600&s=2ab6643c1bd2c52af24cfb8680bfd771",
-   "date": "2026-12-06",
-   "time": "19:00",
-   "venue": "Westerbeck Recital Hall - CA 140",
-   "address": "1570 East Colorado Boulevard CA 140, Pasadena, CA 91106",
-   "isFree": false,
-   "priceText": "",
-   "category": "arts",
-   "subcategory": "Concert",
-   "genres": [],
-   "description": "Featuring performances from Concert Choir, Chamber Singers, and Combined Choirs, directed by Rodger Guerrero",
-   "soldOut": false,
-   "id": 29,
-   "shortDesc": "Featuring performances from Concert Choir, Chamber Singers, and Combined Choirs, directed by Rodger Guerrero — via Eventbrite"
-  },
-  {
-   "source": "eventbrite",
-   "sourceLabel": "Eventbrite",
-   "org": null,
-   "title": "Layali Zaman Orchestra Winter Concert",
-   "artists": [],
-   "url": "https://www.eventbrite.com/e/layali-zaman-orchestra-winter-concert-tickets-1990998541233",
-   "ticketUrl": "https://www.eventbrite.com/checkout-external?eid=1990998541233",
-   "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F841692489%2F2294716696373%2F1%2Foriginal.20240904-181723?w=640&auto=format%2Ccompress&q=75&sharp=10&s=ea4948e1841ac94142d7fd69a8a8f66d",
-   "date": "2026-12-06",
-   "time": "19:00",
-   "venue": "Saban Theatre",
-   "address": "8440 Wilshire Boulevard, Beverly Hills, CA 90211",
-   "isFree": false,
-   "priceText": "",
-   "category": "music",
-   "subcategory": "Concert",
-   "genres": [
-    "Classical"
-   ],
-   "description": "Maestro Adel Eskander brings you the most prolific singers and musicians for an unforgettable night of music from Egypt and beyond.",
-   "soldOut": false,
-   "id": 30,
-   "shortDesc": "Maestro Adel Eskander brings you the most prolific singers and musicians for an unforgettable night of music… — via Eventbrite"
-  },
-  {
-   "source": "eventbrite",
-   "sourceLabel": "Eventbrite",
-   "org": null,
-   "title": "Pookey Wigington Presents: Chocolate Sundaes 7:00PM",
-   "artists": [],
-   "url": "https://www.eventbrite.com/e/pookey-wigington-presents-chocolate-sundaes-700pm-tickets-2003363671671",
-   "ticketUrl": "https://www.eventbrite.com/checkout-external?eid=2003363671671",
-   "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1173175926%2F2986605118463%2F1%2Foriginal.20251218-012325?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=52eac367c109fa2657132a71f5dfeefd",
-   "date": "2026-12-06",
-   "time": "19:00",
-   "venue": "Laugh Factory - Hollywood",
-   "address": "8001 Sunset Blvd, Los Angeles, CA 90046",
-   "isFree": false,
-   "priceText": "",
-   "category": "film",
-   "subcategory": "Concert",
-   "genres": [],
-   "description": "Make your Sunday sweet at Chocolate Sundaes—veteran comics, surprise guests, and a double scoop of live comedy at the Laugh Factory.",
-   "soldOut": false,
-   "id": 31,
-   "shortDesc": "Make your Sunday sweet at Chocolate Sundaes—veteran comics, surprise guests, and a double scoop of live… — via Eventbrite"
-  },
-  {
-   "source": "eventbrite",
-   "sourceLabel": "Eventbrite",
-   "org": null,
-   "title": "HOUSE IMPROV: Rotisserie & Thirst Trap",
-   "artists": [],
-   "url": "https://www.eventbrite.com/e/house-improv-rotisserie-thirst-trap-tickets-1999008358813",
-   "ticketUrl": "https://www.eventbrite.com/checkout-external?eid=1999008358813",
-   "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1194147980%2F1042843962593%2F1%2Foriginal.20260922-223123?w=640&auto=format%2Ccompress&q=75&sharp=10&s=b667abf9ad6ddbc12d796b1f5ebba61b",
-   "date": "2026-12-06",
-   "time": "19:00",
-   "venue": "The Pack Theater",
-   "address": "1615 North Vermont Avenue, Los Angeles, CA 90027",
-   "isFree": false,
-   "priceText": "",
-   "category": "arts",
-   "subcategory": "Concert",
-   "genres": [],
-   "description": "Come see two of our hilarious Improv teams in one hour!",
-   "soldOut": false,
-   "id": 32,
-   "shortDesc": "Come see two of our hilarious Improv teams in one hour! — via Eventbrite"
-  },
-  {
-   "source": "eventbrite",
-   "sourceLabel": "Eventbrite",
-   "org": null,
-   "title": "Last Comic Dancing",
-   "artists": [],
-   "url": "https://www.eventbrite.com/e/last-comic-dancing-tickets-2004983225801",
-   "ticketUrl": "https://www.eventbrite.com/checkout-external?eid=2004983225801",
-   "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198759525%2F221142834165%2F1%2Foriginal.20261126-212902?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.271&fp-y=0.419&s=ea0234b5d755591970a0e9612b2031dd",
-   "date": "2026-12-06",
-   "time": "19:00",
-   "venue": "Catcher In The Rye Bar",
-   "address": "10550 Riverside Drive, Los Angeles, CA 91602",
-   "isFree": false,
-   "priceText": "",
-   "category": "arts",
-   "subcategory": "Concert",
-   "genres": [],
-   "description": "In this spicy spin on standup comedy, comics are interrupted by salsa music during their sets & have 3 seconds to start salsa dancing",
-   "soldOut": false,
-   "id": 33,
-   "shortDesc": "In this spicy spin on standup comedy, comics are interrupted by salsa music during their sets & have 3… — via Eventbrite"
-  },
-  {
-   "source": "eventbrite",
-   "sourceLabel": "Eventbrite",
-   "org": null,
-   "title": "Line Dancing Brunch",
-   "artists": [],
-   "url": "https://www.eventbrite.com/e/line-dancing-brunch-tickets-1988610012078",
-   "ticketUrl": "https://www.eventbrite.com/checkout-external?eid=1988610012078",
-   "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1057745183%2F479149006953%2F1%2Foriginal.20250621-095256?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.55680105009&fp-y=0.199016378084&s=ebf9983c1d07453ad7cb76465faf4d39",
-   "date": "2026-12-06",
-   "time": "19:00",
-   "venue": "SUNSET ROOFTOP",
-   "address": "6097 Sunset Boulevard, Los Angeles, CA 90028",
-   "isFree": false,
-   "priceText": "",
-   "category": "nightlife",
-   "subcategory": "Party",
-   "genres": [],
-   "description": "Join us for a fun morning of line dancing and delicious brunch at our event, Line Dancing Brunch!",
-   "soldOut": false,
-   "id": 34,
-   "shortDesc": "Join us for a fun morning of line dancing and delicious brunch at our event, Line Dancing Brunch! — via Eventbrite"
-  },
-  {
-   "source": "eventbrite",
-   "sourceLabel": "Eventbrite",
-   "org": null,
-   "title": "Dear Steve Hansen",
-   "artists": [],
-   "url": "https://www.eventbrite.com/e/dear-steve-hansen-tickets-2004465625645",
-   "ticketUrl": "https://www.eventbrite.com/checkout-external?eid=2004465625645",
-   "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197472448%2F1389851762003%2F1%2Foriginal.20261107-014032?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=b2d38daa0497b889a0a667895823b780",
-   "date": "2026-12-06",
-   "time": "19:00",
-   "venue": "Lyric Hyperion Theater & Bar",
-   "address": "2106 Hyperion Avenue, Los Angeles, CA 90027",
-   "isFree": false,
-   "priceText": "",
-   "category": "arts",
-   "subcategory": "Concert",
-   "genres": [],
-   "description": "Glee Clubbers Steve & Avery are holding auditions for the GLEEBOOT! Come see your fave LA comedians sing your fave musicals & be hot!",
-   "soldOut": false,
-   "id": 35,
-   "shortDesc": "Glee Clubbers Steve & Avery are holding auditions for the GLEEBOOT! Come see your fave LA comedians sing your… — via Eventbrite"
-  },
-  {
-   "source": "eventbrite",
-   "sourceLabel": "Eventbrite",
-   "org": null,
-   "title": "Real Women Have Curves - ENGLISH",
-   "artists": [],
-   "url": "https://www.eventbrite.com/e/real-women-have-curves-english-tickets-1988660771902",
-   "ticketUrl": "https://www.eventbrite.com/checkout-external?eid=1988660771902",
-   "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1177505237%2F248724631634%2F1%2Foriginal.20260213-220019?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=cf36f150973e5276c3c172d5d57d90a9",
-   "date": "2026-12-06",
-   "time": "19:00",
-   "venue": "Casa 0101",
-   "address": "2102 1st Street, Los Angeles, CA 90033",
-   "isFree": false,
-   "priceText": "",
-   "category": "music",
-   "subcategory": "Concert",
-   "genres": [
-    "Electronic"
-   ],
-   "description": "Five curvy Latinas working in a tiny sewing factory in East L.A. try to meet an impossible deadline while hiding from immigration.",
-   "soldOut": false,
-   "id": 36,
-   "shortDesc": "Five curvy Latinas working in a tiny sewing factory in East L.A. try to meet an impossible deadline while… — via Eventbrite"
-  },
-  {
-   "source": "ohmyrockness",
-   "sourceLabel": "Oh My Rockness",
-   "org": null,
-   "title": "Elizabeth Woolf + Dora",
-   "artists": [
-    "Elizabeth Woolf",
-    "Dora"
-   ],
-   "url": "https://losangeles.ohmyrockness.com/shows/482742-elizabeth-woolf-dora-scribble",
-   "ticketUrl": "https://dice.fm/event/6aecc9e89180b800018c9f19?lng=en-US",
-   "imageUrl": null,
-   "date": "2026-12-06",
-   "time": "19:30",
-   "venue": "Scribble",
-   "address": "5541 York Boulevard, Los Angeles,    90042",
-   "isFree": null,
-   "priceText": "",
-   "category": "music",
-   "subcategory": null,
-   "genres": [
-    "Indie / Alt"
-   ],
-   "description": "All Ages",
-   "soldOut": false,
-   "id": 37,
-   "shortDesc": "Indie / Alt show at Scribble · All Ages — via Oh My Rockness"
-  },
-  {
-   "source": "eventbrite",
-   "sourceLabel": "Eventbrite",
-   "org": null,
-   "title": "A Festival of Light & A Ceremony of Carols - Adoro Ensemble",
-   "artists": [],
-   "url": "https://www.eventbrite.com/e/a-festival-of-light-a-ceremony-of-carols-adoro-ensemble-tickets-2004249570418",
-   "ticketUrl": "https://www.eventbrite.com/checkout-external?eid=2004249570418",
-   "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197108814%2F1890486313293%2F1%2Foriginal.20261102-192714?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=3934dba6cadac6d04fdd2c35701ecf14",
-   "date": "2026-12-06",
-   "time": "19:30",
-   "venue": "Saint Paul the Apostle Church",
-   "address": "10750 Ohio Avenue, Los Angeles, CA 90024",
-   "isFree": false,
-   "priceText": "",
-   "category": "arts",
-   "subcategory": "Concert",
-   "genres": [],
-   "description": "Experience Benjamin Britten’s timeless Ceremony of Carols, followed by the world premiere of A Festival of Light by Yoni Fogelman.",
-   "soldOut": false,
-   "id": 38,
-   "shortDesc": "Experience Benjamin Britten’s timeless Ceremony of Carols, followed by the world premiere of A Festival of… — via Eventbrite"
-  },
-  {
-   "source": "eventbrite",
-   "sourceLabel": "Eventbrite",
-   "org": null,
-   "title": "LIKE WATER Music Video Release Party",
-   "artists": [],
-   "url": "https://www.eventbrite.com/e/like-water-music-video-release-party-tickets-2005555745222",
-   "ticketUrl": "https://www.eventbrite.com/checkout-external?eid=2005555745222",
-   "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198808184%2F35802902168%2F1%2Foriginal.20261127-225829?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.534&fp-y=0.285&s=7eb4d35e3380e5cb1e87cdf25ad75e2e",
-   "date": "2026-12-06",
-   "time": "19:30",
-   "venue": "The Association",
-   "address": "110 East 6th Street, Los Angeles, CA 90014",
-   "isFree": true,
-   "priceText": "Free",
-   "category": "music",
-   "subcategory": "Party",
-   "genres": [],
-   "description": "Dive in and celebrate the premiere of the new LIKE WATER Music Video with Amy Correa Bell. An evening of music, cinema and good company.",
-   "soldOut": false,
-   "id": 39,
-   "shortDesc": "Dive in and celebrate the premiere of the new LIKE WATER Music Video with Amy Correa Bell. An evening of… — via Eventbrite"
-  },
-  {
-   "source": "eventbrite",
-   "sourceLabel": "Eventbrite",
-   "org": null,
-   "title": "What Does it All Mean? FUNDRAISER COMEDY TALK SHOW for PRS!",
-   "artists": [],
-   "url": "https://www.eventbrite.com/e/what-does-it-all-mean-fundraiser-comedy-talk-show-for-prs-tickets-2005224927738",
-   "ticketUrl": "https://www.eventbrite.com/checkout-external?eid=2005224927738",
-   "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198553507%2F1671439967533%2F1%2Foriginal.20261123-191216?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=25272f348cea8fb5afbbc9797420e953",
-   "date": "2026-12-06",
-   "time": "19:30",
-   "venue": "Philosophical Research Society",
-   "address": "3910 Los Feliz Boulevard, Los Angeles, CA 90027",
-   "isFree": false,
-   "priceText": "",
-   "category": "arts",
-   "subcategory": "Concert",
-   "genres": [],
-   "description": "Join us for a special fundraiser edition of our existential comedy show at PRS!",
-   "soldOut": false,
-   "id": 40,
-   "shortDesc": "Join us for a special fundraiser edition of our existential comedy show at PRS! — via Eventbrite"
-  },
-  {
-   "source": "eventbrite",
-   "sourceLabel": "Eventbrite",
-   "org": null,
-   "title": "Godspell",
-   "artists": [],
-   "url": "https://www.eventbrite.com/e/godspell-tickets-2005156668573",
-   "ticketUrl": "https://www.eventbrite.com/checkout-external?eid=2005156668573",
-   "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198409973%2F2981710014931%2F1%2Foriginal.20261120-185226?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.551&fp-y=0.487&s=e1804752e48c7c2fae71cbac40a70bd1",
-   "date": "2026-12-06",
-   "time": "19:30",
-   "venue": "Foley Building",
-   "address": "Foley Building, Los Angeles, CA 90045",
-   "isFree": false,
-   "priceText": "",
-   "category": "arts",
-   "subcategory": "Concert",
-   "genres": [],
-   "description": "The Songbird Theatre Performers proudly present our Fall 2026 production of Godspell, directed by Matt Hill.",
-   "soldOut": false,
-   "id": 41,
-   "shortDesc": "The Songbird Theatre Performers proudly present our Fall 2026 production of Godspell, directed by Matt Hill. — via Eventbrite"
-  },
-  {
-   "source": "eventbrite",
-   "sourceLabel": "Eventbrite",
-   "org": null,
-   "title": "2026 Seduction Dance Showcase | LIGHTS & LIPSTICK",
-   "artists": [],
-   "url": "https://www.eventbrite.com/e/2026-seduction-dance-showcase-lights-lipstick-tickets-2003427121451",
-   "ticketUrl": "https://www.eventbrite.com/checkout-external?eid=2003427121451",
-   "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195816574%2F136549290630%2F1%2Foriginal.20261014-205117?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=60e04a6f12179ed3712f04f8595e7660",
-   "date": "2026-12-06",
-   "time": "19:30",
-   "venue": "Eastwood Performing Arts Center",
-   "address": "1089 North Oxford Avenue, Los Angeles, CA 90029",
-   "isFree": false,
-   "priceText": "",
-   "category": "arts",
-   "subcategory": "Concert",
-   "genres": [],
-   "description": "Our 2026 dance showcase is underway! Get ready for a fun night of solo and group dance performances from Seduction 101 students.",
-   "soldOut": false,
-   "id": 42,
-   "shortDesc": "Our 2026 dance showcase is underway! Get ready for a fun night of solo and group dance performances from… — via Eventbrite"
-  },
-  {
-   "source": "eventbrite",
-   "sourceLabel": "Eventbrite",
-   "org": null,
-   "title": "CHATEAU SUNDAYS at The Comedy Chateau (FREE TICKETS!)",
-   "artists": [],
-   "url": "https://www.eventbrite.com/e/chateau-sundays-at-the-comedy-chateau-free-tickets-tickets-1992328069889",
-   "ticketUrl": "https://www.eventbrite.com/checkout-external?eid=1992328069889",
-   "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1187369570%2F532374028205%2F1%2Foriginal.20260622-014932?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=3d3c7845222786b58525c8e57dc116e5",
-   "date": "2026-12-06",
-   "time": "19:30",
-   "venue": "The Comedy Chateau",
-   "address": "4615 Lankershim Boulevard, Los Angeles, CA 91602",
-   "isFree": false,
-   "priceText": "",
-   "category": "arts",
-   "subcategory": "Concert",
-   "genres": [],
-   "description": "Chateau Sundays at Comedy Chateau Free tickets & parking, full bar, food + comedy mixed with open mic. New lineup weekly!",
-   "soldOut": false,
-   "id": 43,
-   "shortDesc": "Chateau Sundays at Comedy Chateau Free tickets & parking, full bar, food + comedy mixed with open mic. New… — via Eventbrite"
-  },
-  {
-   "source": "ohmyrockness",
-   "sourceLabel": "Oh My Rockness",
-   "org": null,
-   "title": "The Hellp + Matilda Marigolds + Brianna Tam",
-   "artists": [
-    "The Hellp",
-    "Matilda Marigolds",
-    "Brianna Tam"
-   ],
-   "url": "https://losangeles.ohmyrockness.com/shows/474208-the-hellp-matilda-marigolds-brianna-tam-fonda-theatre",
-   "ticketUrl": "https://www.axs.com/events/1497645/the-hellp-tickets",
-   "imageUrl": null,
-   "date": "2026-12-06",
-   "time": "20:00",
-   "venue": "Fonda Theatre",
-   "address": "6126 Hollywood Boulevard, Los Angeles, CA 90028",
-   "isFree": null,
-   "priceText": "",
-   "category": "music",
-   "subcategory": null,
-   "genres": [
-    "Indie / Alt"
-   ],
-   "description": "All Ages",
-   "soldOut": false,
-   "id": 44,
-   "shortDesc": "Indie / Alt show at Fonda Theatre · All Ages — via Oh My Rockness"
-  },
-  {
-   "source": "ohmyrockness",
-   "sourceLabel": "Oh My Rockness",
-   "org": null,
-   "title": "Scott Bradlee's Postmodern Jukebox",
-   "artists": [
-    "Scott Bradlee's Postmodern Jukebox"
-   ],
-   "url": "https://losangeles.ohmyrockness.com/shows/470795-scott-bradlee-s-postmodern-jukebox-grove-of-anaheim",
-   "ticketUrl": "https://ticketmaster.evyy.net/c/255026/264167/4272?subId1=la&u=https%3A%2F%2Fwww.ticketmaster.com%2Fevent%2F090064A1AA00E684",
-   "imageUrl": null,
-   "date": "2026-12-06",
-   "time": "20:00",
-   "venue": "Grove of Anaheim",
-   "address": "2200 East Katella Avenue, Anaheim, CA 92806",
-   "isFree": null,
-   "priceText": "",
-   "category": "music",
-   "subcategory": null,
-   "genres": [
-    "Indie / Alt"
-   ],
-   "description": "All Ages",
-   "soldOut": false,
-   "id": 45,
-   "shortDesc": "Indie / Alt show at Grove of Anaheim · All Ages — via Oh My Rockness"
-  },
-  {
-   "source": "ohmyrockness",
-   "sourceLabel": "Oh My Rockness",
-   "org": null,
-   "title": "Nightmare of You + Anthony Family",
-   "artists": [
-    "Nightmare of You",
-    "Anthony Family"
-   ],
-   "url": "https://losangeles.ohmyrockness.com/shows/478985-nightmare-of-you-anthony-family-house-of-blues-anaheim",
-   "ticketUrl": "https://ticketmaster.evyy.net/c/255026/264167/4272?subId1=la&u=https%3A%2F%2Fwww.ticketmaster.com%2Fnightmare-of-you-anaheim-california-12-06-2026%2Fevent%2F09006522F376D321",
-   "imageUrl": null,
-   "date": "2026-12-06",
-   "time": "20:00",
-   "venue": "House Of Blues Anaheim",
-   "address": "1530 South Disneyland Drive, Anaheim, CA 92802",
-   "isFree": null,
-   "priceText": "",
-   "category": "music",
-   "subcategory": null,
-   "genres": [
-    "Indie / Alt"
-   ],
-   "description": "All Ages",
-   "soldOut": false,
-   "id": 46,
-   "shortDesc": "Indie / Alt show at House Of Blues Anaheim · All Ages — via Oh My Rockness"
-  },
-  {
-   "source": "ohmyrockness",
-   "sourceLabel": "Oh My Rockness",
-   "org": null,
-   "title": "Don Toliver",
-   "artists": [
-    "Don Toliver"
-   ],
-   "url": "https://losangeles.ohmyrockness.com/shows/483332-don-toliver-kia-forum",
-   "ticketUrl": "https://ticketmaster.evyy.net/c/255026/264167/4272?subId1=la&u=https%3A%2F%2Fwww.ticketmaster.com%2Fdon-toliver-nitrous-engineered-live-inglewood-california-12-06-2026%2Fevent%2F0900657BA7375865",
-   "imageUrl": null,
-   "date": "2026-12-06",
-   "time": "20:00",
-   "venue": "Kia Forum",
-   "address": "3900 W Manchester Blvd, Inglewood, CA 90305",
-   "isFree": null,
-   "priceText": "",
-   "category": "music",
-   "subcategory": null,
-   "genres": [
-    "Indie / Alt"
-   ],
-   "description": "All Ages",
-   "soldOut": false,
-   "id": 47,
-   "shortDesc": "Indie / Alt show at Kia Forum · All Ages — via Oh My Rockness"
-  },
-  {
-   "source": "ohmyrockness",
-   "sourceLabel": "Oh My Rockness",
-   "org": null,
-   "title": "Jonathan Richman + Tommy Larkins",
-   "artists": [
-    "Jonathan Richman",
-    "Tommy Larkins"
-   ],
-   "url": "http://ohmyrockness.com/shows/480889-jonathan-richman-tommy-larkins-lodge-room",
-   "ticketUrl": "https://www.lodgeroomhlp.com/shows/live-on-stage-jonathan-richman-featuring-tommy-larkins-on-the-drums-3/",
-   "imageUrl": null,
-   "date": "2026-12-06",
-   "time": "20:00",
-   "venue": "Lodge Room",
-   "address": "104 N. Ave 56, 2nd Floor, Los Angeles, CA 90042",
-   "isFree": null,
-   "priceText": "",
-   "category": "music",
-   "subcategory": null,
-   "genres": [
-    "Indie / Alt"
-   ],
-   "description": "All Ages",
-   "soldOut": false,
-   "id": 48,
-   "shortDesc": "Indie / Alt show at Lodge Room · All Ages — via Oh My Rockness"
-  },
-  {
-   "source": "ohmyrockness",
-   "sourceLabel": "Oh My Rockness",
-   "org": null,
-   "title": "JessX + Mirage + Serenity",
-   "artists": [
-    "JessX",
-    "Mirage",
-    "Serenity"
-   ],
-   "url": "https://losangeles.ohmyrockness.com/shows/482735-jessx-mirage-serenity-non-plus-ultra",
-   "ticketUrl": "https://consumer.pxf.io/09VKzJ?subID1=la&u=https://www.eventbrite.com/e/jessx-mirage-serenity-tickets-2004687916523?aff=ebdsoporgprofile",
-   "imageUrl": null,
-   "date": "2026-12-06",
-   "time": "20:00",
-   "venue": "Non Plus Ultra",
-   "address": ", ,    ",
-   "isFree": null,
-   "priceText": "",
-   "category": "music",
-   "subcategory": null,
-   "genres": [
-    "Indie / Alt"
-   ],
-   "description": "",
-   "soldOut": false,
-   "id": 49,
-   "shortDesc": "Indie / Alt show at Non Plus Ultra — via Oh My Rockness"
-  },
-  {
-   "source": "ohmyrockness",
-   "sourceLabel": "Oh My Rockness",
-   "org": null,
-   "title": "Too Many Strikers",
-   "artists": [
-    "Too Many Strikers"
-   ],
-   "url": "https://losangeles.ohmyrockness.com/shows/481047-too-many-strikers-the-roxy",
-   "ticketUrl": "https://www.axs.com/events/1670309/too-many-strikers-tickets",
-   "imageUrl": null,
-   "date": "2026-12-06",
-   "time": "20:00",
-   "venue": "The Roxy",
-   "address": "9009 W Sunset Blvd, West Hollywood, CA 90069",
-   "isFree": null,
-   "priceText": "",
-   "category": "music",
-   "subcategory": null,
-   "genres": [
-    "Indie / Alt"
-   ],
-   "description": "All Ages",
-   "soldOut": false,
-   "id": 50,
-   "shortDesc": "Indie / Alt show at The Roxy · All Ages — via Oh My Rockness"
-  },
-  {
-   "source": "ohmyrockness",
-   "sourceLabel": "Oh My Rockness",
-   "org": null,
-   "title": "Lee DeWyze",
-   "artists": [
-    "Lee DeWyze"
-   ],
-   "url": "https://losangeles.ohmyrockness.com/shows/480636-lee-dewyze-troubadour",
-   "ticketUrl": "https://wl.eventim.us/event/lee-dewyze/693168?afflky=TheTroubadour",
-   "imageUrl": null,
-   "date": "2026-12-06",
-   "time": "20:00",
-   "venue": "Troubadour",
-   "address": "9081 Santa Monica Blvd., West Hollywood, CA 90069",
-   "isFree": null,
-   "priceText": "",
-   "category": "music",
-   "subcategory": null,
-   "genres": [
-    "Indie / Alt"
-   ],
-   "description": "All Ages",
-   "soldOut": false,
-   "id": 51,
-   "shortDesc": "Indie / Alt show at Troubadour · All Ages — via Oh My Rockness"
-  },
-  {
-   "source": "ohmyrockness",
-   "sourceLabel": "Oh My Rockness",
-   "org": null,
-   "title": "Stolen Nova + Daisy World + Return Eternal",
-   "artists": [
-    "Stolen Nova",
-    "Daisy World",
-    "Return Eternal"
-   ],
-   "url": "https://losangeles.ohmyrockness.com/shows/480021-stolen-nova-daisy-world-return-eternal-zebulon",
-   "ticketUrl": "https://dice.fm/event/7d9o77-stolen-nova-daisy-world-return-eternal-6th-dec-zebulon-los-angeles-tickets",
-   "imageUrl": null,
-   "date": "2026-12-06",
-   "time": "20:00",
-   "venue": "Zebulon",
-   "address": "2478 N Fletcher Drive, Los Angeles, CA 90039",
-   "isFree": null,
-   "priceText": "",
-   "category": "music",
-   "subcategory": null,
-   "genres": [
-    "Indie / Alt"
-   ],
-   "description": "21+",
-   "soldOut": false,
-   "id": 52,
-   "shortDesc": "Indie / Alt show at Zebulon · 21+ — via Oh My Rockness"
-  },
-  {
-   "source": "eventbrite",
-   "sourceLabel": "Eventbrite",
-   "org": null,
-   "title": "Karaoke LIVE",
-   "artists": [],
-   "url": "https://www.eventbrite.com/e/karaoke-live-tickets-1984172235569",
-   "ticketUrl": "https://www.eventbrite.com/checkout-external?eid=1984172235569",
-   "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1178863347%2F169279070478%2F1%2Foriginal.20260303-021052?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=94d0640f2d8f0876a4ad8e43b4ffe297",
-   "date": "2026-12-06",
-   "time": "20:00",
-   "venue": "KULT of fashion 251 s main st 90012",
-   "address": "251 s main st, Los Angeles, CA 90014",
-   "isFree": false,
-   "priceText": "",
-   "category": "music",
-   "subcategory": "Party",
-   "genres": [],
-   "description": "Get ready to belt out your favorite tunes live hosted by Grammy nominated singer / kevin McCall",
-   "soldOut": false,
-   "id": 53,
-   "shortDesc": "Get ready to belt out your favorite tunes live hosted by Grammy nominated singer / kevin McCall — via Eventbrite"
-  },
-  {
-   "source": "ohmyrockness",
-   "sourceLabel": "Oh My Rockness",
-   "org": null,
-   "title": "LANNDS + Small Shake",
-   "artists": [
-    "LANNDS",
-    "Small Shake"
-   ],
-   "url": "https://losangeles.ohmyrockness.com/shows/480212-lannds-small-shake-permanent-records-roadhouse",
-   "ticketUrl": "https://app.opendate.io/e/laands-small-shake-december-06-2026-758579",
-   "imageUrl": null,
-   "date": "2026-12-06",
-   "time": "21:00",
-   "venue": "Permanent Records Roadhouse",
-   "address": "1906 Cypress Ave, Los Angeles, CA 90065",
-   "isFree": null,
-   "priceText": "",
-   "category": "music",
-   "subcategory": null,
-   "genres": [
-    "Indie / Alt"
-   ],
-   "description": "21+",
-   "soldOut": false,
-   "id": 54,
-   "shortDesc": "Indie / Alt show at Permanent Records Roadhouse · 21+ — via Oh My Rockness"
-  },
-  {
-   "source": "eventbrite",
-   "sourceLabel": "Eventbrite",
-   "org": null,
-   "title": "It’s My Friday, This Sunday — Live Music + 70s Disco",
-   "artists": [],
-   "url": "https://www.eventbrite.com/e/its-my-friday-this-sunday-live-music-70s-disco-tickets-2002604020534",
-   "ticketUrl": "https://www.eventbrite.com/checkout-external?eid=2002604020534",
-   "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1194692825%2F247251581964%2F1%2Foriginal.20260930-032723?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=b6378f6fbd1cfa88cfb1ea95352f5912",
-   "date": "2026-12-06",
-   "time": "22:30",
-   "venue": "Good Times at Davey Wayne's",
-   "address": "1611 North El Centro Avenue, Los Angeles, CA 90028",
-   "isFree": false,
-   "priceText": "",
-   "category": "music",
-   "subcategory": "Concert",
-   "genres": [
-    "Soul / Funk"
-   ],
-   "description": "Live music by LA dance duo Strange Hotels followed by 70s disco DJ sets. Free with RSVP.",
-   "soldOut": false,
-   "id": 55,
-   "shortDesc": "Live music by LA dance duo Strange Hotels followed by 70s disco DJ sets. Free with RSVP. — via Eventbrite"
-  },
-  {
-   "source": "ohmyrockness",
-   "sourceLabel": "Oh My Rockness",
-   "org": null,
-   "title": "Tommy Stinson",
-   "artists": [
-    "Tommy Stinson"
-   ],
-   "url": "https://losangeles.ohmyrockness.com/shows/481752-tommy-stinson-permanent-records-roadhouse",
-   "ticketUrl": "https://app.opendate.io/e/tommy-stinson-december-07-2026-795250",
-   "imageUrl": null,
-   "date": "2026-12-07",
-   "time": "18:00",
-   "venue": "Permanent Records Roadhouse",
-   "address": "1906 Cypress Ave, Los Angeles, CA 90065",
-   "isFree": null,
-   "priceText": "",
-   "category": "music",
-   "subcategory": null,
-   "genres": [
-    "Indie / Alt"
-   ],
-   "description": "21+",
-   "soldOut": false,
-   "id": 56,
-   "shortDesc": "Indie / Alt show at Permanent Records Roadhouse · 21+ — via Oh My Rockness"
-  },
-  {
-   "source": "ohmyrockness",
-   "sourceLabel": "Oh My Rockness",
-   "org": null,
-   "title": "Alice Bag + Bratmobile + The Black Lips + Cheekface + lowercase + This Is A Revolver + Charm School + Special Surprise Guests",
-   "artists": [
-    "Alice Bag",
-    "Bratmobile",
-    "The Black Lips",
-    "Cheekface",
-    "lowercase",
-    "This Is A Revolver",
-    "Charm School",
-    "Special Surprise Guests"
-   ],
-   "url": "http://ohmyrockness.com/shows/483023-alice-bag-bratmobile-the-black-lips-cheekface-lowercase-this-is-a-revolver-charm-school-special-surprise-guests-sid-the-cat-auditorium",
-   "ticketUrl": "https://dice.fm/event/5worky-end-of-the-century-the-story-of-the-ramones-film-screening-tribute-show-7th-dec-sid-the-cat-auditorium-south-pasadena-tickets?lng=en-US",
-   "imageUrl": null,
-   "date": "2026-12-07",
-   "time": "18:00",
-   "venue": "Sid The Cat Auditorium",
-   "address": "1022 El Centro Street, South Pasadena, CA 91030",
-   "isFree": null,
-   "priceText": "",
-   "category": "music",
-   "subcategory": null,
-   "genres": [
-    "Indie / Alt"
-   ],
-   "description": "All Ages",
-   "soldOut": false,
-   "id": 57,
-   "shortDesc": "Indie / Alt show at Sid The Cat Auditorium · All Ages — via Oh My Rockness"
-  },
-  {
-   "source": "eventbrite",
-   "sourceLabel": "Eventbrite",
-   "org": null,
-   "title": "EVERY MONDAY: Skin Tag | Comedy Open Mic @ nico's",
-   "artists": [],
-   "url": "https://www.eventbrite.com/e/every-monday-skin-tag-comedy-open-mic-nicos-tickets-1993014808944",
-   "ticketUrl": "https://www.eventbrite.com/checkout-external?eid=1993014808944",
-   "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1169269343%2F1967394347233%2F1%2Foriginal.20251103-180550?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=7e7fa7cb6681bc8eadc7f141ccf306ae",
-   "date": "2026-12-07",
-   "time": "18:00",
-   "venue": "nico's",
-   "address": "3111 Glendale Boulevard #2, Los Angeles, CA 90039",
-   "isFree": false,
-   "priceText": "",
-   "category": "arts",
-   "subcategory": "Concert",
-   "genres": [],
-   "description": "Skin Tag is a queer-run open mic established in 2021 and hosted by Cigi Farmer, Chelsea Morgan, Jessy Morner-Ritt and Taylor Ortega.",
-   "soldOut": false,
-   "id": 58,
-   "shortDesc": "Skin Tag is a queer-run open mic established in 2021 and hosted by Cigi Farmer, Chelsea Morgan, Jessy… — via Eventbrite"
-  },
-  {
-   "source": "eventbrite",
-   "sourceLabel": "Eventbrite",
-   "org": null,
-   "title": "THE ENCORE @DCinema in Hollywood",
-   "artists": [],
-   "url": "https://www.eventbrite.com/e/the-encore-dcinema-in-hollywood-tickets-2004509571087",
-   "ticketUrl": "https://www.eventbrite.com/checkout-external?eid=2004509571087",
-   "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197480201%2F579304209883%2F1%2Foriginal.20261107-070827?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.023&fp-y=0.99&s=4aa45e664387f1cd601a422445babaff",
-   "date": "2026-12-07",
-   "time": "18:30",
-   "venue": "DCInema",
-   "address": "5213 Hollywood Blvd, Los Angeles, CA 90027",
-   "isFree": false,
-   "priceText": "",
-   "category": "music",
-   "subcategory": "Concert",
-   "genres": [],
-   "description": "Music Open Mic in Hollywood... Every Monday... ...6:30PM-9:30PM",
-   "soldOut": false,
-   "id": 59,
-   "shortDesc": "Music Open Mic in Hollywood... Every Monday... ...6:30PM-9:30PM — via Eventbrite"
-  },
-  {
-   "source": "ohmyrockness",
-   "sourceLabel": "Oh My Rockness",
-   "org": null,
-   "title": "midwxst + Confetti + Khel + Slyy Stone",
-   "artists": [
-    "midwxst",
-    "Confetti",
-    "Khel",
-    "Slyy Stone"
-   ],
-   "url": "https://losangeles.ohmyrockness.com/shows/480434-midwxst-confetti-khel-slyy-stone-echoplex",
-   "ticketUrl": "https://ticketmaster.evyy.net/c/255026/264167/4272?subId1=la&u=https%3A%2F%2Fwww.ticketmaster.com%2Fechoe-presents-midwxst-los-angeles-california-12-07-2026%2Fevent%2F09006547A3209FD3",
-   "imageUrl": null,
-   "date": "2026-12-07",
-   "time": "19:00",
-   "venue": "Echoplex",
-   "address": "1154 Glendale Blvd, Los Angeles, CA 90026",
-   "isFree": null,
-   "priceText": "",
-   "category": "music",
-   "subcategory": null,
-   "genres": [
-    "Indie / Alt"
-   ],
-   "description": "All Ages",
-   "soldOut": false,
-   "id": 60,
-   "shortDesc": "Indie / Alt show at Echoplex · All Ages — via Oh My Rockness"
-  },
-  {
-   "source": "ohmyrockness",
-   "sourceLabel": "Oh My Rockness",
-   "org": null,
-   "title": "Julianne Glass + Alex Senior + Esther Kohl",
-   "artists": [
-    "Julianne Glass",
-    "Alex Senior",
-    "Esther Kohl"
-   ],
-   "url": "https://losangeles.ohmyrockness.com/shows/481817-julianne-glass-alex-senior-esther-kohl-the-airliner",
-   "ticketUrl": "https://dice.fm/event/qnxnr9-julianne-glass-alex-senior-esther-kohl-7th-dec-the-airliner-los-angeles-tickets",
-   "imageUrl": null,
-   "date": "2026-12-07",
-   "time": "19:00",
-   "venue": "The Airliner",
-   "address": "2419 North Broadway, Los Angeles, CA 90031",
-   "isFree": null,
-   "priceText": "",
-   "category": "music",
-   "subcategory": null,
-   "genres": [
-    "Indie / Alt"
-   ],
-   "description": "21+",
-   "soldOut": false,
-   "id": 61,
-   "shortDesc": "Indie / Alt show at The Airliner · 21+ — via Oh My Rockness"
-  },
-  {
-   "source": "ohmyrockness",
-   "sourceLabel": "Oh My Rockness",
-   "org": null,
-   "title": "Gabriela Bee + Luna Day",
-   "artists": [
-    "Gabriela Bee",
-    "Luna Day"
-   ],
-   "url": "https://losangeles.ohmyrockness.com/shows/479522-gabriela-bee-luna-day-the-echo",
-   "ticketUrl": "https://ticketmaster.evyy.net/c/255026/264167/4272?subId1=la&u=https%3A%2F%2Fwww.ticketmaster.com%2Fgabriela-bee-los-angeles-california-12-07-2026%2Fevent%2F09006533159380EA",
-   "imageUrl": null,
-   "date": "2026-12-07",
-   "time": "19:00",
-   "venue": "The Echo",
-   "address": "1822 Sunset Blvd., Echo Park, CA 90026",
-   "isFree": null,
-   "priceText": "",
-   "category": "music",
-   "subcategory": null,
-   "genres": [
-    "Indie / Alt"
-   ],
-   "description": "All Ages",
-   "soldOut": false,
-   "id": 62,
-   "shortDesc": "Indie / Alt show at The Echo · All Ages — via Oh My Rockness"
-  },
-  {
-   "source": "eventbrite",
-   "sourceLabel": "Eventbrite",
-   "org": null,
-   "title": "Hallie Haas: A Woman of Means",
-   "artists": [],
-   "url": "https://www.eventbrite.com/e/hallie-haas-a-woman-of-means-tickets-2004340032994",
-   "ticketUrl": "https://www.eventbrite.com/checkout-external?eid=2004340032994",
-   "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197232163%2F1389851762003%2F1%2Foriginal.20261104-035609?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=f2d54f946a7a8b4a9d15532f1fa58bf0",
-   "date": "2026-12-07",
-   "time": "19:00",
-   "venue": "Lyric Hyperion Theater & Cafe",
-   "address": "2106 Hyperion Avenue, Los Angeles, CA 90027",
-   "isFree": false,
-   "priceText": "",
-   "category": "arts",
-   "subcategory": "Concert",
-   "genres": [],
-   "description": "Rich white lady with a yen for drama. Bored suburban housewife. The only therapist who takes your insurance. Meet your Women of Means.",
-   "soldOut": false,
-   "id": 63,
-   "shortDesc": "Rich white lady with a yen for drama. Bored suburban housewife. The only therapist who takes your insurance… — via Eventbrite"
-  },
-  {
-   "source": "eventbrite",
-   "sourceLabel": "Eventbrite",
-   "org": null,
-   "title": "Hollywood Open Mic Night at Hang On to the Dream Theatre!",
-   "artists": [],
-   "url": "https://www.eventbrite.com/e/hollywood-open-mic-night-at-hang-on-to-the-dream-theatre-tickets-2002455592582",
-   "ticketUrl": "https://www.eventbrite.com/checkout-external?eid=2002455592582",
-   "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195645627%2F1432789839203%2F1%2Foriginal.20261012-222330?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=3ec17b840c43d67ba55985841a9d7039",
-   "date": "2026-12-07",
-   "time": "19:00",
-   "venue": "1625 N Las Palmas Ave, Hollywood, CA 90028",
-   "address": "1625 North Las Palmas Avenue, Los Angeles, CA 90028",
-   "isFree": false,
-   "priceText": "",
-   "category": "music",
-   "subcategory": "Concert",
-   "genres": [],
-   "description": "Come & perform at the BEST Open Mic Night in Hollywood at the Hang On to the Dream Theatre!",
-   "soldOut": false,
-   "id": 64,
-   "shortDesc": "Come & perform at the BEST Open Mic Night in Hollywood at the Hang On to the Dream Theatre! — via Eventbrite"
-  },
-  {
-   "source": "eventbrite",
-   "sourceLabel": "Eventbrite",
-   "org": null,
-   "title": "Die Hard X-Mas: Parody Musical - 4 Shows Only! Dec 7, 12, 13, & 17th!",
-   "artists": [],
-   "url": "https://www.eventbrite.com/e/die-hard-x-mas-parody-musical-4-shows-only-dec-7-12-13-17th-tickets-2000085757341",
-   "ticketUrl": "https://www.eventbrite.com/checkout-external?eid=2000085757341",
-   "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1185408710%2F3938898626%2F1%2Foriginal.20260526-051541?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=b2c141a0104e5ddb0dc05a9d962709bd",
-   "date": "2026-12-07",
-   "time": "19:15",
-   "venue": "The Three Clubs",
-   "address": "1123 Vine Street, Los Angeles, CA 90038",
-   "isFree": false,
-   "priceText": "",
-   "category": "arts",
-   "subcategory": "Concert",
-   "genres": [],
-   "description": "Get ready to laugh and sing along with Die Hard turned hilarious holiday parody, live on Dec 7th!",
-   "soldOut": false,
-   "id": 65,
-   "shortDesc": "Get ready to laugh and sing along with Die Hard turned hilarious holiday parody, live on Dec 7th! — via Eventbrite"
-  },
-  {
-   "source": "eventbrite",
-   "sourceLabel": "Eventbrite",
-   "org": null,
-   "title": "Shared Custody Comedy x SoCal Singles",
-   "artists": [],
-   "url": "https://www.eventbrite.com/e/shared-custody-comedy-x-socal-singles-tickets-2004322528638",
-   "ticketUrl": "https://www.eventbrite.com/checkout-external?eid=2004322528638",
-   "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197870713%2F3019254332269%2F1%2Foriginal.20261112-194238?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=107d0ab65302ba2615f12f555fa292b0",
-   "date": "2026-12-07",
-   "time": "19:15",
-   "venue": "Bar Lubitsch",
-   "address": "7702 Santa Monica Boulevard, West Hollywood, CA 90046",
-   "isFree": false,
-   "priceText": "",
-   "category": "arts",
-   "subcategory": "Party",
-   "genres": [],
-   "description": "It’s a brilliantly dysfunctional stand up comedy show paired with a singles dating event. Open to all!",
-   "soldOut": false,
-   "id": 66,
-   "shortDesc": "It’s a brilliantly dysfunctional stand up comedy show paired with a singles dating event. Open to all! — via Eventbrite"
-  },
-  {
-   "source": "eventbrite",
-   "sourceLabel": "Eventbrite",
-   "org": null,
-   "title": "MAX10",
-   "artists": [],
-   "url": "https://www.eventbrite.com/e/max10-tickets-2004918077942",
-   "ticketUrl": "https://www.eventbrite.com/checkout-external?eid=2004918077942",
-   "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1191123122%2F158032519874%2F1%2Foriginal.20260815-021936?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=d4b0fbb3a9cdfd6ddc90811bba797633",
-   "date": "2026-12-07",
-   "time": "19:30",
-   "venue": "The Electric Lodge",
-   "address": "1416 Electric Avenue, Los Angeles, CA 90291",
-   "isFree": false,
-   "priceText": "",
-   "category": "arts",
-   "subcategory": "Concert",
-   "genres": [],
-   "description": "10 performers get 10 minutes to try, play and experiment with new material.",
-   "soldOut": false,
-   "id": 67,
-   "shortDesc": "10 performers get 10 minutes to try, play and experiment with new material. — via Eventbrite"
-  },
-  {
-   "source": "eventbrite",
-   "sourceLabel": "Eventbrite",
-   "org": null,
-   "title": "How To Dance BANDA BOOTCAMP With Christopher, And More! DECEMBER EDITION",
-   "artists": [],
-   "url": "https://www.eventbrite.com/e/how-to-dance-banda-bootcamp-with-christopher-and-more-december-edition-tickets-2004664026066",
-   "ticketUrl": "https://www.eventbrite.com/checkout-external?eid=2004664026066",
-   "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1190924290%2F2992735677064%2F1%2Foriginal.20260812-201335?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.463&fp-y=0.05&s=437639f0c455b90a06309ff199fa0fbe",
-   "date": "2026-12-07",
-   "time": "19:30",
-   "venue": "Folklorico Revolucion Studio (East LA)",
-   "address": "3942 City Terrace Drive, Los Angeles, CA 90063",
-   "isFree": false,
-   "priceText": "",
-   "category": "arts",
-   "subcategory": "Workshop",
-   "genres": [],
-   "description": "In our 2 Week Banda Boot Camp you will gain a strong foundation in skills to have fun with anyone or a special someone on the floor!",
-   "soldOut": false,
-   "id": 68,
-   "shortDesc": "In our 2 Week Banda Boot Camp you will gain a strong foundation in skills to have fun with anyone or a… — via Eventbrite"
-  },
-  {
-   "source": "ohmyrockness",
-   "sourceLabel": "Oh My Rockness",
-   "org": null,
-   "title": "Telemakus",
-   "artists": [
-    "Telemakus"
-   ],
-   "url": "https://losangeles.ohmyrockness.com/shows/480616-telemakus-2220-arts-archives",
-   "ticketUrl": "https://dice.fm/event/mxwepr-telemakus-eight-ring-revival-album-release-7th-dec-2220-arts-archives-los-angeles-tickets",
-   "imageUrl": null,
-   "date": "2026-12-07",
-   "time": "20:00",
-   "venue": "2220 Arts + Archives",
-   "address": "2220 Beverly Boulevard, Los Angeles, CA 90057",
-   "isFree": null,
-   "priceText": "",
-   "category": "music",
-   "subcategory": null,
-   "genres": [
-    "Indie / Alt"
-   ],
-   "description": "21+",
-   "soldOut": false,
-   "id": 69,
-   "shortDesc": "Indie / Alt show at 2220 Arts + Archives · 21+ — via Oh My Rockness"
-  },
-  {
-   "source": "ohmyrockness",
-   "sourceLabel": "Oh My Rockness",
-   "org": null,
-   "title": "Ballet + Brilliant Gun",
-   "artists": [
-    "Ballet",
-    "Brilliant Gun"
-   ],
-   "url": "https://losangeles.ohmyrockness.com/shows/483163-ballet-brilliant-gun-cafe-trieste",
-   "ticketUrl": "https://www.instagram.com/prettybutwicked/p/DgavlOEvLMA/?hl=en",
-   "imageUrl": null,
-   "date": "2026-12-07",
-   "time": "20:00",
-   "venue": "Cafe Trieste",
-   "address": "980 N Broadway, Los Angeles, CA 90012",
-   "isFree": true,
-   "priceText": "Free",
-   "category": "music",
-   "subcategory": null,
-   "genres": [
-    "Indie / Alt"
-   ],
-   "description": "All Ages",
-   "soldOut": false,
-   "id": 70,
-   "shortDesc": "Indie / Alt show at Cafe Trieste · All Ages — via Oh My Rockness"
-  },
-  {
-   "source": "ohmyrockness",
-   "sourceLabel": "Oh My Rockness",
-   "org": null,
-   "title": "Sasha Alex Sloan + Macy Todd",
-   "artists": [
-    "Sasha Alex Sloan",
-    "Macy Todd"
-   ],
-   "url": "https://losangeles.ohmyrockness.com/shows/480635-sasha-alex-sloan-macy-todd-troubadour",
-   "ticketUrl": "https://www.axs.com/events/1644174/sasha-alex-sloan-tickets?skin=troubadour",
-   "imageUrl": null,
-   "date": "2026-12-07",
-   "time": "20:00",
-   "venue": "Troubadour",
-   "address": "9081 Santa Monica Blvd., West Hollywood, CA 90069",
-   "isFree": null,
-   "priceText": "",
-   "category": "music",
-   "subcategory": null,
-   "genres": [
-    "Indie / Alt"
-   ],
-   "description": "All Ages",
-   "soldOut": false,
-   "id": 71,
-   "shortDesc": "Indie / Alt show at Troubadour · All Ages — via Oh My Rockness"
-  },
-  {
-   "source": "ohmyrockness",
-   "sourceLabel": "Oh My Rockness",
-   "org": null,
-   "title": "Nirosta Steel + John Errol",
-   "artists": [
-    "Nirosta Steel",
-    "John Errol"
-   ],
-   "url": "https://losangeles.ohmyrockness.com/shows/480590-nirosta-steel-john-errol-zebulon",
-   "ticketUrl": "https://dice.fm/event/3o8l9v-nirosta-steel-john-errol-7th-dec-zebulon-los-angeles-tickets",
-   "imageUrl": null,
-   "date": "2026-12-07",
-   "time": "20:00",
-   "venue": "Zebulon",
-   "address": "2478 N Fletcher Drive, Los Angeles, CA 90039",
-   "isFree": null,
-   "priceText": "",
-   "category": "music",
-   "subcategory": null,
-   "genres": [
-    "Indie / Alt"
-   ],
-   "description": "21+",
-   "soldOut": false,
-   "id": 72,
-   "shortDesc": "Indie / Alt show at Zebulon · 21+ — via Oh My Rockness"
-  },
-  {
-   "source": "eventbrite",
-   "sourceLabel": "Eventbrite",
-   "org": null,
-   "title": "Monday All-Star Comedy 8:00PM",
-   "artists": [],
-   "url": "https://www.eventbrite.com/e/monday-all-star-comedy-800pm-tickets-2004794844347",
-   "ticketUrl": "https://www.eventbrite.com/checkout-external?eid=2004794844347",
-   "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195983075%2F2990051982791%2F1%2Foriginal.20261016-235922?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=1b6ab92eba8dd09a5662de707fc14418",
-   "date": "2026-12-07",
-   "time": "20:00",
-   "venue": "Laugh Factory - Hollywood",
-   "address": "8001 Sunset Blvd, Los Angeles, CA 90046",
-   "isFree": false,
-   "priceText": "",
-   "category": "film",
-   "subcategory": "Concert",
-   "genres": [],
-   "description": "The stars are out tonight at the World Famous Laugh Factory. Roll out the red carpet and enjoy a lineup of comedy’s best.",
-   "soldOut": false,
-   "id": 73,
-   "shortDesc": "The stars are out tonight at the World Famous Laugh Factory. Roll out the red carpet and enjoy a lineup of… — via Eventbrite"
-  },
-  {
-   "source": "eventbrite",
-   "sourceLabel": "Eventbrite",
-   "org": null,
-   "title": "Salsa and Bachata Mondays!",
-   "artists": [],
-   "url": "https://www.eventbrite.com/e/salsa-and-bachata-mondays-tickets-1280574465699",
-   "ticketUrl": "https://www.eventbrite.com/checkout-external?eid=1280574465699",
-   "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F981654443%2F172021080121%2F1%2Foriginal.20250312-102654?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.495198919699&fp-y=0.366147853985&s=cedbe66f664c5d6ed34a1c81c123b96b",
-   "date": "2026-12-07",
-   "time": "20:00",
-   "venue": "The Continental Club",
-   "address": "116 4th Street, Los Angeles, CA 90013",
-   "isFree": false,
-   "priceText": "",
-   "category": "music",
-   "subcategory": "Party",
-   "genres": [
-    "Latin"
-   ],
-   "description": "Lessons and Dancing every Monday in Downtown Los Angeles",
-   "soldOut": false,
-   "id": 74,
-   "shortDesc": "Lessons and Dancing every Monday in Downtown Los Angeles — via Eventbrite"
-  },
-  {
-   "source": "eventbrite",
-   "sourceLabel": "Eventbrite",
-   "org": null,
-   "title": "Jam in the Van Open Mic December 7th - Los Angeles",
-   "artists": [],
-   "url": "https://www.eventbrite.com/e/jam-in-the-van-open-mic-december-7th-los-angeles-tickets-2005593643577",
-   "ticketUrl": "https://www.eventbrite.com/checkout-external?eid=2005593643577",
-   "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198863230%2F791943175763%2F1%2Foriginal.20261129-160647?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.506&fp-y=0.015&s=49f302bde42926ac27d0e96d082044de",
-   "date": "2026-12-07",
-   "time": "20:15",
-   "venue": "Jam in the Van",
-   "address": "3384 Motor Avenue, Los Angeles, CA 90034",
-   "isFree": false,
-   "priceText": "",
-   "category": "arts",
-   "subcategory": "Concert",
-   "genres": [],
-   "description": "Join us for a comedy open mic at Jam in the Van in LA on December 7th at 8:15PM!",
-   "soldOut": false,
-   "id": 75,
-   "shortDesc": "Join us for a comedy open mic at Jam in the Van in LA on December 7th at 8:15PM! — via Eventbrite"
-  },
-  {
-   "source": "eventbrite",
-   "sourceLabel": "Eventbrite",
-   "org": null,
-   "title": "Moist Mondays @ LA Cita Bar",
-   "artists": [],
-   "url": "https://www.eventbrite.com/e/moist-mondays-la-cita-bar-tickets-2005340102228",
-   "ticketUrl": "https://www.eventbrite.com/checkout-external?eid=2005340102228",
-   "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F975069273%2F163479250957%2F1%2Foriginal.20250304-183506?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.0249376558603&s=6e219ec0755fb819f18702d2c13c29d3",
-   "date": "2026-12-07",
-   "time": "21:00",
-   "venue": "La Cita Bar",
-   "address": "336 South Hill Street, Los Angeles, CA 90013",
-   "isFree": false,
-   "priceText": "",
-   "category": "music",
-   "subcategory": "Party",
-   "genres": [
-    "Indie / Alt",
-    "Hip-Hop / R&B"
-   ],
-   "description": "DJ MOIST PRESTENTS MOIST MONDAYS",
-   "soldOut": false,
-   "id": 76,
-   "shortDesc": "DJ MOIST PRESTENTS MOIST MONDAYS — via Eventbrite"
-  },
-  {
-   "source": "eventbrite",
-   "sourceLabel": "Eventbrite",
-   "org": null,
-   "title": "The After Party Show 10:00PM",
-   "artists": [],
-   "url": "https://www.eventbrite.com/e/the-after-party-show-1000pm-tickets-2005426491621",
-   "ticketUrl": "https://www.eventbrite.com/checkout-external?eid=2005426491621",
-   "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198213583%2F3015802494368%2F1%2Foriginal.20261118-023905?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=39e34db163066253504dc0e8b7d9af38",
-   "date": "2026-12-07",
-   "time": "22:00",
-   "venue": "Laugh Factory - Hollywood",
-   "address": "8001 Sunset Blvd, Los Angeles, CA 90046",
-   "isFree": false,
-   "priceText": "",
-   "category": "film",
-   "subcategory": "Concert",
-   "genres": [],
-   "description": "Grace Bahler and more!",
-   "soldOut": false,
-   "id": 77,
-   "shortDesc": "Grace Bahler and more! — via Eventbrite"
-  },
-  {
-   "source": "eventbrite",
-   "sourceLabel": "Eventbrite",
-   "org": null,
-   "title": "Monday Night Vibes Karaoke - EVERY MONDAY",
-   "artists": [],
-   "url": "https://www.eventbrite.com/e/monday-night-vibes-karaoke-every-monday-tickets-1979625761944",
-   "ticketUrl": "https://www.eventbrite.com/checkout-external?eid=1979625761944",
-   "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1189981588%2F384462821023%2F1%2Foriginal.20260730-185631?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.612&fp-y=0.491&s=d47562c2fe591a60b0cf16348c95b0e0",
-   "date": "2026-12-07",
-   "time": "22:00",
-   "venue": "Jungle Hollywood",
-   "address": "1640 North Cahuenga Boulevard, Los Angeles, CA 90028",
-   "isFree": false,
-   "priceText": "",
-   "category": "music",
-   "subcategory": "Party",
-   "genres": [
-    "Hip-Hop / R&B"
-   ],
-   "description": "The Vibes are Better on Monday",
-   "soldOut": false,
-   "id": 78,
-   "shortDesc": "The Vibes are Better on Monday — via Eventbrite"
-  },
   {
    "source": "eventbrite",
    "sourceLabel": "Eventbrite",
@@ -2010,7 +33,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "A feedback-optional open mic to work out new bits, old bits, and in-between bits.",
    "soldOut": false,
-   "id": 79,
+   "id": 1,
    "shortDesc": "A feedback-optional open mic to work out new bits, old bits, and in-between bits. — via Eventbrite"
   },
   {
@@ -2033,7 +56,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Come check out one of L.A.'s longest running (and most fun) comedy open mics!",
    "soldOut": false,
-   "id": 80,
+   "id": 2,
    "shortDesc": "Come check out one of L.A.'s longest running (and most fun) comedy open mics! — via Eventbrite"
   },
   {
@@ -2063,7 +86,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 81,
+   "id": 3,
    "shortDesc": "Indie / Alt show at House Of Blues Anaheim · All Ages — via Oh My Rockness"
   },
   {
@@ -2092,7 +115,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 82,
+   "id": 4,
    "shortDesc": "Indie / Alt show at Largo · All Ages — via Oh My Rockness"
   },
   {
@@ -2117,7 +140,7 @@ window.EVENTS_DATA = {
    ],
    "description": "Open format burlesque show",
    "soldOut": false,
-   "id": 83,
+   "id": 5,
    "shortDesc": "Open format burlesque show — via Eventbrite"
   },
   {
@@ -2140,7 +163,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Open turntables and karaoke in Highland Park every Tuesday since 2021",
    "soldOut": false,
-   "id": 84,
+   "id": 6,
    "shortDesc": "Open turntables and karaoke in Highland Park every Tuesday since 2021 — via Eventbrite"
   },
   {
@@ -2169,7 +192,7 @@ window.EVENTS_DATA = {
    ],
    "description": "21+",
    "soldOut": false,
-   "id": 85,
+   "id": 7,
    "shortDesc": "Indie / Alt show at El Cid · 21+ — via Oh My Rockness"
   },
   {
@@ -2196,7 +219,7 @@ window.EVENTS_DATA = {
    ],
    "description": "21+",
    "soldOut": false,
-   "id": 86,
+   "id": 8,
    "shortDesc": "Indie / Alt show at Gold-Diggers · 21+ — via Oh My Rockness"
   },
   {
@@ -2223,7 +246,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 87,
+   "id": 9,
    "shortDesc": "Indie / Alt show at Lodge Room · All Ages — via Oh My Rockness"
   },
   {
@@ -2253,7 +276,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 88,
+   "id": 10,
    "shortDesc": "Indie / Alt show at Oblivion  · All Ages — via Oh My Rockness"
   },
   {
@@ -2280,7 +303,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 89,
+   "id": 11,
    "shortDesc": "Indie / Alt show at Teragram Ballroom · All Ages — via Oh My Rockness"
   },
   {
@@ -2307,7 +330,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 90,
+   "id": 12,
    "shortDesc": "Indie / Alt show at The Airliner · All Ages — via Oh My Rockness"
   },
   {
@@ -2334,7 +357,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 91,
+   "id": 13,
    "shortDesc": "Indie / Alt show at Troubadour · All Ages — via Oh My Rockness"
   },
   {
@@ -2357,7 +380,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Get ready to rock out at our Voices Rock Fall Concert, where talented singers will be belting out all your favorite tunes live on stage!",
    "soldOut": false,
-   "id": 92,
+   "id": 14,
    "shortDesc": "Get ready to rock out at our Voices Rock Fall Concert, where talented singers will be belting out all your… — via Eventbrite"
   },
   {
@@ -2380,7 +403,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Pasadena's Premier Salsa & Bachata Nite Out",
    "soldOut": false,
-   "id": 93,
+   "id": 15,
    "shortDesc": "Pasadena's Premier Salsa & Bachata Nite Out — via Eventbrite"
   },
   {
@@ -2403,7 +426,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Learn to dance Cumbia and Salsa at Ritchie Valens Park.",
    "soldOut": false,
-   "id": 94,
+   "id": 16,
    "shortDesc": "Learn to dance Cumbia and Salsa at Ritchie Valens Park. — via Eventbrite"
   },
   {
@@ -2426,7 +449,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Tuesday Nights #1 Comedy Open Mic Show on Sunset Blvd in Hollywood.",
    "soldOut": false,
-   "id": 95,
+   "id": 17,
    "shortDesc": "Tuesday Nights #1 Comedy Open Mic Show on Sunset Blvd in Hollywood. — via Eventbrite"
   },
   {
@@ -2449,7 +472,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "RSVP on guest list for a table.",
    "soldOut": false,
-   "id": 96,
+   "id": 18,
    "shortDesc": "RSVP on guest list for a table. — via Eventbrite"
   },
   {
@@ -2472,7 +495,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "SCCC: The Show is a student-run choreographic showcase featuring the works of emerging USC Kaufman choreographers.",
    "soldOut": false,
-   "id": 97,
+   "id": 19,
    "shortDesc": "SCCC: The Show is a student-run choreographic showcase featuring the works of emerging USC Kaufman… — via Eventbrite"
   },
   {
@@ -2495,7 +518,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Join Rep Club for a discussion on 'Between The River and The Railroad Tracks' by author Nicole R. Fleetwood & moderator Darnell Moore",
    "soldOut": false,
-   "id": 98,
+   "id": 20,
    "shortDesc": "Join Rep Club for a discussion on 'Between The River and The Railroad Tracks' by author Nicole R. Fleetwood &… — via Eventbrite"
   },
   {
@@ -2522,7 +545,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 99,
+   "id": 21,
    "shortDesc": "Indie / Alt show at The Grammy Museum · All Ages — via Oh My Rockness"
   },
   {
@@ -2547,7 +570,7 @@ window.EVENTS_DATA = {
    ],
    "description": "Jazz at The Earl",
    "soldOut": false,
-   "id": 100,
+   "id": 22,
    "shortDesc": "Jazz at The Earl — via Eventbrite"
   },
   {
@@ -2570,7 +593,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "An family-run, independent comedy show in the heart of Echo Park. We will have amazing comics stopping by to delight us with laughs!",
    "soldOut": false,
-   "id": 101,
+   "id": 23,
    "shortDesc": "An family-run, independent comedy show in the heart of Echo Park. We will have amazing comics stopping by to… — via Eventbrite"
   },
   {
@@ -2593,7 +616,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Hosted by Meaghan Strickland & Melissa Strype, Horse Around is a hilarious stand-up comedy show featuring LA's funniest comedians.",
    "soldOut": false,
-   "id": 102,
+   "id": 24,
    "shortDesc": "Hosted by Meaghan Strickland & Melissa Strype, Horse Around is a hilarious stand-up comedy show featuring… — via Eventbrite"
   },
   {
@@ -2616,7 +639,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Discover raw talent or be the showstopper at The Santa Monica Open Mic every TUESDAY at Kavahana's Non-Alcoholic Bar from 7.30-10:00 PM",
    "soldOut": false,
-   "id": 103,
+   "id": 25,
    "shortDesc": "Discover raw talent or be the showstopper at The Santa Monica Open Mic every TUESDAY at Kavahana's… — via Eventbrite"
   },
   {
@@ -2644,7 +667,7 @@ window.EVENTS_DATA = {
    ],
    "description": "21+",
    "soldOut": false,
-   "id": 104,
+   "id": 26,
    "shortDesc": "Indie / Alt show at 2220 Arts + Archives · 21+ — via Oh My Rockness"
   },
   {
@@ -2672,7 +695,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 105,
+   "id": 27,
    "shortDesc": "Indie / Alt show at El Rey Theatre · All Ages — via Oh My Rockness"
   },
   {
@@ -2700,7 +723,7 @@ window.EVENTS_DATA = {
    ],
    "description": "",
    "soldOut": false,
-   "id": 106,
+   "id": 28,
    "shortDesc": "Indie / Alt show at Programme Skate & Sound — via Oh My Rockness"
   },
   {
@@ -2727,7 +750,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 107,
+   "id": 29,
    "shortDesc": "Indie / Alt show at The Bellwether · All Ages — via Oh My Rockness"
   },
   {
@@ -2756,7 +779,7 @@ window.EVENTS_DATA = {
    ],
    "description": "",
    "soldOut": false,
-   "id": 108,
+   "id": 30,
    "shortDesc": "Indie / Alt show at The Echo — via Oh My Rockness"
   },
   {
@@ -2784,7 +807,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 109,
+   "id": 31,
    "shortDesc": "Indie / Alt show at The Roxy · All Ages — via Oh My Rockness"
   },
   {
@@ -2811,7 +834,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 110,
+   "id": 32,
    "shortDesc": "Indie / Alt show at Walt Disney Concert Hall · All Ages — via Oh My Rockness"
   },
   {
@@ -2838,18 +861,20 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 111,
+   "id": 33,
    "shortDesc": "Indie / Alt show at YouTube Theater · All Ages — via Oh My Rockness"
   },
   {
    "source": "ohmyrockness",
    "sourceLabel": "Oh My Rockness",
    "org": null,
-   "title": "Phi-Psonics",
+   "title": "Phi-Psonics + Dylan Day + Skanda Mā",
    "artists": [
-    "Phi-Psonics"
+    "Phi-Psonics",
+    "Dylan Day",
+    "Skanda Mā"
    ],
-   "url": "https://losangeles.ohmyrockness.com/shows/481816-phi-psonics-zebulon",
+   "url": "https://losangeles.ohmyrockness.com/shows/481816-phi-psonics-dylan-day-skanda-ma-zebulon",
    "ticketUrl": "https://dice.fm/event/783dmb-phi-psonics-8th-dec-zebulon-los-angeles-tickets",
    "imageUrl": null,
    "date": "2026-12-08",
@@ -2865,7 +890,7 @@ window.EVENTS_DATA = {
    ],
    "description": "21+",
    "soldOut": false,
-   "id": 112,
+   "id": 34,
    "shortDesc": "Indie / Alt show at Zebulon · 21+ — via Oh My Rockness"
   },
   {
@@ -2888,7 +913,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Sheng Wang and Friends Trying Out New Material!",
    "soldOut": false,
-   "id": 113,
+   "id": 35,
    "shortDesc": "Sheng Wang and Friends Trying Out New Material! — via Eventbrite"
   },
   {
@@ -2911,7 +936,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Catch the sparks fly in this classic duet about love, marriage, and all the laughs in between!",
    "soldOut": false,
-   "id": 114,
+   "id": 36,
    "shortDesc": "Catch the sparks fly in this classic duet about love, marriage, and all the laughs in between! — via Eventbrite"
   },
   {
@@ -2940,7 +965,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 115,
+   "id": 37,
    "shortDesc": "Indie / Alt show at The Smell · All Ages — via Oh My Rockness"
   },
   {
@@ -2967,7 +992,7 @@ window.EVENTS_DATA = {
    ],
    "description": "Open Mic Every Tuesday! Signups 8:30pm, late-night happy hour, live music, pizza & cocktails.",
    "soldOut": false,
-   "id": 116,
+   "id": 38,
    "shortDesc": "Open Mic Every Tuesday! Signups 8:30pm, late-night happy hour, live music, pizza & cocktails. — via Eventbrite"
   },
   {
@@ -2990,7 +1015,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Canon(ish) is a long form improvised show lampooning popular TV and movies using only information from an \"expert\" who has never seen it.",
    "soldOut": false,
-   "id": 117,
+   "id": 39,
    "shortDesc": "Canon(ish) is a long form improvised show lampooning popular TV and movies using only information from an… — via Eventbrite"
   },
   {
@@ -3015,7 +1040,7 @@ window.EVENTS_DATA = {
    ],
    "description": "Reggaeton Nights every Tuesday at Sunset Rooftop",
    "soldOut": false,
-   "id": 118,
+   "id": 40,
    "shortDesc": "Reggaeton Nights every Tuesday at Sunset Rooftop — via Eventbrite"
   },
   {
@@ -3038,7 +1063,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "A one-of-a-kind talk show where Ian and Ben host some of the most outlandish acts, all from the comfort of their tiny desk and couch.",
    "soldOut": false,
-   "id": 119,
+   "id": 41,
    "shortDesc": "A one-of-a-kind talk show where Ian and Ben host some of the most outlandish acts, all from the comfort of… — via Eventbrite"
   },
   {
@@ -3061,7 +1086,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "The best open mic in Los Angeles! The Tuesday Open Mic is a weekly open mic. Hop onstage and perform your best 3 minutes!",
    "soldOut": false,
-   "id": 120,
+   "id": 42,
    "shortDesc": "The best open mic in Los Angeles! The Tuesday Open Mic is a weekly open mic. Hop onstage and perform your… — via Eventbrite"
   },
   {
@@ -3088,7 +1113,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 121,
+   "id": 43,
    "shortDesc": "Indie / Alt show at Sid The Cat Auditorium · All Ages — via Oh My Rockness"
   },
   {
@@ -3115,7 +1140,7 @@ window.EVENTS_DATA = {
    ],
    "description": "",
    "soldOut": false,
-   "id": 122,
+   "id": 44,
    "shortDesc": "Indie / Alt show at Dynasty Typewriter — via Oh My Rockness"
   },
   {
@@ -3143,7 +1168,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 123,
+   "id": 45,
    "shortDesc": "Indie / Alt show at El Cid · All Ages — via Oh My Rockness"
   },
   {
@@ -3171,7 +1196,7 @@ window.EVENTS_DATA = {
    ],
    "description": "21+",
    "soldOut": false,
-   "id": 124,
+   "id": 46,
    "shortDesc": "Indie / Alt show at Permanent Records Roadhouse · 21+ — via Oh My Rockness"
   },
   {
@@ -3198,7 +1223,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 125,
+   "id": 47,
    "shortDesc": "Indie / Alt show at Troubadour · All Ages — via Oh My Rockness"
   },
   {
@@ -3221,7 +1246,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Join us for Elevation Studios’ Winter Showcase as we celebrate the hard work, growth, and incredible artistry of our dancers!",
    "soldOut": false,
-   "id": 126,
+   "id": 48,
    "shortDesc": "Join us for Elevation Studios’ Winter Showcase as we celebrate the hard work, growth, and incredible artistry… — via Eventbrite"
   },
   {
@@ -3249,7 +1274,7 @@ window.EVENTS_DATA = {
    ],
    "description": "",
    "soldOut": false,
-   "id": 127,
+   "id": 49,
    "shortDesc": "Indie / Alt show at Moroccan Lounge — via Oh My Rockness"
   },
   {
@@ -3272,7 +1297,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Celebrate the season with the talented music students and alumni of Providence High School at our annual Christmas Concert!",
    "soldOut": false,
-   "id": 128,
+   "id": 50,
    "shortDesc": "Celebrate the season with the talented music students and alumni of Providence High School at our annual… — via Eventbrite"
   },
   {
@@ -3299,7 +1324,7 @@ window.EVENTS_DATA = {
    ],
    "description": "21+",
    "soldOut": false,
-   "id": 129,
+   "id": 51,
    "shortDesc": "Indie / Alt show at Gold-Diggers · 21+ — via Oh My Rockness"
   },
   {
@@ -3326,7 +1351,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 130,
+   "id": 52,
    "shortDesc": "Indie / Alt show at Hollywood Palladium · All Ages — via Oh My Rockness"
   },
   {
@@ -3358,7 +1383,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 131,
+   "id": 53,
    "shortDesc": "Indie / Alt show at Lodge Room · All Ages — via Oh My Rockness"
   },
   {
@@ -3386,7 +1411,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 132,
+   "id": 54,
    "shortDesc": "Indie / Alt show at Oblivion  · All Ages — via Oh My Rockness"
   },
   {
@@ -3415,7 +1440,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 133,
+   "id": 55,
    "shortDesc": "Indie / Alt show at The Echo · All Ages — via Oh My Rockness"
   },
   {
@@ -3440,7 +1465,7 @@ window.EVENTS_DATA = {
    ],
    "description": "Gilles Signature's Weekly Live Jazz Experience on LA's Eastside",
    "soldOut": false,
-   "id": 134,
+   "id": 56,
    "shortDesc": "Gilles Signature's Weekly Live Jazz Experience on LA's Eastside — via Eventbrite"
   },
   {
@@ -3463,7 +1488,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Celebrate the season with Winterfest, a festive evening of theatre featuring two holiday-themed one-act plays.",
    "soldOut": false,
-   "id": 135,
+   "id": 57,
    "shortDesc": "Celebrate the season with Winterfest, a festive evening of theatre featuring two holiday-themed one-act plays. — via Eventbrite"
   },
   {
@@ -3486,7 +1511,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Watch The Holiday (2006) with your pup at CHIC HOUSE Theater. Enjoy s cozy, dog-friendly movie night in LA Arts District with comfy sofas.",
    "soldOut": false,
-   "id": 136,
+   "id": 58,
    "shortDesc": "Watch The Holiday (2006) with your pup at CHIC HOUSE Theater. Enjoy s cozy, dog-friendly movie night in LA… — via Eventbrite"
   },
   {
@@ -3509,7 +1534,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Come jam with local talent and show off your skills at a chill open mic night hosted by Altadena Musicians!",
    "soldOut": false,
-   "id": 137,
+   "id": 59,
    "shortDesc": "Come jam with local talent and show off your skills at a chill open mic night hosted by Altadena Musicians! — via Eventbrite"
   },
   {
@@ -3534,7 +1559,7 @@ window.EVENTS_DATA = {
    ],
    "description": "Chris Cruz hosts an open mic night on Wednesday, December 9 at The Wayfarer in Costa Mesa, CA! Come try out those new songs LIVE on stage!",
    "soldOut": false,
-   "id": 138,
+   "id": 60,
    "shortDesc": "Chris Cruz hosts an open mic night on Wednesday, December 9 at The Wayfarer in Costa Mesa, CA! Come try out… — via Eventbrite"
   },
   {
@@ -3557,7 +1582,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "This is our FIRST open mic of the month.",
    "soldOut": false,
-   "id": 139,
+   "id": 61,
    "shortDesc": "This is our FIRST open mic of the month. — via Eventbrite"
   },
   {
@@ -3580,7 +1605,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Free open mic stand-up comedy night at Above The Iron inside Grey Iron Brewing in Menifee! Come watch or sign up to perform.",
    "soldOut": false,
-   "id": 140,
+   "id": 62,
    "shortDesc": "Free open mic stand-up comedy night at Above The Iron inside Grey Iron Brewing in Menifee! Come watch or sign… — via Eventbrite"
   },
   {
@@ -3608,7 +1633,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Come meet other singles who love the outdoors just as much as you do!",
    "soldOut": false,
-   "id": 141,
+   "id": 63,
    "shortDesc": "Come meet other singles who love the outdoors just as much as you do! — via LA Fun Events"
   },
   {
@@ -3631,7 +1656,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Support fellow local writers and have a chance to share your work, at our storytelling event in Laguna Beach!",
    "soldOut": false,
-   "id": 142,
+   "id": 64,
    "shortDesc": "Support fellow local writers and have a chance to share your work, at our storytelling event in Laguna Beach! — via Eventbrite"
   },
   {
@@ -3659,7 +1684,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 143,
+   "id": 65,
    "shortDesc": "Indie / Alt show at Hollywood Forever · All Ages — via Oh My Rockness"
   },
   {
@@ -3687,7 +1712,7 @@ window.EVENTS_DATA = {
    ],
    "description": "21+",
    "soldOut": false,
-   "id": 144,
+   "id": 66,
    "shortDesc": "Indie / Alt show at Redwood Bar · 21+ — via Oh My Rockness"
   },
   {
@@ -3714,19 +1739,20 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 145,
+   "id": 67,
    "shortDesc": "Indie / Alt show at The Roxy · All Ages — via Oh My Rockness"
   },
   {
    "source": "ohmyrockness",
    "sourceLabel": "Oh My Rockness",
    "org": null,
-   "title": "Graham Hunt + 9million",
+   "title": "Graham Hunt + 9million + AZ Power",
    "artists": [
     "Graham Hunt",
-    "9million"
+    "9million",
+    "AZ Power"
    ],
-   "url": "https://losangeles.ohmyrockness.com/shows/477607-graham-hunt-9million-zebulon",
+   "url": "https://losangeles.ohmyrockness.com/shows/477607-graham-hunt-9million-az-power-zebulon",
    "ticketUrl": "https://dice.fm/event/pyw5ew-graham-hunt-9million-9th-dec-zebulon-los-angeles-tickets",
    "imageUrl": null,
    "date": "2026-12-09",
@@ -3742,7 +1768,7 @@ window.EVENTS_DATA = {
    ],
    "description": "21+",
    "soldOut": false,
-   "id": 146,
+   "id": 68,
    "shortDesc": "Indie / Alt show at Zebulon · 21+ — via Oh My Rockness"
   },
   {
@@ -3765,7 +1791,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Named one of the \"100 Best Things in Comedy\" by The Comedy Bureau, The Original Understudies is high energy long form improv!",
    "soldOut": false,
-   "id": 147,
+   "id": 69,
    "shortDesc": "Named one of the \"100 Best Things in Comedy\" by The Comedy Bureau, The Original Understudies is high energy… — via Eventbrite"
   },
   {
@@ -3788,7 +1814,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Matthew Coe and Ellis Jones give insights on their comedy experience and then demonstrate how little they've learned.",
    "soldOut": false,
-   "id": 148,
+   "id": 70,
    "shortDesc": "Matthew Coe and Ellis Jones give insights on their comedy experience and then demonstrate how little they've… — via Eventbrite"
   },
   {
@@ -3811,7 +1837,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Come see two of our hilarious Improv teams in one hour!",
    "soldOut": false,
-   "id": 149,
+   "id": 71,
    "shortDesc": "Come see two of our hilarious Improv teams in one hour! — via Eventbrite"
   },
   {
@@ -3834,7 +1860,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Taste of Theatre x B Rainey Productions present an Immersive Masquerade Murder Mystery with a Holiday twist. Food. Cocktails. Performances.",
    "soldOut": false,
-   "id": 150,
+   "id": 72,
    "shortDesc": "Taste of Theatre x B Rainey Productions present an Immersive Masquerade Murder Mystery with a Holiday twist… — via Eventbrite"
   },
   {
@@ -3857,7 +1883,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Glendale's longest running open mic comedy night Free to watch . $5 for 5 mins",
    "soldOut": false,
-   "id": 151,
+   "id": 73,
    "shortDesc": "Glendale's longest running open mic comedy night Free to watch . $5 for 5 mins — via Eventbrite"
   },
   {
@@ -3869,7 +1895,7 @@ window.EVENTS_DATA = {
     "Frost Children",
     "Kuru"
    ],
-   "url": "https://losangeles.ohmyrockness.com/shows/477350-frost-children-kuru-fonda-theatre",
+   "url": "http://ohmyrockness.com/shows/477350-frost-children-kuru-fonda-theatre",
    "ticketUrl": "https://www.axs.com/events/1559243/frost-children-3rd-show-added-tickets",
    "imageUrl": null,
    "date": "2026-12-09",
@@ -3885,7 +1911,7 @@ window.EVENTS_DATA = {
    ],
    "description": "18+",
    "soldOut": false,
-   "id": 152,
+   "id": 74,
    "shortDesc": "Indie / Alt show at Fonda Theatre · 18+ — via Oh My Rockness"
   },
   {
@@ -3914,7 +1940,7 @@ window.EVENTS_DATA = {
    ],
    "description": "21+",
    "soldOut": false,
-   "id": 153,
+   "id": 75,
    "shortDesc": "Indie / Alt show at Permanent Records Roadhouse · 21+ — via Oh My Rockness"
   },
   {
@@ -3941,7 +1967,7 @@ window.EVENTS_DATA = {
    ],
    "description": "21+",
    "soldOut": false,
-   "id": 154,
+   "id": 76,
    "shortDesc": "Indie / Alt show at Reframe Studios · 21+ — via Oh My Rockness"
   },
   {
@@ -3964,7 +1990,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Come see THREE House Sketch shows back-to-back-to-back.",
    "soldOut": false,
-   "id": 155,
+   "id": 77,
    "shortDesc": "Come see THREE House Sketch shows back-to-back-to-back. — via Eventbrite"
   },
   {
@@ -3992,7 +2018,7 @@ window.EVENTS_DATA = {
    ],
    "description": "21+",
    "soldOut": false,
-   "id": 156,
+   "id": 78,
    "shortDesc": "Indie / Alt show at Moroccan Lounge · 21+ — via Oh My Rockness"
   },
   {
@@ -4015,7 +2041,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "cry til you laugh thru jokes and storytelling w/rachel wolfson and more!",
    "soldOut": false,
-   "id": 157,
+   "id": 79,
    "shortDesc": "cry til you laugh thru jokes and storytelling w/rachel wolfson and more! — via Eventbrite"
   },
   {
@@ -4038,7 +2064,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Razzmatazz your way to OK abs with my patented Fosse moves!",
    "soldOut": false,
-   "id": 158,
+   "id": 80,
    "shortDesc": "Razzmatazz your way to OK abs with my patented Fosse moves! — via Eventbrite"
   },
   {
@@ -4065,7 +2091,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 159,
+   "id": 81,
    "shortDesc": "Indie / Alt show at El Cid · All Ages — via Oh My Rockness"
   },
   {
@@ -4092,7 +2118,7 @@ window.EVENTS_DATA = {
    ],
    "description": "21+",
    "soldOut": false,
-   "id": 160,
+   "id": 82,
    "shortDesc": "Indie / Alt show at Permanent Records Roadhouse · 21+ — via Oh My Rockness"
   },
   {
@@ -4115,7 +2141,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Join us for a joyous Winter Concert celebrating the holidays and ringing in the New Year!",
    "soldOut": false,
-   "id": 161,
+   "id": 83,
    "shortDesc": "Join us for a joyous Winter Concert celebrating the holidays and ringing in the New Year! — via Eventbrite"
   },
   {
@@ -4138,7 +2164,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Motherhood changed us. It didn’t erase us. Come dance, laugh, reconnect, and remember the woman underneath the mom. #stillgotit",
    "soldOut": false,
-   "id": 162,
+   "id": 84,
    "shortDesc": "Motherhood changed us. It didn’t erase us. Come dance, laugh, reconnect, and remember the woman underneath… — via Eventbrite"
   },
   {
@@ -4168,8 +2194,35 @@ window.EVENTS_DATA = {
    ],
    "description": "",
    "soldOut": false,
-   "id": 163,
+   "id": 85,
    "shortDesc": "Indie / Alt show at Above The Bridge — via Oh My Rockness"
+  },
+  {
+   "source": "ohmyrockness",
+   "sourceLabel": "Oh My Rockness",
+   "org": null,
+   "title": "Robert Glasper",
+   "artists": [
+    "Robert Glasper"
+   ],
+   "url": "https://losangeles.ohmyrockness.com/shows/481684-robert-glasper-blue-note-los-angeles",
+   "ticketUrl": "https://ticketmaster.evyy.net/c/255026/264167/4272?subId1=la&u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Frobert-glasper-holiday-residency-blue-note-los-angeles-tickets%2F14341624",
+   "imageUrl": null,
+   "date": "2026-12-10",
+   "time": "19:00",
+   "venue": "Blue Note Los Angeles",
+   "address": "6372 Sunset Blvd, Los Angeles, CA 90028",
+   "isFree": null,
+   "priceText": "",
+   "category": "music",
+   "subcategory": null,
+   "genres": [
+    "Indie / Alt"
+   ],
+   "description": "All Ages",
+   "soldOut": false,
+   "id": 86,
+   "shortDesc": "Indie / Alt show at Blue Note Los Angeles · All Ages — via Oh My Rockness"
   },
   {
    "source": "ohmyrockness",
@@ -4180,7 +2233,7 @@ window.EVENTS_DATA = {
     "The Womack Sisters",
     "The Emkays"
    ],
-   "url": "https://losangeles.ohmyrockness.com/shows/477775-the-womack-sisters-the-emkays-el-rey-theatre",
+   "url": "http://ohmyrockness.com/shows/477775-the-womack-sisters-the-emkays-el-rey-theatre",
    "ticketUrl": "https://www.axs.com/events/1575288/the-womack-sisters-tickets",
    "imageUrl": null,
    "date": "2026-12-10",
@@ -4196,7 +2249,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 164,
+   "id": 87,
    "shortDesc": "Indie / Alt show at El Rey Theatre · All Ages — via Oh My Rockness"
   },
   {
@@ -4225,7 +2278,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 165,
+   "id": 88,
    "shortDesc": "Electronic show at Lodge Room · All Ages — via Oh My Rockness"
   },
   {
@@ -4255,7 +2308,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 166,
+   "id": 89,
    "shortDesc": "Indie / Alt show at Oblivion  · All Ages — via Oh My Rockness"
   },
   {
@@ -4282,7 +2335,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 167,
+   "id": 90,
    "shortDesc": "Indie / Alt show at Teragram Ballroom · All Ages — via Oh My Rockness"
   },
   {
@@ -4311,7 +2364,7 @@ window.EVENTS_DATA = {
    ],
    "description": "21+",
    "soldOut": false,
-   "id": 168,
+   "id": 91,
    "shortDesc": "Indie / Alt show at The Airliner · 21+ — via Oh My Rockness"
   },
   {
@@ -4339,7 +2392,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 169,
+   "id": 92,
    "shortDesc": "Indie / Alt show at The Echo · All Ages — via Oh My Rockness"
   },
   {
@@ -4365,7 +2418,7 @@ window.EVENTS_DATA = {
    ],
    "description": "The Christmas themed concert you never knew you needed. A lot of country, a lot of rock n' roll, and a little holly jolly spirit.",
    "soldOut": false,
-   "id": 170,
+   "id": 93,
    "shortDesc": "The Christmas themed concert you never knew you needed. A lot of country, a lot of rock n' roll, and a little… — via Eventbrite"
   },
   {
@@ -4388,7 +2441,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "From Borat to A Star Is Born, Luenell brings outrageous honesty and zero apologies. Get up close with her uncensored comedy in Long Beach!",
    "soldOut": false,
-   "id": 171,
+   "id": 94,
    "shortDesc": "From Borat to A Star Is Born, Luenell brings outrageous honesty and zero apologies. Get up close with her… — via Eventbrite"
   },
   {
@@ -4411,7 +2464,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "TWO DATES! Midge Lema tries out new material, and invites other artists to get on stage and do the same.",
    "soldOut": false,
-   "id": 172,
+   "id": 95,
    "shortDesc": "TWO DATES! Midge Lema tries out new material, and invites other artists to get on stage and do the same. — via Eventbrite"
   },
   {
@@ -4441,7 +2494,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 173,
+   "id": 96,
    "shortDesc": "Indie / Alt show at The Observatory · All Ages — via Oh My Rockness"
   },
   {
@@ -4464,7 +2517,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Winter is coming and Artopia is celebrating with a festive night filled with art and live music! Join us for our winter solstice kick off!",
    "soldOut": false,
-   "id": 174,
+   "id": 97,
    "shortDesc": "Winter is coming and Artopia is celebrating with a festive night filled with art and live music! Join us for… — via Eventbrite"
   },
   {
@@ -4487,7 +2540,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "An energetic in-person comedy show featuring clean and dirty jokes, food, and alcoholic beverages for purchase! You don’t wanna miss it!",
    "soldOut": false,
-   "id": 175,
+   "id": 98,
    "shortDesc": "An energetic in-person comedy show featuring clean and dirty jokes, food, and alcoholic beverages for… — via Eventbrite"
   },
   {
@@ -4510,7 +2563,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Experience an unforgettable night of live magic, Italian food, and drinks at Visionarium. Every second Thursday of the month!",
    "soldOut": false,
-   "id": 176,
+   "id": 99,
    "shortDesc": "Experience an unforgettable night of live magic, Italian food, and drinks at Visionarium. Every second… — via Eventbrite"
   },
   {
@@ -4538,7 +2591,7 @@ window.EVENTS_DATA = {
    ],
    "description": "",
    "soldOut": false,
-   "id": 177,
+   "id": 100,
    "shortDesc": "Indie / Alt show at Echoplex — via Oh My Rockness"
   },
   {
@@ -4565,7 +2618,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 178,
+   "id": 101,
    "shortDesc": "Indie / Alt show at Pappy & Harriet's · All Ages — via Oh My Rockness"
   },
   {
@@ -4593,7 +2646,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 179,
+   "id": 102,
    "shortDesc": "Indie / Alt show at The Observatory · All Ages — via Oh My Rockness"
   },
   {
@@ -4621,7 +2674,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 180,
+   "id": 103,
    "shortDesc": "Indie / Alt show at The Roxy · All Ages — via Oh My Rockness"
   },
   {
@@ -4650,7 +2703,7 @@ window.EVENTS_DATA = {
    ],
    "description": "21+",
    "soldOut": false,
-   "id": 181,
+   "id": 104,
    "shortDesc": "Indie / Alt show at The Venice West · 21+ — via Oh My Rockness"
   },
   {
@@ -4678,8 +2731,37 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 182,
+   "id": 105,
    "shortDesc": "Indie / Alt show at Troubadour · All Ages — via Oh My Rockness"
+  },
+  {
+   "source": "ohmyrockness",
+   "sourceLabel": "Oh My Rockness",
+   "org": null,
+   "title": "Early Dog + Leafblower + TELESONIQ",
+   "artists": [
+    "Early Dog",
+    "Leafblower",
+    "TELESONIQ"
+   ],
+   "url": "https://losangeles.ohmyrockness.com/shows/483551-early-dog-leafblower-telesoniq-zebulon",
+   "ticketUrl": "https://dice.fm/event/3kqv9l-early-dog-leafblower-telesoniq-10th-dec-zebulon-los-angeles-tickets",
+   "imageUrl": null,
+   "date": "2026-12-10",
+   "time": "20:00",
+   "venue": "Zebulon",
+   "address": "2478 N Fletcher Drive, Los Angeles, CA 90039",
+   "isFree": true,
+   "priceText": "Free",
+   "category": "music",
+   "subcategory": null,
+   "genres": [
+    "Indie / Alt"
+   ],
+   "description": "21+",
+   "soldOut": false,
+   "id": 106,
+   "shortDesc": "Indie / Alt show at Zebulon · 21+ — via Oh My Rockness"
   },
   {
    "source": "eventbrite",
@@ -4703,7 +2785,7 @@ window.EVENTS_DATA = {
    ],
    "description": "Get ready to vibe with some fresh live tunes and jam out with artists bringing the heat at Sync Jam!",
    "soldOut": false,
-   "id": 183,
+   "id": 107,
    "shortDesc": "Get ready to vibe with some fresh live tunes and jam out with artists bringing the heat at Sync Jam! — via Eventbrite"
   },
   {
@@ -4729,7 +2811,7 @@ window.EVENTS_DATA = {
    ],
    "description": "A night of jazz in The Barbara Morrison Performing Arts Center",
    "soldOut": false,
-   "id": 184,
+   "id": 108,
    "shortDesc": "A night of jazz in The Barbara Morrison Performing Arts Center — via Eventbrite"
   },
   {
@@ -4752,7 +2834,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Crane's Comedy Night (Every Second Thursday at Cranes Bar)",
    "soldOut": false,
-   "id": 185,
+   "id": 109,
    "shortDesc": "Crane's Comedy Night (Every Second Thursday at Cranes Bar) — via Eventbrite"
   },
   {
@@ -4775,7 +2857,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Free stand-up every Thursday in Culver City. Half Millennial comics, half Gen Z. BYOB. Free photo booth shoot. First come, first seated.",
    "soldOut": false,
-   "id": 186,
+   "id": 110,
    "shortDesc": "Free stand-up every Thursday in Culver City. Half Millennial comics, half Gen Z. BYOB. Free photo booth… — via Eventbrite"
   },
   {
@@ -4798,7 +2880,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Your Next Favorite Comedy Show Is Here—Puro Laffs!",
    "soldOut": false,
-   "id": 187,
+   "id": 111,
    "shortDesc": "Your Next Favorite Comedy Show Is Here—Puro Laffs! — via Eventbrite"
   },
   {
@@ -4821,7 +2903,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Visual Self-Reflection in Movement",
    "soldOut": false,
-   "id": 188,
+   "id": 112,
    "shortDesc": "Visual Self-Reflection in Movement — via Eventbrite"
   },
   {
@@ -4844,7 +2926,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Rhoda and Daniel let their questionable playlists take over. LA’s top improv teams dive in blind, chasing whatever unhinged track drops next",
    "soldOut": false,
-   "id": 189,
+   "id": 113,
    "shortDesc": "Rhoda and Daniel let their questionable playlists take over. LA’s top improv teams dive in blind, chasing… — via Eventbrite"
   },
   {
@@ -4867,7 +2949,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Come #DanceWithRangeela – Learn some energetic Bhangra Choreography with Sarthak!",
    "soldOut": false,
-   "id": 190,
+   "id": 114,
    "shortDesc": "Come #DanceWithRangeela – Learn some energetic Bhangra Choreography with Sarthak! — via Eventbrite"
   },
   {
@@ -4894,7 +2976,7 @@ window.EVENTS_DATA = {
    ],
    "description": "18+",
    "soldOut": false,
-   "id": 191,
+   "id": 115,
    "shortDesc": "Indie / Alt show at The Regent Theater · 18+ — via Oh My Rockness"
   },
   {
@@ -4917,7 +2999,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Improv comedy based on your terrible month featuring some of the best comedians in Los Angeles",
    "soldOut": false,
-   "id": 192,
+   "id": 116,
    "shortDesc": "Improv comedy based on your terrible month featuring some of the best comedians in Los Angeles — via Eventbrite"
   },
   {
@@ -4945,7 +3027,7 @@ window.EVENTS_DATA = {
    ],
    "description": "18+",
    "soldOut": false,
-   "id": 193,
+   "id": 117,
    "shortDesc": "Indie / Alt show at Fonda Theatre · 18+ — via Oh My Rockness"
   },
   {
@@ -4977,35 +3059,8 @@ window.EVENTS_DATA = {
    ],
    "description": "",
    "soldOut": false,
-   "id": 194,
+   "id": 118,
    "shortDesc": "Indie / Alt show at Plaza Night Club and Dance Hall — via Oh My Rockness"
-  },
-  {
-   "source": "ohmyrockness",
-   "sourceLabel": "Oh My Rockness",
-   "org": null,
-   "title": "Robert Glasper",
-   "artists": [
-    "Robert Glasper"
-   ],
-   "url": "https://losangeles.ohmyrockness.com/shows/481685-robert-glasper-blue-note-los-angeles",
-   "ticketUrl": "https://ticketmaster.evyy.net/c/255026/264167/4272?subId1=la&u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Frobert-glasper-holiday-residency-blue-note-los-angeles-tickets%2F14341654",
-   "imageUrl": null,
-   "date": "2026-12-10",
-   "time": "21:30",
-   "venue": "Blue Note Los Angeles",
-   "address": "6372 Sunset Blvd, Los Angeles, CA 90028",
-   "isFree": null,
-   "priceText": "",
-   "category": "music",
-   "subcategory": null,
-   "genres": [
-    "Indie / Alt"
-   ],
-   "description": "All Ages",
-   "soldOut": false,
-   "id": 195,
-   "shortDesc": "Indie / Alt show at Blue Note Los Angeles · All Ages — via Oh My Rockness"
   },
   {
    "source": "ohmyrockness",
@@ -5032,7 +3087,7 @@ window.EVENTS_DATA = {
    ],
    "description": "",
    "soldOut": false,
-   "id": 196,
+   "id": 119,
    "shortDesc": "Indie / Alt show at Moroccan Lounge — via Oh My Rockness"
   },
   {
@@ -5055,7 +3110,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Tragedy + Time Holiday Edition Your favorite comics, dark jokes and festive nonsense. Come laugh it out before you have to see your family!",
    "soldOut": false,
-   "id": 197,
+   "id": 120,
    "shortDesc": "Tragedy + Time Holiday Edition Your favorite comics, dark jokes and festive nonsense. Come laugh it out… — via Eventbrite"
   },
   {
@@ -5078,7 +3133,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "A series of art, music, and community experiences that celebrate creativity, connection, and personal growth.",
    "soldOut": false,
-   "id": 198,
+   "id": 121,
    "shortDesc": "A series of art, music, and community experiences that celebrate creativity, connection, and personal growth. — via Eventbrite"
   },
   {
@@ -5106,7 +3161,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 199,
+   "id": 122,
    "shortDesc": "Indie / Alt show at El Cid · All Ages — via Oh My Rockness"
   },
   {
@@ -5135,7 +3190,7 @@ window.EVENTS_DATA = {
    ],
    "description": "21+",
    "soldOut": false,
-   "id": 200,
+   "id": 123,
    "shortDesc": "Indie / Alt show at Permanent Records Roadhouse · 21+ — via Oh My Rockness"
   },
   {
@@ -5172,7 +3227,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 201,
+   "id": 124,
    "shortDesc": "Indie / Alt show at Silverlake Community Church · All Ages — via Oh My Rockness"
   },
   {
@@ -5201,7 +3256,7 @@ window.EVENTS_DATA = {
    ],
    "description": "",
    "soldOut": false,
-   "id": 202,
+   "id": 125,
    "shortDesc": "Indie / Alt show at Moroccan Lounge — via Oh My Rockness"
   },
   {
@@ -5229,7 +3284,7 @@ window.EVENTS_DATA = {
    ],
    "description": "",
    "soldOut": false,
-   "id": 203,
+   "id": 126,
    "shortDesc": "Indie / Alt show at Moroccan Lounge — via Oh My Rockness"
   },
   {
@@ -5255,7 +3310,7 @@ window.EVENTS_DATA = {
    ],
    "description": "Thirsty Heroes bring high-energy rock, pop & dance covers to Mom Said Yes Pizza Torrance. Live music in the South Bay. GA · Standing Room.",
    "soldOut": false,
-   "id": 204,
+   "id": 127,
    "shortDesc": "Thirsty Heroes bring high-energy rock, pop & dance covers to Mom Said Yes Pizza Torrance. Live music in the… — via Eventbrite"
   },
   {
@@ -5278,7 +3333,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Matt, Garrett, and Sam are performing our half hour stand-up sets, filmed to forever live on in all its glory",
    "soldOut": false,
-   "id": 205,
+   "id": 128,
    "shortDesc": "Matt, Garrett, and Sam are performing our half hour stand-up sets, filmed to forever live on in all its glory — via Eventbrite"
   },
   {
@@ -5303,7 +3358,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Screening",
    "soldOut": false,
-   "id": 206,
+   "id": 129,
    "shortDesc": "Screening at The Nimoy — via CAP UCLA"
   },
   {
@@ -5330,7 +3385,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 207,
+   "id": 130,
    "shortDesc": "Indie / Alt show at Blue Note Los Angeles · All Ages — via Oh My Rockness"
   },
   {
@@ -5341,7 +3396,7 @@ window.EVENTS_DATA = {
    "artists": [
     "Jim James (solo acoustic)"
    ],
-   "url": "https://losangeles.ohmyrockness.com/shows/476230-jim-james-solo-acoustic-glendale-presbyterian-church",
+   "url": "http://ohmyrockness.com/shows/476230-jim-james-solo-acoustic-glendale-presbyterian-church",
    "ticketUrl": "https://dice.fm/event/avr8ax-jim-james-solo-acoustic-wowed-out-tour-11th-dec-glendale-presbyterian-church-glendale-tickets",
    "imageUrl": null,
    "date": "2026-12-11",
@@ -5357,35 +3412,8 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 208,
+   "id": 131,
    "shortDesc": "Folk / Country show at Glendale Presbyterian Church · All Ages — via Oh My Rockness"
-  },
-  {
-   "source": "ohmyrockness",
-   "sourceLabel": "Oh My Rockness",
-   "org": null,
-   "title": "Storefront Church",
-   "artists": [
-    "Storefront Church"
-   ],
-   "url": "https://losangeles.ohmyrockness.com/shows/479753-storefront-church-gold-diggers",
-   "ticketUrl": "https://dice.fm/event/nvxrl3-storefront-church-11th-dec-gold-diggers-los-angeles-tickets",
-   "imageUrl": null,
-   "date": "2026-12-11",
-   "time": "19:00",
-   "venue": "Gold-Diggers",
-   "address": "5632 Santa Monica Blvd, Los Angeles, CA 90038",
-   "isFree": null,
-   "priceText": "",
-   "category": "music",
-   "subcategory": null,
-   "genres": [
-    "Indie / Alt"
-   ],
-   "description": "21+",
-   "soldOut": false,
-   "id": 209,
-   "shortDesc": "Indie / Alt show at Gold-Diggers · 21+ — via Oh My Rockness"
   },
   {
    "source": "ohmyrockness",
@@ -5414,7 +3442,34 @@ window.EVENTS_DATA = {
    ],
    "description": "21+",
    "soldOut": false,
-   "id": 210,
+   "id": 132,
+   "shortDesc": "Indie / Alt show at Gold-Diggers · 21+ — via Oh My Rockness"
+  },
+  {
+   "source": "ohmyrockness",
+   "sourceLabel": "Oh My Rockness",
+   "org": null,
+   "title": "Storefront Church",
+   "artists": [
+    "Storefront Church"
+   ],
+   "url": "https://losangeles.ohmyrockness.com/shows/479753-storefront-church-gold-diggers",
+   "ticketUrl": "https://dice.fm/event/nvxrl3-storefront-church-11th-dec-gold-diggers-los-angeles-tickets",
+   "imageUrl": null,
+   "date": "2026-12-11",
+   "time": "19:00",
+   "venue": "Gold-Diggers",
+   "address": "5632 Santa Monica Blvd, Los Angeles, CA 90038",
+   "isFree": null,
+   "priceText": "",
+   "category": "music",
+   "subcategory": null,
+   "genres": [
+    "Indie / Alt"
+   ],
+   "description": "21+",
+   "soldOut": false,
+   "id": 133,
    "shortDesc": "Indie / Alt show at Gold-Diggers · 21+ — via Oh My Rockness"
   },
   {
@@ -5443,7 +3498,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 211,
+   "id": 134,
    "shortDesc": "Indie / Alt show at Oblivion  · All Ages — via Oh My Rockness"
   },
   {
@@ -5471,7 +3526,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 212,
+   "id": 135,
    "shortDesc": "Indie / Alt show at Teragram Ballroom · All Ages — via Oh My Rockness"
   },
   {
@@ -5498,7 +3553,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 213,
+   "id": 136,
    "shortDesc": "Indie / Alt show at The Belasco · All Ages — via Oh My Rockness"
   },
   {
@@ -5526,7 +3581,7 @@ window.EVENTS_DATA = {
    ],
    "description": "",
    "soldOut": false,
-   "id": 214,
+   "id": 137,
    "shortDesc": "Indie / Alt show at The Echo — via Oh My Rockness"
   },
   {
@@ -5555,7 +3610,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 215,
+   "id": 138,
    "shortDesc": "Indie / Alt show at The Glass House · All Ages — via Oh My Rockness"
   },
   {
@@ -5582,7 +3637,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 216,
+   "id": 139,
    "shortDesc": "Indie / Alt show at The Observatory · All Ages — via Oh My Rockness"
   },
   {
@@ -5610,7 +3665,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 217,
+   "id": 140,
    "shortDesc": "Indie / Alt show at The Observatory · All Ages — via Oh My Rockness"
   },
   {
@@ -5637,7 +3692,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 218,
+   "id": 141,
    "shortDesc": "Indie / Alt show at The Palace Theatre · All Ages — via Oh My Rockness"
   },
   {
@@ -5666,7 +3721,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 219,
+   "id": 142,
    "shortDesc": "Indie / Alt show at The Regent Theater · All Ages — via Oh My Rockness"
   },
   {
@@ -5693,7 +3748,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 220,
+   "id": 143,
    "shortDesc": "Indie / Alt show at Troubadour · All Ages — via Oh My Rockness"
   },
   {
@@ -5721,7 +3776,7 @@ window.EVENTS_DATA = {
    ],
    "description": "21+",
    "soldOut": false,
-   "id": 221,
+   "id": 144,
    "shortDesc": "Indie / Alt show at Zebulon · 21+ — via Oh My Rockness"
   },
   {
@@ -5748,7 +3803,7 @@ window.EVENTS_DATA = {
    ],
    "description": "Experience an elegant night of jazz, soul & R&B with singer-songwriter Chrissy Renick, paired with Italian food, wine, and live music.",
    "soldOut": false,
-   "id": 222,
+   "id": 145,
    "shortDesc": "Experience an elegant night of jazz, soul & R&B with singer-songwriter Chrissy Renick, paired with Italian… — via Eventbrite"
   },
   {
@@ -5771,7 +3826,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "YOU CHOOSE WHO DIES!",
    "soldOut": false,
-   "id": 223,
+   "id": 146,
    "shortDesc": "YOU CHOOSE WHO DIES! — via Eventbrite"
   },
   {
@@ -5794,7 +3849,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "I rented out the Lyric Hyperion and I am gonna do a taping and put it out on Youtube cause that is the pretty much the game of Stand up now",
    "soldOut": false,
-   "id": 224,
+   "id": 147,
    "shortDesc": "I rented out the Lyric Hyperion and I am gonna do a taping and put it out on Youtube cause that is the pretty… — via Eventbrite"
   },
   {
@@ -5817,7 +3872,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Calling all Improv Teams! Come join us for our Improv Team Jam! Bring your team, or form one there and get some stage time!",
    "soldOut": false,
-   "id": 225,
+   "id": 148,
    "shortDesc": "Calling all Improv Teams! Come join us for our Improv Team Jam! Bring your team, or form one there and get… — via Eventbrite"
   },
   {
@@ -5840,7 +3895,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Join Us For Our Monthly Open Mic! Open to everyone and free to attend!",
    "soldOut": false,
-   "id": 226,
+   "id": 149,
    "shortDesc": "Join Us For Our Monthly Open Mic! Open to everyone and free to attend! — via Eventbrite"
   },
   {
@@ -5863,7 +3918,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Village Well's monthly open mic night!",
    "soldOut": false,
-   "id": 227,
+   "id": 150,
    "shortDesc": "Village Well's monthly open mic night! — via Eventbrite"
   },
   {
@@ -5890,7 +3945,7 @@ window.EVENTS_DATA = {
    ],
    "description": "From French Chamber Music to American Jazz and Soul; performed by students from the Piano Accompanying class, directed by Dr. Jocelyn Chang",
    "soldOut": false,
-   "id": 228,
+   "id": 151,
    "shortDesc": "From French Chamber Music to American Jazz and Soul; performed by students from the Piano Accompanying class… — via Eventbrite"
   },
   {
@@ -5917,7 +3972,7 @@ window.EVENTS_DATA = {
    ],
    "description": "ZULU ALI GROUP is a highly skilled instrumental ensemble from Long Beach that performs Jazz, Latin, Salsa, Funk, Hip-Hop and Fusion",
    "soldOut": false,
-   "id": 229,
+   "id": 152,
    "shortDesc": "ZULU ALI GROUP is a highly skilled instrumental ensemble from Long Beach that performs Jazz, Latin, Salsa… — via Eventbrite"
   },
   {
@@ -5940,7 +3995,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Mosaic presents Miracle at Gate 34, a new, family-friendly Christmas musical comedy, live at the historic Rialto Theatre in South Pasadena.",
    "soldOut": false,
-   "id": 230,
+   "id": 153,
    "shortDesc": "Mosaic presents Miracle at Gate 34, a new, family-friendly Christmas musical comedy, live at the historic… — via Eventbrite"
   },
   {
@@ -5967,7 +4022,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 231,
+   "id": 154,
    "shortDesc": "Indie / Alt show at Los Angeles Memorial Coliseum · All Ages — via Oh My Rockness"
   },
   {
@@ -5990,7 +4045,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "A Night of Stand-Up Comedy & Live Jazz at The Hollywood Roosevelt!",
    "soldOut": false,
-   "id": 232,
+   "id": 155,
    "shortDesc": "A Night of Stand-Up Comedy & Live Jazz at The Hollywood Roosevelt! — via Eventbrite"
   },
   {
@@ -6013,7 +4068,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Join us for a staged reading of the new play, Hemings, by Miriam Randolph, followed by a tasting series by renowned chef Martin Draluck.",
    "soldOut": false,
-   "id": 233,
+   "id": 156,
    "shortDesc": "Join us for a staged reading of the new play, Hemings, by Miriam Randolph, followed by a tasting series by… — via Eventbrite"
   },
   {
@@ -6036,7 +4091,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "A scathing new comedy about small-town politics and real-world power",
    "soldOut": false,
-   "id": 234,
+   "id": 157,
    "shortDesc": "A scathing new comedy about small-town politics and real-world power — via Eventbrite"
   },
   {
@@ -6066,7 +4121,7 @@ window.EVENTS_DATA = {
    ],
    "description": "21+",
    "soldOut": false,
-   "id": 235,
+   "id": 158,
    "shortDesc": "Indie / Alt show at 2220 Arts + Archives · 21+ — via Oh My Rockness"
   },
   {
@@ -6095,7 +4150,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 236,
+   "id": 159,
    "shortDesc": "Indie / Alt show at Fox Theater Pomona · All Ages — via Oh My Rockness"
   },
   {
@@ -6123,7 +4178,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 237,
+   "id": 160,
    "shortDesc": "Indie / Alt show at Hollywood Palladium · All Ages — via Oh My Rockness"
   },
   {
@@ -6153,7 +4208,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 238,
+   "id": 161,
    "shortDesc": "Indie / Alt show at Non Plus Ultra · All Ages — via Oh My Rockness"
   },
   {
@@ -6181,7 +4236,7 @@ window.EVENTS_DATA = {
    ],
    "description": "",
    "soldOut": false,
-   "id": 239,
+   "id": 162,
    "shortDesc": "Indie / Alt show at Pacific Electric — via Oh My Rockness"
   },
   {
@@ -6209,7 +4264,7 @@ window.EVENTS_DATA = {
    ],
    "description": "21+",
    "soldOut": false,
-   "id": 240,
+   "id": 163,
    "shortDesc": "Indie / Alt show at The Mint · 21+ — via Oh My Rockness"
   },
   {
@@ -6238,7 +4293,7 @@ window.EVENTS_DATA = {
    ],
    "description": "21+",
    "soldOut": false,
-   "id": 241,
+   "id": 164,
    "shortDesc": "Indie / Alt show at The Sardine · 21+ — via Oh My Rockness"
   },
   {
@@ -6266,7 +4321,7 @@ window.EVENTS_DATA = {
    ],
    "description": "21+",
    "soldOut": false,
-   "id": 242,
+   "id": 165,
    "shortDesc": "Indie / Alt show at The Venice West · 21+ — via Oh My Rockness"
   },
   {
@@ -6295,7 +4350,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 243,
+   "id": 166,
    "shortDesc": "Indie / Alt show at The World Stage · All Ages — via Oh My Rockness"
   },
   {
@@ -6318,7 +4373,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Live music from MindFree at Shadow Grove Brewing, starting at 8 PM. Free to attend — grab a beer and enjoy the show.",
    "soldOut": false,
-   "id": 244,
+   "id": 167,
    "shortDesc": "Live music from MindFree at Shadow Grove Brewing, starting at 8 PM. Free to attend — grab a beer and enjoy… — via Eventbrite"
   },
   {
@@ -6341,7 +4396,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Before they were Hollywood legends, Matt and Ben were just two struggling actors. Until one mysterious screenplay changed everything.",
    "soldOut": false,
-   "id": 245,
+   "id": 168,
    "shortDesc": "Before they were Hollywood legends, Matt and Ben were just two struggling actors. Until one mysterious… — via Eventbrite"
   },
   {
@@ -6364,7 +4419,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Join Pleather every second Friday at 8:00pm for a new haunted variety show featuring our favorite boo-tiful guests!",
    "soldOut": false,
-   "id": 246,
+   "id": 169,
    "shortDesc": "Join Pleather every second Friday at 8:00pm for a new haunted variety show featuring our favorite boo-tiful… — via Eventbrite"
   },
   {
@@ -6387,7 +4442,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Amazing lineup and speakeasy vibes - a monthly comedy show in the heart of Hollywood",
    "soldOut": false,
-   "id": 247,
+   "id": 170,
    "shortDesc": "Amazing lineup and speakeasy vibes - a monthly comedy show in the heart of Hollywood — via Eventbrite"
   },
   {
@@ -6415,7 +4470,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 248,
+   "id": 171,
    "shortDesc": "Indie / Alt show at Pappy & Harriet's · All Ages — via Oh My Rockness"
   },
   {
@@ -6443,7 +4498,7 @@ window.EVENTS_DATA = {
    ],
    "description": "18+",
    "soldOut": false,
-   "id": 249,
+   "id": 172,
    "shortDesc": "Indie / Alt show at Fonda Theatre · 18+ — via Oh My Rockness"
   },
   {
@@ -6470,7 +4525,7 @@ window.EVENTS_DATA = {
    ],
    "description": "21+",
    "soldOut": false,
-   "id": 250,
+   "id": 173,
    "shortDesc": "Experimental show at Permanent Records Roadhouse · 21+ — via Oh My Rockness"
   },
   {
@@ -6493,7 +4548,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Mama Bird presents their monthly improv show. With special guests!",
    "soldOut": false,
-   "id": 251,
+   "id": 174,
    "shortDesc": "Mama Bird presents their monthly improv show. With special guests! — via Eventbrite"
   },
   {
@@ -6520,7 +4575,7 @@ window.EVENTS_DATA = {
    ],
    "description": "join the ideal pedestrian at the Viper Room Lounge for an engaging evening of original music that draws from folk, rock, soul, funk and R&B.",
    "soldOut": false,
-   "id": 252,
+   "id": 175,
    "shortDesc": "join the ideal pedestrian at the Viper Room Lounge for an engaging evening of original music that draws from… — via Eventbrite"
   },
   {
@@ -6547,7 +4602,7 @@ window.EVENTS_DATA = {
    ],
    "description": "",
    "soldOut": false,
-   "id": 253,
+   "id": 176,
    "shortDesc": "Indie / Alt show at Moroccan Lounge — via Oh My Rockness"
   },
   {
@@ -6573,7 +4628,7 @@ window.EVENTS_DATA = {
    ],
    "description": "UNDERGROUND - the legendary LA dance party this FRIDAY! Indie, Post-Punk, BritPop, New/Dark Wave, Synthpop/Electro, 80s-Now Dance Party!",
    "soldOut": false,
-   "id": 254,
+   "id": 177,
    "shortDesc": "UNDERGROUND - the legendary LA dance party this FRIDAY! Indie, Post-Punk, BritPop, New/Dark Wave… — via Eventbrite"
   },
   {
@@ -6596,7 +4651,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "A Cyberpunk 2077 DJ Dance Night Experience",
    "soldOut": false,
-   "id": 255,
+   "id": 178,
    "shortDesc": "A Cyberpunk 2077 DJ Dance Night Experience — via Eventbrite"
   },
   {
@@ -6623,7 +4678,7 @@ window.EVENTS_DATA = {
    ],
    "description": "21+",
    "soldOut": false,
-   "id": 256,
+   "id": 179,
    "shortDesc": "Electronic show at Limelight Mammoth  · 21+ — via Oh My Rockness"
   },
   {
@@ -6646,7 +4701,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Get ready to laugh your socks off with Permission Slip, the stand-up show that’s all about breaking the rules and cracking jokes.",
    "soldOut": false,
-   "id": 257,
+   "id": 180,
    "shortDesc": "Get ready to laugh your socks off with Permission Slip, the stand-up show that’s all about breaking the rules… — via Eventbrite"
   },
   {
@@ -6669,7 +4724,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "The hottest improv in LA",
    "soldOut": false,
-   "id": 258,
+   "id": 181,
    "shortDesc": "The hottest improv in LA — via Eventbrite"
   },
   {
@@ -6694,7 +4749,7 @@ window.EVENTS_DATA = {
    ],
    "description": "Twilight Rave: Blood Moon",
    "soldOut": false,
-   "id": 259,
+   "id": 182,
    "shortDesc": "Twilight Rave: Blood Moon — via Eventbrite"
   },
   {
@@ -6717,7 +4772,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Join us at a penthouse nightclub featuring an open air dance floor & skyline views of DTLA on Friday, Dec.11th",
    "soldOut": false,
-   "id": 260,
+   "id": 183,
    "shortDesc": "Join us at a penthouse nightclub featuring an open air dance floor & skyline views of DTLA on Friday, Dec.11th — via Eventbrite"
   },
   {
@@ -6744,7 +4799,7 @@ window.EVENTS_DATA = {
    ],
    "description": "18+FRIDAY WE LOVE LA LOS GLOBOS HIP HOP | REGGEATON| EDM FREE GUEST LIST RSVP TABLES $300 VODKA OR TEQUILA (626)347-0567",
    "soldOut": false,
-   "id": 261,
+   "id": 184,
    "shortDesc": "18+FRIDAY WE LOVE LA LOS GLOBOS HIP HOP | REGGEATON| EDM FREE GUEST LIST RSVP TABLES $300 VODKA OR TEQUILA… — via Eventbrite"
   },
   {
@@ -6769,7 +4824,7 @@ window.EVENTS_DATA = {
    ],
    "description": "Catch Berlin-based DJ and producer Oliver Koletzki at ORIGIN in Los Angeles.",
    "soldOut": false,
-   "id": 262,
+   "id": 185,
    "shortDesc": "Catch Berlin-based DJ and producer Oliver Koletzki at ORIGIN in Los Angeles. — via Eventbrite"
   },
   {
@@ -6792,7 +4847,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Good Fat is a late night comedy show featuring Standup, Animation, and Sketch.",
    "soldOut": false,
-   "id": 263,
+   "id": 186,
    "shortDesc": "Good Fat is a late night comedy show featuring Standup, Animation, and Sketch. — via Eventbrite"
   },
   {
@@ -6817,7 +4872,7 @@ window.EVENTS_DATA = {
    ],
    "description": "Join Giselle at the iconic Viper Room for a night of live music! Full band! 21+ show!",
    "soldOut": false,
-   "id": 264,
+   "id": 187,
    "shortDesc": "Join Giselle at the iconic Viper Room for a night of live music! Full band! 21+ show! — via Eventbrite"
   },
   {
@@ -6840,47 +4895,8 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "MU Heels is a high-energy dance class for confidence, healing, and connection. All levels welcome—move boldly, feel stronger. ✨",
    "soldOut": false,
-   "id": 265,
+   "id": 188,
    "shortDesc": "MU Heels is a high-energy dance class for confidence, healing, and connection. All levels welcome—move… — via Eventbrite"
-  },
-  {
-   "source": "ohmyrockness",
-   "sourceLabel": "Oh My Rockness",
-   "org": null,
-   "title": "Death Threat + Fatal Realm + Seahaven + Like It Or Not + Sin Against Sin + Laid 2 Rest + Bad Beat + C4 + Living Weapon + Uno A Uno + Leave No Doubt + Scorched Earth Policy + Lockslip",
-   "artists": [
-    "Death Threat",
-    "Fatal Realm",
-    "Seahaven",
-    "Like It Or Not",
-    "Sin Against Sin",
-    "Laid 2 Rest",
-    "Bad Beat",
-    "C4",
-    "Living Weapon",
-    "Uno A Uno",
-    "Leave No Doubt",
-    "Scorched Earth Policy",
-    "Lockslip"
-   ],
-   "url": "https://losangeles.ohmyrockness.com/shows/482775-death-threat-fatal-realm-seahaven-like-it-or-not-sin-against-sin-laid-2-rest-bad-beat-c4-living-weapon-uno-a-uno-leave-no-doubt-scorched-earth-policy-lockslip-the-belasco",
-   "ticketUrl": "https://ticketmaster.evyy.net/c/255026/264167/4272?subId1=la&u=https%3A%2F%2Fwww.ticketmaster.com%2Ffor-the-children-sos-booking-toy-los-angeles-california-12-12-2026%2Fevent%2F09006564C1D4BFBE",
-   "imageUrl": null,
-   "date": "2026-12-12",
-   "time": "12:00",
-   "venue": "The Belasco",
-   "address": "1050 South Hill Street, Los Angeles, CA 90015",
-   "isFree": null,
-   "priceText": "",
-   "category": "music",
-   "subcategory": null,
-   "genres": [
-    "Indie / Alt"
-   ],
-   "description": "All Ages",
-   "soldOut": false,
-   "id": 266,
-   "shortDesc": "Indie / Alt show at The Belasco · All Ages — via Oh My Rockness"
   },
   {
    "source": "ohmyrockness",
@@ -6921,8 +4937,47 @@ window.EVENTS_DATA = {
    ],
    "description": "",
    "soldOut": false,
-   "id": 267,
+   "id": 189,
    "shortDesc": "Indie / Alt show at The Belasco — via Oh My Rockness"
+  },
+  {
+   "source": "ohmyrockness",
+   "sourceLabel": "Oh My Rockness",
+   "org": null,
+   "title": "Death Threat + Fatal Realm + Seahaven + Like It Or Not + Sin Against Sin + Laid 2 Rest + Bad Beat + C4 + Living Weapon + Uno A Uno + Leave No Doubt + Scorched Earth Policy + Lockslip",
+   "artists": [
+    "Death Threat",
+    "Fatal Realm",
+    "Seahaven",
+    "Like It Or Not",
+    "Sin Against Sin",
+    "Laid 2 Rest",
+    "Bad Beat",
+    "C4",
+    "Living Weapon",
+    "Uno A Uno",
+    "Leave No Doubt",
+    "Scorched Earth Policy",
+    "Lockslip"
+   ],
+   "url": "https://losangeles.ohmyrockness.com/shows/482775-death-threat-fatal-realm-seahaven-like-it-or-not-sin-against-sin-laid-2-rest-bad-beat-c4-living-weapon-uno-a-uno-leave-no-doubt-scorched-earth-policy-lockslip-the-belasco",
+   "ticketUrl": "https://ticketmaster.evyy.net/c/255026/264167/4272?subId1=la&u=https%3A%2F%2Fwww.ticketmaster.com%2Ffor-the-children-sos-booking-toy-los-angeles-california-12-12-2026%2Fevent%2F09006564C1D4BFBE",
+   "imageUrl": null,
+   "date": "2026-12-12",
+   "time": "12:00",
+   "venue": "The Belasco",
+   "address": "1050 South Hill Street, Los Angeles, CA 90015",
+   "isFree": null,
+   "priceText": "",
+   "category": "music",
+   "subcategory": null,
+   "genres": [
+    "Indie / Alt"
+   ],
+   "description": "All Ages",
+   "soldOut": false,
+   "id": 190,
+   "shortDesc": "Indie / Alt show at The Belasco · All Ages — via Oh My Rockness"
   },
   {
    "source": "eventbrite",
@@ -6946,7 +5001,7 @@ window.EVENTS_DATA = {
    ],
    "description": "Get ready to swing into your Saturday with an afternoon of big band jazz, outrageous energy, and iconic tunes.",
    "soldOut": false,
-   "id": 268,
+   "id": 191,
    "shortDesc": "Get ready to swing into your Saturday with an afternoon of big band jazz, outrageous energy, and iconic tunes. — via Eventbrite"
   },
   {
@@ -6971,7 +5026,7 @@ window.EVENTS_DATA = {
    ],
    "description": "Join us for a festive afternoon of holiday tunes and patriotic vibes as we celebrate Christmas Joy and America 250!",
    "soldOut": false,
-   "id": 269,
+   "id": 192,
    "shortDesc": "Join us for a festive afternoon of holiday tunes and patriotic vibes as we celebrate Christmas Joy and… — via Eventbrite"
   },
   {
@@ -6994,7 +5049,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Join us for our 15th annual winter concert in Koreatown!",
    "soldOut": false,
-   "id": 270,
+   "id": 193,
    "shortDesc": "Join us for our 15th annual winter concert in Koreatown! — via Eventbrite"
   },
   {
@@ -7019,7 +5074,7 @@ window.EVENTS_DATA = {
    ],
    "description": "Join Encore Chorale singers for a free concert bursting with the energy of the season!",
    "soldOut": false,
-   "id": 271,
+   "id": 194,
    "shortDesc": "Join Encore Chorale singers for a free concert bursting with the energy of the season! — via Eventbrite"
   },
   {
@@ -7044,7 +5099,7 @@ window.EVENTS_DATA = {
    ],
    "description": "Celebrate Christmas with Handel’s Messiah in Mandarin, performed by the FEC Combined Choir & Orchestra, 4PM. 歡迎參加《彌賽亞》聖誕音樂會 Dinner follows.",
    "soldOut": false,
-   "id": 272,
+   "id": 195,
    "shortDesc": "Celebrate Christmas with Handel’s Messiah in Mandarin, performed by the FEC Combined Choir & Orchestra, 4PM… — via Eventbrite"
   },
   {
@@ -7067,7 +5122,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "The Foothills Community Choir presents their annual winter choir concert, \"Once Upon A December.\"",
    "soldOut": false,
-   "id": 273,
+   "id": 196,
    "shortDesc": "The Foothills Community Choir presents their annual winter choir concert, \"Once Upon A December.\" — via Eventbrite"
   },
   {
@@ -7093,7 +5148,7 @@ window.EVENTS_DATA = {
    ],
    "description": "TOMMY CASTRO - FAMED BLUES & SOUL GUITAR GREAT - in Arcadia!",
    "soldOut": false,
-   "id": 274,
+   "id": 197,
    "shortDesc": "TOMMY CASTRO - FAMED BLUES & SOUL GUITAR GREAT - in Arcadia! — via Eventbrite"
   },
   {
@@ -7120,7 +5175,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 275,
+   "id": 198,
    "shortDesc": "Indie / Alt show at Echoplex · All Ages — via Oh My Rockness"
   },
   {
@@ -7138,7 +5193,7 @@ window.EVENTS_DATA = {
     "Almost Monday",
     "The Linda Lindas"
    ],
-   "url": "https://losangeles.ohmyrockness.com/shows/480910-foo-fighters-weezer-sublime-interpol-joyce-manor-julia-wolf-almost-monday-the-linda-lindas-kia-forum",
+   "url": "http://ohmyrockness.com/shows/480910-foo-fighters-weezer-sublime-interpol-joyce-manor-julia-wolf-almost-monday-the-linda-lindas-kia-forum",
    "ticketUrl": "https://ticketmaster.evyy.net/c/255026/264167/4272?subId1=la&u=https%3A%2F%2Fwww.ticketmaster.com%2Fkia-forum-tickets-inglewood%2Fvenue%2F73750",
    "imageUrl": null,
    "date": "2026-12-12",
@@ -7154,7 +5209,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 276,
+   "id": 199,
    "shortDesc": "Indie / Alt show at Kia Forum · All Ages — via Oh My Rockness"
   },
   {
@@ -7181,7 +5236,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 277,
+   "id": 200,
    "shortDesc": "Indie / Alt show at Largo · All Ages — via Oh My Rockness"
   },
   {
@@ -7210,7 +5265,7 @@ window.EVENTS_DATA = {
    ],
    "description": "21+",
    "soldOut": false,
-   "id": 278,
+   "id": 201,
    "shortDesc": "Indie / Alt show at Permanent Records Roadhouse · 21+ — via Oh My Rockness"
   },
   {
@@ -7233,7 +5288,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "A Christmas concert under the sky with music.",
    "soldOut": false,
-   "id": 279,
+   "id": 202,
    "shortDesc": "A Christmas concert under the sky with music. — via Eventbrite"
   },
   {
@@ -7256,7 +5311,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Come join us for an wonderful night of music at the Westside Youth Orchestra Fall Concert - don't miss it!",
    "soldOut": false,
-   "id": 280,
+   "id": 203,
    "shortDesc": "Come join us for an wonderful night of music at the Westside Youth Orchestra Fall Concert - don't miss it! — via Eventbrite"
   },
   {
@@ -7283,7 +5338,7 @@ window.EVENTS_DATA = {
    ],
    "description": "A night of experimental electronic music with modern classical sensibilities.",
    "soldOut": false,
-   "id": 281,
+   "id": 204,
    "shortDesc": "A night of experimental electronic music with modern classical sensibilities. — via Eventbrite"
   },
   {
@@ -7306,7 +5361,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Line Dancing with Itching To Dance®, Caleb Crump & Friends at the Hilton Garden Inn,Marina Del Rey on Saturday Dec 12, 2026 from 6PM to 9PM",
    "soldOut": false,
-   "id": 282,
+   "id": 205,
    "shortDesc": "Line Dancing with Itching To Dance®, Caleb Crump & Friends at the Hilton Garden Inn,Marina Del Rey on… — via Eventbrite"
   },
   {
@@ -7334,7 +5389,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 283,
+   "id": 206,
    "shortDesc": "Indie / Alt show at Moroccan Lounge · All Ages — via Oh My Rockness"
   },
   {
@@ -7359,7 +5414,7 @@ window.EVENTS_DATA = {
    ],
    "description": "Get ready to scream along and rock out live with FAH-Q’s wildest set yet!",
    "soldOut": false,
-   "id": 284,
+   "id": 207,
    "shortDesc": "Get ready to scream along and rock out live with FAH-Q’s wildest set yet! — via Eventbrite"
   },
   {
@@ -7382,7 +5437,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Join us in Whittier for a fun night of dancing with a free salsa class, great music, and a welcoming community, no partner needed!",
    "soldOut": false,
-   "id": 285,
+   "id": 208,
    "shortDesc": "Join us in Whittier for a fun night of dancing with a free salsa class, great music, and a welcoming… — via Eventbrite"
   },
   {
@@ -7405,7 +5460,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "6:30PM 入场, 7:00PM演出开始, 演出时长一个半小时左右。 无低消! 无低消! 无低消! 无低消!",
    "soldOut": false,
-   "id": 286,
+   "id": 209,
    "shortDesc": "6:30PM 入场, 7:00PM演出开始, 演出时长一个半小时左右。 无低消! 无低消! 无低消! 无低消! — via Eventbrite"
   },
   {
@@ -7432,7 +5487,7 @@ window.EVENTS_DATA = {
    ],
    "description": "",
    "soldOut": false,
-   "id": 287,
+   "id": 210,
    "shortDesc": "Indie / Alt show at Above The Bridge — via Oh My Rockness"
   },
   {
@@ -7460,7 +5515,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 288,
+   "id": 211,
    "shortDesc": "Indie / Alt show at Lodge Room · All Ages — via Oh My Rockness"
   },
   {
@@ -7489,7 +5544,7 @@ window.EVENTS_DATA = {
    ],
    "description": "",
    "soldOut": false,
-   "id": 289,
+   "id": 212,
    "shortDesc": "Indie / Alt show at Non Plus Ultra — via Oh My Rockness"
   },
   {
@@ -7518,7 +5573,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 290,
+   "id": 213,
    "shortDesc": "Indie / Alt show at Oblivion  · All Ages — via Oh My Rockness"
   },
   {
@@ -7547,7 +5602,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 291,
+   "id": 214,
    "shortDesc": "Indie / Alt show at Sid The Cat Auditorium · All Ages — via Oh My Rockness"
   },
   {
@@ -7575,8 +5630,35 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 292,
+   "id": 215,
    "shortDesc": "Indie / Alt show at Teragram Ballroom · All Ages — via Oh My Rockness"
+  },
+  {
+   "source": "ohmyrockness",
+   "sourceLabel": "Oh My Rockness",
+   "org": null,
+   "title": "Couch Dog",
+   "artists": [
+    "Couch Dog"
+   ],
+   "url": "https://losangeles.ohmyrockness.com/shows/481241-couch-dog-the-observatory",
+   "ticketUrl": "https://ticketmaster.evyy.net/c/255026/264167/4272?subId1=la&u=https%3A%2F%2Fwww.ticketmaster.com%2Fcouch-dog-santa-ana-california-12-12-2026%2Fevent%2F09006522A7CC6820",
+   "imageUrl": null,
+   "date": "2026-12-12",
+   "time": "19:00",
+   "venue": "The Observatory",
+   "address": "3503 S. Harbor Blvd., Santa Ana, CA 92704",
+   "isFree": null,
+   "priceText": "",
+   "category": "music",
+   "subcategory": null,
+   "genres": [
+    "Indie / Alt"
+   ],
+   "description": "All Ages",
+   "soldOut": false,
+   "id": 216,
+   "shortDesc": "Indie / Alt show at The Observatory · All Ages — via Oh My Rockness"
   },
   {
    "source": "ohmyrockness",
@@ -7603,34 +5685,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 293,
-   "shortDesc": "Indie / Alt show at The Observatory · All Ages — via Oh My Rockness"
-  },
-  {
-   "source": "ohmyrockness",
-   "sourceLabel": "Oh My Rockness",
-   "org": null,
-   "title": "Couch Dog",
-   "artists": [
-    "Couch Dog"
-   ],
-   "url": "https://losangeles.ohmyrockness.com/shows/481241-couch-dog-the-observatory",
-   "ticketUrl": "https://ticketmaster.evyy.net/c/255026/264167/4272?subId1=la&u=https%3A%2F%2Fwww.ticketmaster.com%2Fcouch-dog-santa-ana-california-12-12-2026%2Fevent%2F09006522A7CC6820",
-   "imageUrl": null,
-   "date": "2026-12-12",
-   "time": "19:00",
-   "venue": "The Observatory",
-   "address": "3503 S. Harbor Blvd., Santa Ana, CA 92704",
-   "isFree": null,
-   "priceText": "",
-   "category": "music",
-   "subcategory": null,
-   "genres": [
-    "Indie / Alt"
-   ],
-   "description": "All Ages",
-   "soldOut": false,
-   "id": 294,
+   "id": 217,
    "shortDesc": "Indie / Alt show at The Observatory · All Ages — via Oh My Rockness"
   },
   {
@@ -7660,7 +5715,7 @@ window.EVENTS_DATA = {
    ],
    "description": "21+",
    "soldOut": false,
-   "id": 295,
+   "id": 218,
    "shortDesc": "Indie / Alt show at Zebulon · 21+ — via Oh My Rockness"
   },
   {
@@ -7683,7 +5738,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "LUCHA GOTH HAUS: NOCHE DE KRAMPUS 3 (Lucha Libre, Live Music & Creep Show)",
    "soldOut": false,
-   "id": 296,
+   "id": 219,
    "shortDesc": "LUCHA GOTH HAUS: NOCHE DE KRAMPUS 3 (Lucha Libre, Live Music & Creep Show) — via Eventbrite"
   },
   {
@@ -7706,7 +5761,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "A gathering of spirits drinking tea from the wells of savagery and creativity.",
    "soldOut": false,
-   "id": 297,
+   "id": 220,
    "shortDesc": "A gathering of spirits drinking tea from the wells of savagery and creativity. — via Eventbrite"
   },
   {
@@ -7729,7 +5784,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "These young guns of magic show you their unique style of modern magical mayhem!",
    "soldOut": false,
-   "id": 298,
+   "id": 221,
    "shortDesc": "These young guns of magic show you their unique style of modern magical mayhem! — via Eventbrite"
   },
   {
@@ -7752,7 +5807,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "The Pack proudly presents one of our all-time best Sketch Comedy teams doing a 1-Hour Show!",
    "soldOut": false,
-   "id": 299,
+   "id": 222,
    "shortDesc": "The Pack proudly presents one of our all-time best Sketch Comedy teams doing a 1-Hour Show! — via Eventbrite"
   },
   {
@@ -7775,7 +5830,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "A showcase of artistry and community. mL Performance Intensive brings dancers together to shine and share the stage!",
    "soldOut": false,
-   "id": 300,
+   "id": 223,
    "shortDesc": "A showcase of artistry and community. mL Performance Intensive brings dancers together to shine and share the… — via Eventbrite"
   },
   {
@@ -7802,7 +5857,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 301,
+   "id": 224,
    "shortDesc": "Indie / Alt show at Los Angeles Memorial Coliseum · All Ages — via Oh My Rockness"
   },
   {
@@ -7827,7 +5882,7 @@ window.EVENTS_DATA = {
    ],
    "description": "Featuring the LMU Concert Choir, Consort Singers, and Oriana Vocal Ensemble",
    "soldOut": false,
-   "id": 302,
+   "id": 225,
    "shortDesc": "Featuring the LMU Concert Choir, Consort Singers, and Oriana Vocal Ensemble — via Eventbrite"
   },
   {
@@ -7850,7 +5905,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Composer Stuart Brawley creates music in the moment—an evening of love, loss, and the beauty of finding our way forward together.",
    "soldOut": false,
-   "id": 303,
+   "id": 226,
    "shortDesc": "Composer Stuart Brawley creates music in the moment—an evening of love, loss, and the beauty of finding our… — via Eventbrite"
   },
   {
@@ -7875,7 +5930,7 @@ window.EVENTS_DATA = {
    ],
    "description": "Block Ali live @ The Whiskey A Go Go!",
    "soldOut": false,
-   "id": 304,
+   "id": 227,
    "shortDesc": "Block Ali live @ The Whiskey A Go Go! — via Eventbrite"
   },
   {
@@ -7898,7 +5953,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "A loose comedy game show where comedians and celebrities answer uncomfortable questions. This month, our guest is Carmen Christopher!",
    "soldOut": false,
-   "id": 305,
+   "id": 228,
    "shortDesc": "A loose comedy game show where comedians and celebrities answer uncomfortable questions. This month, our… — via Eventbrite"
   },
   {
@@ -7921,7 +5976,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "We are sending you back to a totally gnarly 1986 detention. Nerds, Jocks, Rebels - Shady Valley High needs your help!!",
    "soldOut": false,
-   "id": 306,
+   "id": 229,
    "shortDesc": "We are sending you back to a totally gnarly 1986 detention. Nerds, Jocks, Rebels - Shady Valley High needs… — via Eventbrite"
   },
   {
@@ -7944,7 +5999,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Blen Blen",
    "soldOut": false,
-   "id": 307,
+   "id": 230,
    "shortDesc": "Blen Blen — via Eventbrite"
   },
   {
@@ -7969,7 +6024,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Live performance",
    "soldOut": false,
-   "id": 308,
+   "id": 231,
    "shortDesc": "Live performance at The Nimoy — via CAP UCLA"
   },
   {
@@ -7997,7 +6052,7 @@ window.EVENTS_DATA = {
    ],
    "description": "21+",
    "soldOut": false,
-   "id": 309,
+   "id": 232,
    "shortDesc": "Indie / Alt show at Aviator Nation Dreamland · 21+ — via Oh My Rockness"
   },
   {
@@ -8027,7 +6082,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 310,
+   "id": 233,
    "shortDesc": "Indie / Alt show at El Rey Theatre · All Ages — via Oh My Rockness"
   },
   {
@@ -8055,7 +6110,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 311,
+   "id": 234,
    "shortDesc": "Indie / Alt show at Fonda Theatre · All Ages — via Oh My Rockness"
   },
   {
@@ -8083,7 +6138,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 312,
+   "id": 235,
    "shortDesc": "Indie / Alt show at The Bellwether · All Ages — via Oh My Rockness"
   },
   {
@@ -8111,7 +6166,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 313,
+   "id": 236,
    "shortDesc": "Indie / Alt show at The Echo · All Ages — via Oh My Rockness"
   },
   {
@@ -8122,7 +6177,7 @@ window.EVENTS_DATA = {
    "artists": [
     "XLOV"
    ],
-   "url": "https://losangeles.ohmyrockness.com/shows/481051-xlov-the-novo",
+   "url": "https://losangeles.ohmyrockness.com/shows/480900-xlov-the-novo",
    "ticketUrl": "https://www.axs.com/events/1665355/xlov-tickets",
    "imageUrl": null,
    "date": "2026-12-12",
@@ -8138,7 +6193,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 314,
+   "id": 237,
    "shortDesc": "Indie / Alt show at The Novo  · All Ages — via Oh My Rockness"
   },
   {
@@ -8167,7 +6222,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 315,
+   "id": 238,
    "shortDesc": "Indie / Alt show at The Smell · All Ages — via Oh My Rockness"
   },
   {
@@ -8195,7 +6250,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 316,
+   "id": 239,
    "shortDesc": "Indie / Alt show at The Venice West · All Ages — via Oh My Rockness"
   },
   {
@@ -8220,7 +6275,7 @@ window.EVENTS_DATA = {
    ],
    "description": "BIG 14 ENERGY! Trippie Redd’s official concert afterparty goes down Fri, December 11 at The Mayan in DTLA. The night’s just getting started",
    "soldOut": false,
-   "id": 317,
+   "id": 240,
    "shortDesc": "BIG 14 ENERGY! Trippie Redd’s official concert afterparty goes down Fri, December 11 at The Mayan in DTLA… — via Eventbrite"
   },
   {
@@ -8243,7 +6298,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "an evening of duo and solo performances from Eyvind Kang and Jessika Kenney",
    "soldOut": false,
-   "id": 318,
+   "id": 241,
    "shortDesc": "an evening of duo and solo performances from Eyvind Kang and Jessika Kenney — via Eventbrite"
   },
   {
@@ -8266,7 +6321,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "The Pack proudly presents one of our all-time best Sketch Comedy teams.",
    "soldOut": false,
-   "id": 319,
+   "id": 242,
    "shortDesc": "The Pack proudly presents one of our all-time best Sketch Comedy teams. — via Eventbrite"
   },
   {
@@ -8289,7 +6344,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "You’re On Mute (The Greatest Sketch Group of All Time) performs live improv, sketch, and musical comedy at The H.I.T.!",
    "soldOut": false,
-   "id": 320,
+   "id": 243,
    "shortDesc": "You’re On Mute (The Greatest Sketch Group of All Time) performs live improv, sketch, and musical comedy at… — via Eventbrite"
   },
   {
@@ -8314,7 +6369,7 @@ window.EVENTS_DATA = {
    ],
    "description": "AR GANG, GET READY! Rooler returns to LA on Saturday, December 12 at the Globe Theatre. HIGH DEMAND EXPECTED. Secure your tickets now!",
    "soldOut": false,
-   "id": 321,
+   "id": 244,
    "shortDesc": "AR GANG, GET READY! Rooler returns to LA on Saturday, December 12 at the Globe Theatre. HIGH DEMAND EXPECTED… — via Eventbrite"
   },
   {
@@ -8337,7 +6392,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "2 evenings of movement with 3 street, social, and cultural dance artists and activists presented by MAP Fund and LACAC.",
    "soldOut": false,
-   "id": 322,
+   "id": 245,
    "shortDesc": "2 evenings of movement with 3 street, social, and cultural dance artists and activists presented by MAP Fund… — via Eventbrite"
   },
   {
@@ -8360,7 +6415,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Join Mike Robertson & L.A.'s best Comedians for a night of laughs, live music & good vibes! Enjoy complementary drinks in a plush theatre.",
    "soldOut": false,
-   "id": 323,
+   "id": 246,
    "shortDesc": "Join Mike Robertson & L.A.'s best Comedians for a night of laughs, live music & good vibes! Enjoy… — via Eventbrite"
   },
   {
@@ -8387,7 +6442,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 324,
+   "id": 247,
    "shortDesc": "Indie / Alt show at Pappy & Harriet's · All Ages — via Oh My Rockness"
   },
   {
@@ -8414,7 +6469,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 325,
+   "id": 248,
    "shortDesc": "Folk / Country show at The Roxy · All Ages — via Oh My Rockness"
   },
   {
@@ -8442,7 +6497,7 @@ window.EVENTS_DATA = {
    ],
    "description": "21+",
    "soldOut": false,
-   "id": 326,
+   "id": 249,
    "shortDesc": "Indie / Alt show at Permanent Records Roadhouse · 21+ — via Oh My Rockness"
   },
   {
@@ -8467,7 +6522,7 @@ window.EVENTS_DATA = {
    ],
    "description": "Get ready to rock out with killer Nirvana, Alice in Chains & Stone Temple Pilots tribute bands bringing all the grunge vibes live and loud!",
    "soldOut": false,
-   "id": 327,
+   "id": 250,
    "shortDesc": "Get ready to rock out with killer Nirvana, Alice in Chains & Stone Temple Pilots tribute bands bringing all… — via Eventbrite"
   },
   {
@@ -8490,7 +6545,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Join us for a magical evening of live Brazilian music and dance with some of the best musicians and performers L.A. has to offer!",
    "soldOut": false,
-   "id": 328,
+   "id": 251,
    "shortDesc": "Join us for a magical evening of live Brazilian music and dance with some of the best musicians and… — via Eventbrite"
   },
   {
@@ -8513,7 +6568,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Escape into the world of Eternal LA ✦ A dark & dreamy safe haven to dance, connect & recharge.",
    "soldOut": false,
-   "id": 329,
+   "id": 252,
    "shortDesc": "Escape into the world of Eternal LA ✦ A dark & dreamy safe haven to dance, connect & recharge. — via Eventbrite"
   },
   {
@@ -8540,7 +6595,7 @@ window.EVENTS_DATA = {
    ],
    "description": "21+",
    "soldOut": false,
-   "id": 330,
+   "id": 253,
    "shortDesc": "Indie / Alt show at The Spotlight · 21+ — via Oh My Rockness"
   },
   {
@@ -8567,7 +6622,7 @@ window.EVENTS_DATA = {
    ],
    "description": "21+",
    "soldOut": false,
-   "id": 331,
+   "id": 254,
    "shortDesc": "Indie / Alt show at Venue TBA · 21+ — via Oh My Rockness"
   },
   {
@@ -8590,7 +6645,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Join us in person for PopRock Winter 2026 Dance Recital A and enjoy an evening of awesome live music!",
    "soldOut": false,
-   "id": 332,
+   "id": 255,
    "shortDesc": "Join us in person for PopRock Winter 2026 Dance Recital A and enjoy an evening of awesome live music! — via Eventbrite"
   },
   {
@@ -8613,7 +6668,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Enjoy an amazing show and dance hosted by JT Ballroom Dance Studio - it's going to be a day to remember!",
    "soldOut": false,
-   "id": 333,
+   "id": 256,
    "shortDesc": "Enjoy an amazing show and dance hosted by JT Ballroom Dance Studio - it's going to be a day to remember! — via Eventbrite"
   },
   {
@@ -8636,7 +6691,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Join us in person for PopRock Winter 2026 Dance Recital B and enjoy an evening of awesome live music!",
    "soldOut": false,
-   "id": 334,
+   "id": 257,
    "shortDesc": "Join us in person for PopRock Winter 2026 Dance Recital B and enjoy an evening of awesome live music! — via Eventbrite"
   },
   {
@@ -8677,7 +6732,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 335,
+   "id": 258,
    "shortDesc": "Indie / Alt show at The Belasco · All Ages — via Oh My Rockness"
   },
   {
@@ -8700,7 +6755,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Join us in person for PopRock Winter 2026 Acting Recital and enjoy an evening of awesome live music!",
    "soldOut": false,
-   "id": 336,
+   "id": 259,
    "shortDesc": "Join us in person for PopRock Winter 2026 Acting Recital and enjoy an evening of awesome live music! — via Eventbrite"
   },
   {
@@ -8723,7 +6778,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "The Hot Chocolate Nutcracker is Debbie Allen's modern, musical adaptation of the Nutcracker ballet. A spectacular, reimagined holiday show.",
    "soldOut": false,
-   "id": 337,
+   "id": 260,
    "shortDesc": "The Hot Chocolate Nutcracker is Debbie Allen's modern, musical adaptation of the Nutcracker ballet. A… — via Eventbrite"
   },
   {
@@ -8746,7 +6801,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "2 intimate shows, 1 night only: Dec 13 at Archival LA with Anthony Lucca on piano. 1st Show Only: Filming a live LEGENDARY music video!",
    "soldOut": false,
-   "id": 338,
+   "id": 261,
    "shortDesc": "2 intimate shows, 1 night only: Dec 13 at Archival LA with Anthony Lucca on piano. 1st Show Only: Filming a… — via Eventbrite"
   },
   {
@@ -8771,7 +6826,7 @@ window.EVENTS_DATA = {
    ],
    "description": "Enjoy a festive holiday atmosphere with one of the nation’s longest continuously running treble choirs.",
    "soldOut": false,
-   "id": 339,
+   "id": 262,
    "shortDesc": "Enjoy a festive holiday atmosphere with one of the nation’s longest continuously running treble choirs. — via Eventbrite"
   },
   {
@@ -8794,7 +6849,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Join us for the 2026 Advent Concert at International Community UMC to kick off the holiday season with joy!",
    "soldOut": false,
-   "id": 340,
+   "id": 263,
    "shortDesc": "Join us for the 2026 Advent Concert at International Community UMC to kick off the holiday season with joy! — via Eventbrite"
   },
   {
@@ -8821,7 +6876,7 @@ window.EVENTS_DATA = {
    ],
    "description": "",
    "soldOut": false,
-   "id": 341,
+   "id": 264,
    "shortDesc": "Indie / Alt show at The Regent Theater — via Oh My Rockness"
   },
   {
@@ -8849,7 +6904,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 342,
+   "id": 265,
    "shortDesc": "Indie / Alt show at 1720 · All Ages — via Oh My Rockness"
   },
   {
@@ -8877,7 +6932,7 @@ window.EVENTS_DATA = {
    ],
    "description": "21+",
    "soldOut": false,
-   "id": 343,
+   "id": 266,
    "shortDesc": "Indie / Alt show at Permanent Records Roadhouse · 21+ — via Oh My Rockness"
   },
   {
@@ -8904,7 +6959,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 344,
+   "id": 267,
    "shortDesc": "Indie / Alt show at The Bellwether · All Ages — via Oh My Rockness"
   },
   {
@@ -8927,7 +6982,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "ARTXXNAS’ first headline Los Angeles show: five acts, two hours of live music, immersive visuals, and a rooftop afterparty under the stars.",
    "soldOut": false,
-   "id": 345,
+   "id": 268,
    "shortDesc": "ARTXXNAS’ first headline Los Angeles show: five acts, two hours of live music, immersive visuals, and a… — via Eventbrite"
   },
   {
@@ -8955,7 +7010,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Your Next Chapter Could Start with Someone New",
    "soldOut": false,
-   "id": 346,
+   "id": 269,
    "shortDesc": "Your Next Chapter Could Start with Someone New — via LA Fun Events"
   },
   {
@@ -8984,8 +7039,35 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 347,
+   "id": 270,
    "shortDesc": "Indie / Alt show at The Wiltern · All Ages — via Oh My Rockness"
+  },
+  {
+   "source": "ohmyrockness",
+   "sourceLabel": "Oh My Rockness",
+   "org": null,
+   "title": "Robert Glasper",
+   "artists": [
+    "Robert Glasper"
+   ],
+   "url": "https://losangeles.ohmyrockness.com/shows/481275-robert-glasper-blue-note-los-angeles",
+   "ticketUrl": "https://ticketmaster.evyy.net/c/255026/264167/4272?subId1=la&u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Frobert-glasper-holiday-residency-blue-note-los-angeles-tickets%2F14341644",
+   "imageUrl": null,
+   "date": "2026-12-13",
+   "time": "19:00",
+   "venue": "Blue Note Los Angeles",
+   "address": "6372 Sunset Blvd, Los Angeles, CA 90028",
+   "isFree": null,
+   "priceText": "",
+   "category": "music",
+   "subcategory": null,
+   "genres": [
+    "Indie / Alt"
+   ],
+   "description": "All Ages",
+   "soldOut": false,
+   "id": 271,
+   "shortDesc": "Indie / Alt show at Blue Note Los Angeles · All Ages — via Oh My Rockness"
   },
   {
    "source": "ohmyrockness",
@@ -9011,7 +7093,7 @@ window.EVENTS_DATA = {
    ],
    "description": "21+",
    "soldOut": false,
-   "id": 348,
+   "id": 272,
    "shortDesc": "Indie / Alt show at Gold-Diggers · 21+ — via Oh My Rockness"
   },
   {
@@ -9038,7 +7120,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 349,
+   "id": 273,
    "shortDesc": "Indie / Alt show at Grove of Anaheim · All Ages — via Oh My Rockness"
   },
   {
@@ -9066,7 +7148,7 @@ window.EVENTS_DATA = {
    ],
    "description": "21+",
    "soldOut": false,
-   "id": 350,
+   "id": 274,
    "shortDesc": "Indie / Alt show at G-Son Studios · 21+ — via Oh My Rockness"
   },
   {
@@ -9094,7 +7176,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 351,
+   "id": 275,
    "shortDesc": "Indie / Alt show at Lodge Room · All Ages — via Oh My Rockness"
   },
   {
@@ -9122,7 +7204,7 @@ window.EVENTS_DATA = {
    ],
    "description": "",
    "soldOut": false,
-   "id": 352,
+   "id": 276,
    "shortDesc": "Indie / Alt show at Moroccan Lounge — via Oh My Rockness"
   },
   {
@@ -9149,7 +7231,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 353,
+   "id": 277,
    "shortDesc": "Indie / Alt show at Teragram Ballroom · All Ages — via Oh My Rockness"
   },
   {
@@ -9176,7 +7258,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 354,
+   "id": 278,
    "shortDesc": "Indie / Alt show at The Echo · All Ages — via Oh My Rockness"
   },
   {
@@ -9203,7 +7285,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 355,
+   "id": 279,
    "shortDesc": "Indie / Alt show at The Observatory · All Ages — via Oh My Rockness"
   },
   {
@@ -9231,7 +7313,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 356,
+   "id": 280,
    "shortDesc": "Indie / Alt show at Troubadour · All Ages — via Oh My Rockness"
   },
   {
@@ -9258,7 +7340,7 @@ window.EVENTS_DATA = {
    ],
    "description": "21+",
    "soldOut": false,
-   "id": 357,
+   "id": 281,
    "shortDesc": "Indie / Alt show at Zebulon · 21+ — via Oh My Rockness"
   },
   {
@@ -9281,7 +7363,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Award-winning USC doctoral pianist Kiko Torres Velasco brings virtuosity and passion to a very special holiday evening.",
    "soldOut": false,
-   "id": 358,
+   "id": 282,
    "shortDesc": "Award-winning USC doctoral pianist Kiko Torres Velasco brings virtuosity and passion to a very special… — via Eventbrite"
   },
   {
@@ -9304,7 +7386,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Rumi's Wedding Night\" (Sheb-e Arus) an annual live concert, deep spiritual experience and celebration led by musical story teller Yuval Ron",
    "soldOut": false,
-   "id": 359,
+   "id": 283,
    "shortDesc": "Rumi's Wedding Night\" (Sheb-e Arus) an annual live concert, deep spiritual experience and celebration led by… — via Eventbrite"
   },
   {
@@ -9327,7 +7409,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "In loving Memory of Micah Bleich / Kruger Dunn",
    "soldOut": false,
-   "id": 360,
+   "id": 284,
    "shortDesc": "In loving Memory of Micah Bleich / Kruger Dunn — via Eventbrite"
   },
   {
@@ -9350,7 +7432,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Come see two of our hilarious Improv teams in one hour!",
    "soldOut": false,
-   "id": 361,
+   "id": 285,
    "shortDesc": "Come see two of our hilarious Improv teams in one hour! — via Eventbrite"
   },
   {
@@ -9362,7 +7444,7 @@ window.EVENTS_DATA = {
     "First Day Back",
     "Holidays in United States"
    ],
-   "url": "https://losangeles.ohmyrockness.com/shows/481077-first-day-back-holidays-in-united-states-the-glass-house",
+   "url": "http://ohmyrockness.com/shows/481077-first-day-back-holidays-in-united-states-the-glass-house",
    "ticketUrl": "https://dice.fm/event/bbqymg-first-day-back-13th-dec-the-glass-house-pomona-tickets",
    "imageUrl": null,
    "date": "2026-12-13",
@@ -9378,7 +7460,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 362,
+   "id": 286,
    "shortDesc": "Indie / Alt show at The Glass House · All Ages — via Oh My Rockness"
   },
   {
@@ -9401,7 +7483,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "The graduation show for our Stand Up 101 classes!",
    "soldOut": false,
-   "id": 363,
+   "id": 287,
    "shortDesc": "The graduation show for our Stand Up 101 classes! — via Eventbrite"
   },
   {
@@ -9429,7 +7511,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 364,
+   "id": 288,
    "shortDesc": "Indie / Alt show at Fonda Theatre · All Ages — via Oh My Rockness"
   },
   {
@@ -9458,7 +7540,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 365,
+   "id": 289,
    "shortDesc": "Indie / Alt show at The Roxy · All Ages — via Oh My Rockness"
   },
   {
@@ -9487,7 +7569,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 366,
+   "id": 290,
    "shortDesc": "Indie / Alt show at The Smell · All Ages — via Oh My Rockness"
   },
   {
@@ -9510,7 +7592,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Featuring characters, songs, and bits galore!",
    "soldOut": false,
-   "id": 367,
+   "id": 291,
    "shortDesc": "Featuring characters, songs, and bits galore! — via Eventbrite"
   },
   {
@@ -9533,35 +7615,8 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Free English stand-up open mic at Happy Humble Hub in Alhambra. Fresh jokes, rising comics, 1-item minimum.",
    "soldOut": false,
-   "id": 368,
+   "id": 292,
    "shortDesc": "Free English stand-up open mic at Happy Humble Hub in Alhambra. Fresh jokes, rising comics, 1-item minimum. — via Eventbrite"
-  },
-  {
-   "source": "ohmyrockness",
-   "sourceLabel": "Oh My Rockness",
-   "org": null,
-   "title": "Robert Glasper",
-   "artists": [
-    "Robert Glasper"
-   ],
-   "url": "https://losangeles.ohmyrockness.com/shows/481276-robert-glasper-blue-note-los-angeles",
-   "ticketUrl": "https://ticketmaster.evyy.net/c/255026/264167/4272?subId1=la&u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Frobert-glasper-holiday-residency-blue-note-los-angeles-tickets%2F14341634",
-   "imageUrl": null,
-   "date": "2026-12-13",
-   "time": "21:30",
-   "venue": "Blue Note Los Angeles",
-   "address": "6372 Sunset Blvd, Los Angeles, CA 90028",
-   "isFree": null,
-   "priceText": "",
-   "category": "music",
-   "subcategory": null,
-   "genres": [
-    "Indie / Alt"
-   ],
-   "description": "All Ages",
-   "soldOut": false,
-   "id": 369,
-   "shortDesc": "Indie / Alt show at Blue Note Los Angeles · All Ages — via Oh My Rockness"
   },
   {
    "source": "eventbrite",
@@ -9583,7 +7638,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Make your Sunday sweet at Chocolate Sundaes—veteran comics, surprise guests, and a double scoop of live comedy at the Laugh Factory.",
    "soldOut": false,
-   "id": 370,
+   "id": 293,
    "shortDesc": "Make your Sunday sweet at Chocolate Sundaes—veteran comics, surprise guests, and a double scoop of live… — via Eventbrite"
   },
   {
@@ -9606,7 +7661,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Pro actors take LA teens’ plays-in-progress from page to stage. Free! Then join us for our holiday after-party with hot cocoa + pizza.",
    "soldOut": false,
-   "id": 371,
+   "id": 294,
    "shortDesc": "Pro actors take LA teens’ plays-in-progress from page to stage. Free! Then join us for our holiday… — via Eventbrite"
   },
   {
@@ -9634,7 +7689,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 372,
+   "id": 295,
    "shortDesc": "Indie / Alt show at Lodge Room · All Ages — via Oh My Rockness"
   },
   {
@@ -9661,7 +7716,7 @@ window.EVENTS_DATA = {
    ],
    "description": "",
    "soldOut": false,
-   "id": 373,
+   "id": 296,
    "shortDesc": "Indie / Alt show at Moroccan Lounge — via Oh My Rockness"
   },
   {
@@ -9688,7 +7743,7 @@ window.EVENTS_DATA = {
    ],
    "description": "21+",
    "soldOut": false,
-   "id": 374,
+   "id": 297,
    "shortDesc": "Indie / Alt show at The Airliner · 21+ — via Oh My Rockness"
   },
   {
@@ -9716,7 +7771,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Speed Dating is back! Join up to 60 singles at Long Beach Beer Lab for the most efficient speed dating in Long Beach!",
    "soldOut": false,
-   "id": 375,
+   "id": 298,
    "shortDesc": "Speed Dating is back! Join up to 60 singles at Long Beach Beer Lab for the most efficient speed dating in… — via LA Fun Events"
   },
   {
@@ -9741,7 +7796,7 @@ window.EVENTS_DATA = {
    ],
    "description": "Catch the Tom Ciurczak Band opening for Jason Momoa’s OOF TATATA at Whisky A Go Go on December 14, 2026—get tickets in advance!",
    "soldOut": false,
-   "id": 376,
+   "id": 299,
    "shortDesc": "Catch the Tom Ciurczak Band opening for Jason Momoa’s OOF TATATA at Whisky A Go Go on December 14, 2026—get… — via Eventbrite"
   },
   {
@@ -9753,7 +7808,7 @@ window.EVENTS_DATA = {
     "urika's bedroom",
     "Dominique Matelson"
    ],
-   "url": "https://losangeles.ohmyrockness.com/shows/483164-urika-s-bedroom-dominique-matelson-cafe-trieste",
+   "url": "http://ohmyrockness.com/shows/483164-urika-s-bedroom-dominique-matelson-cafe-trieste",
    "ticketUrl": "https://www.instagram.com/prettybutwicked/p/DgavlOEvLMA/?hl=en",
    "imageUrl": null,
    "date": "2026-12-14",
@@ -9769,7 +7824,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 377,
+   "id": 300,
    "shortDesc": "Indie / Alt show at Cafe Trieste · All Ages — via Oh My Rockness"
   },
   {
@@ -9796,7 +7851,7 @@ window.EVENTS_DATA = {
    ],
    "description": "",
    "soldOut": false,
-   "id": 378,
+   "id": 301,
    "shortDesc": "Indie / Alt show at Echoplex — via Oh My Rockness"
   },
   {
@@ -9824,7 +7879,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 379,
+   "id": 302,
    "shortDesc": "Indie / Alt show at Kia Forum · All Ages — via Oh My Rockness"
   },
   {
@@ -9851,7 +7906,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 380,
+   "id": 303,
    "shortDesc": "Indie / Alt show at The Echo · All Ages — via Oh My Rockness"
   },
   {
@@ -9879,7 +7934,7 @@ window.EVENTS_DATA = {
    ],
    "description": "21+",
    "soldOut": false,
-   "id": 381,
+   "id": 304,
    "shortDesc": "Indie / Alt show at The High Low · 21+ — via Oh My Rockness"
   },
   {
@@ -9906,7 +7961,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 382,
+   "id": 305,
    "shortDesc": "Indie / Alt show at The Roxy · All Ages — via Oh My Rockness"
   },
   {
@@ -9929,7 +7984,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Holiday Clown Spectacular brings festive chaos, outrageous characters, and comedy to the stage. Come celebrate the season with a twist!",
    "soldOut": false,
-   "id": 383,
+   "id": 306,
    "shortDesc": "Holiday Clown Spectacular brings festive chaos, outrageous characters, and comedy to the stage. Come… — via Eventbrite"
   },
   {
@@ -9952,18 +8007,20 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "A stand up show featuring a variety of comics so funny you'll say to your boring friends \"Look Who's Laughing Now...\"",
    "soldOut": false,
-   "id": 384,
+   "id": 307,
    "shortDesc": "A stand up show featuring a variety of comics so funny you'll say to your boring friends \"Look Who's Laughing… — via Eventbrite"
   },
   {
    "source": "ohmyrockness",
    "sourceLabel": "Oh My Rockness",
    "org": null,
-   "title": "Holidays in United States",
+   "title": "Holidays in United States + stella + Punxsutawney",
    "artists": [
-    "Holidays in United States"
+    "Holidays in United States",
+    "stella",
+    "Punxsutawney"
    ],
-   "url": "https://losangeles.ohmyrockness.com/shows/480909-holidays-in-united-states-zebulon",
+   "url": "https://losangeles.ohmyrockness.com/shows/480909-holidays-in-united-states-stella-punxsutawney-zebulon",
    "ticketUrl": "https://dice.fm/event/ryenrw-holidays-in-united-states-14th-dec-zebulon-los-angeles-tickets",
    "imageUrl": null,
    "date": "2026-12-14",
@@ -9979,7 +8036,7 @@ window.EVENTS_DATA = {
    ],
    "description": "21+",
    "soldOut": false,
-   "id": 385,
+   "id": 308,
    "shortDesc": "Indie / Alt show at Zebulon · 21+ — via Oh My Rockness"
   },
   {
@@ -10006,7 +8063,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 386,
+   "id": 309,
    "shortDesc": "Indie / Alt show at El Cid · All Ages — via Oh My Rockness"
   },
   {
@@ -10033,7 +8090,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 387,
+   "id": 310,
    "shortDesc": "Indie / Alt show at Hollywood Palladium · All Ages — via Oh My Rockness"
   },
   {
@@ -10061,7 +8118,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 388,
+   "id": 311,
    "shortDesc": "Indie / Alt show at Lodge Room · All Ages — via Oh My Rockness"
   },
   {
@@ -10090,7 +8147,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 389,
+   "id": 312,
    "shortDesc": "Indie / Alt show at Scribble · All Ages — via Oh My Rockness"
   },
   {
@@ -10119,7 +8176,7 @@ window.EVENTS_DATA = {
    ],
    "description": "21+",
    "soldOut": false,
-   "id": 390,
+   "id": 313,
    "shortDesc": "Indie / Alt show at The Airliner · 21+ — via Oh My Rockness"
   },
   {
@@ -10146,7 +8203,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 391,
+   "id": 314,
    "shortDesc": "Indie / Alt show at The Belasco · All Ages — via Oh My Rockness"
   },
   {
@@ -10169,7 +8226,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Join Ru Anderson as they workshop new material! Wine, chocolate cake, comedy & comfy couches. What doesn't nico's have at this point?!",
    "soldOut": false,
-   "id": 392,
+   "id": 315,
    "shortDesc": "Join Ru Anderson as they workshop new material! Wine, chocolate cake, comedy & comfy couches. What doesn't… — via Eventbrite"
   },
   {
@@ -10197,7 +8254,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 393,
+   "id": 316,
    "shortDesc": "Indie / Alt show at Fonda Theatre · All Ages — via Oh My Rockness"
   },
   {
@@ -10224,7 +8281,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 394,
+   "id": 317,
    "shortDesc": "Indie / Alt show at Oblivion  · All Ages — via Oh My Rockness"
   },
   {
@@ -10252,7 +8309,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 395,
+   "id": 318,
    "shortDesc": "Indie / Alt show at The Roxy · All Ages — via Oh My Rockness"
   },
   {
@@ -10286,7 +8343,7 @@ window.EVENTS_DATA = {
    ],
    "description": "21+",
    "soldOut": false,
-   "id": 396,
+   "id": 319,
    "shortDesc": "Indie / Alt show at Zebulon · 21+ — via Oh My Rockness"
   },
   {
@@ -10309,7 +8366,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Great Vibes, Best Music EVERY TUESDAY at Keys Los Angeles, Upstair!",
    "soldOut": false,
-   "id": 397,
+   "id": 320,
    "shortDesc": "Great Vibes, Best Music EVERY TUESDAY at Keys Los Angeles, Upstair! — via Eventbrite"
   },
   {
@@ -10334,7 +8391,7 @@ window.EVENTS_DATA = {
    ],
    "description": "Acoustic open mic night for local artists. Poetry, music, comedy, or any other form of art welcome.",
    "soldOut": false,
-   "id": 398,
+   "id": 321,
    "shortDesc": "Acoustic open mic night for local artists. Poetry, music, comedy, or any other form of art welcome. — via Eventbrite"
   },
   {
@@ -10362,7 +8419,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Penmar after dark — come for the vibes, stay for the chemistry.",
    "soldOut": false,
-   "id": 399,
+   "id": 322,
    "shortDesc": "Penmar after dark — come for the vibes, stay for the chemistry. — via LA Fun Events"
   },
   {
@@ -10389,7 +8446,7 @@ window.EVENTS_DATA = {
    ],
    "description": "21+",
    "soldOut": false,
-   "id": 400,
+   "id": 323,
    "shortDesc": "Indie / Alt show at Los Globos · 21+ — via Oh My Rockness"
   },
   {
@@ -10414,7 +8471,7 @@ window.EVENTS_DATA = {
    ],
    "description": "Enjoy an unforgettable evening of smooth live jazz with saxophonist Chuck Johnson, every third Wednesday at Visionarium in South Pasadena!",
    "soldOut": false,
-   "id": 401,
+   "id": 324,
    "shortDesc": "Enjoy an unforgettable evening of smooth live jazz with saxophonist Chuck Johnson, every third Wednesday at… — via Eventbrite"
   },
   {
@@ -10441,7 +8498,7 @@ window.EVENTS_DATA = {
    ],
    "description": "21+",
    "soldOut": false,
-   "id": 402,
+   "id": 325,
    "shortDesc": "Classical show at 2220 Arts + Archives · 21+ — via Oh My Rockness"
   },
   {
@@ -10470,7 +8527,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 403,
+   "id": 326,
    "shortDesc": "Indie / Alt show at Lodge Room · All Ages — via Oh My Rockness"
   },
   {
@@ -10497,7 +8554,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 404,
+   "id": 327,
    "shortDesc": "Indie / Alt show at The Wiltern · All Ages — via Oh My Rockness"
   },
   {
@@ -10520,7 +8577,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Get ready to shine bright with Tammie Brown at the Iconic Casita Del Campo - Cavern Cabaret!",
    "soldOut": false,
-   "id": 405,
+   "id": 328,
    "shortDesc": "Get ready to shine bright with Tammie Brown at the Iconic Casita Del Campo - Cavern Cabaret! — via Eventbrite"
   },
   {
@@ -10543,7 +8600,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Joe Keane and Friends are going to do stand up comedy, sketches and sing a couple of fabulous Holiday songs!",
    "soldOut": false,
-   "id": 406,
+   "id": 329,
    "shortDesc": "Joe Keane and Friends are going to do stand up comedy, sketches and sing a couple of fabulous Holiday songs! — via Eventbrite"
   },
   {
@@ -10566,7 +8623,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Watch Love Actually (2003) with your pup at CHIC HOUSE Theater. Enjoy a cozy, dog-friendly Christmas movie night on comfy sofas in LA.",
    "soldOut": false,
-   "id": 407,
+   "id": 330,
    "shortDesc": "Watch Love Actually (2003) with your pup at CHIC HOUSE Theater. Enjoy a cozy, dog-friendly Christmas movie… — via Eventbrite"
   },
   {
@@ -10589,7 +8646,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Free open mic stand-up comedy night at Above The Iron inside Grey Iron Brewing in Menifee! Come watch or sign up to perform.",
    "soldOut": false,
-   "id": 408,
+   "id": 331,
    "shortDesc": "Free open mic stand-up comedy night at Above The Iron inside Grey Iron Brewing in Menifee! Come watch or sign… — via Eventbrite"
   },
   {
@@ -10612,7 +8669,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Hop on stage at Open Mic Night and show off your talent in a fun, chill crowd!",
    "soldOut": false,
-   "id": 409,
+   "id": 332,
    "shortDesc": "Hop on stage at Open Mic Night and show off your talent in a fun, chill crowd! — via Eventbrite"
   },
   {
@@ -10639,7 +8696,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 410,
+   "id": 333,
    "shortDesc": "Indie / Alt show at El Rey Theatre · All Ages — via Oh My Rockness"
   },
   {
@@ -10666,7 +8723,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 411,
+   "id": 334,
    "shortDesc": "Indie / Alt show at The Echo · All Ages — via Oh My Rockness"
   },
   {
@@ -10693,7 +8750,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 412,
+   "id": 335,
    "shortDesc": "Indie / Alt show at The Roxy · All Ages — via Oh My Rockness"
   },
   {
@@ -10720,7 +8777,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 413,
+   "id": 336,
    "shortDesc": "Indie / Alt show at YouTube Theater · All Ages — via Oh My Rockness"
   },
   {
@@ -10748,7 +8805,7 @@ window.EVENTS_DATA = {
    ],
    "description": "21+",
    "soldOut": false,
-   "id": 414,
+   "id": 337,
    "shortDesc": "Indie / Alt show at Zebulon · 21+ — via Oh My Rockness"
   },
   {
@@ -10771,7 +8828,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Welcome to The Nest, an open and supportive community for artists to step center stage, express themselves and share their art!",
    "soldOut": false,
-   "id": 415,
+   "id": 338,
    "shortDesc": "Welcome to The Nest, an open and supportive community for artists to step center stage, express themselves… — via Eventbrite"
   },
   {
@@ -10801,7 +8858,7 @@ window.EVENTS_DATA = {
    ],
    "description": "",
    "soldOut": false,
-   "id": 416,
+   "id": 339,
    "shortDesc": "Indie / Alt show at 1720 — via Oh My Rockness"
   },
   {
@@ -10824,7 +8881,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Show off your talents—sing, act, dance, recite poetry, deliver a speech, or play an instrument on stage! Open to all ages.",
    "soldOut": false,
-   "id": 417,
+   "id": 340,
    "shortDesc": "Show off your talents—sing, act, dance, recite poetry, deliver a speech, or play an instrument on stage! Open… — via Eventbrite"
   },
   {
@@ -10852,7 +8909,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 418,
+   "id": 341,
    "shortDesc": "Indie / Alt show at El Cid · All Ages — via Oh My Rockness"
   },
   {
@@ -10885,7 +8942,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 419,
+   "id": 342,
    "shortDesc": "Indie / Alt show at The Echo · All Ages — via Oh My Rockness"
   },
   {
@@ -10915,7 +8972,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 420,
+   "id": 343,
    "shortDesc": "Indie / Alt show at The Observatory · All Ages — via Oh My Rockness"
   },
   {
@@ -10943,7 +9000,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Speed dating for dog people.",
    "soldOut": false,
-   "id": 421,
+   "id": 344,
    "shortDesc": "Speed dating for dog people. — via LA Fun Events"
   },
   {
@@ -10973,7 +9030,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 422,
+   "id": 345,
    "shortDesc": "Indie / Alt show at The Regent Theater · All Ages — via Oh My Rockness"
   },
   {
@@ -10998,7 +9055,7 @@ window.EVENTS_DATA = {
    ],
    "description": "Enjoy an unforgettable night of live jazz with Carolyn Martinez and Trio, authentic Italian flavors, and fine wine at Visionarium.",
    "soldOut": false,
-   "id": 423,
+   "id": 346,
    "shortDesc": "Enjoy an unforgettable night of live jazz with Carolyn Martinez and Trio, authentic Italian flavors, and fine… — via Eventbrite"
   },
   {
@@ -11021,7 +9078,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "An open-mic in West LA by women, for women.",
    "soldOut": false,
-   "id": 424,
+   "id": 347,
    "shortDesc": "An open-mic in West LA by women, for women. — via Eventbrite"
   },
   {
@@ -11048,7 +9105,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 425,
+   "id": 348,
    "shortDesc": "Indie / Alt show at Hollywood Palladium · All Ages — via Oh My Rockness"
   },
   {
@@ -11084,7 +9141,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 426,
+   "id": 349,
    "shortDesc": "Indie / Alt show at Lodge Room · All Ages — via Oh My Rockness"
   },
   {
@@ -11115,7 +9172,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 427,
+   "id": 350,
    "shortDesc": "Indie / Alt show at Oblivion  · All Ages — via Oh My Rockness"
   },
   {
@@ -11143,7 +9200,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 428,
+   "id": 351,
    "shortDesc": "Indie / Alt show at Scribble · All Ages — via Oh My Rockness"
   },
   {
@@ -11171,7 +9228,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 429,
+   "id": 352,
    "shortDesc": "Indie / Alt show at Sid The Cat Auditorium · All Ages — via Oh My Rockness"
   },
   {
@@ -11198,7 +9255,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 430,
+   "id": 353,
    "shortDesc": "Indie / Alt show at The Belasco · All Ages — via Oh My Rockness"
   },
   {
@@ -11225,7 +9282,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 431,
+   "id": 354,
    "shortDesc": "Indie / Alt show at Troubadour · All Ages — via Oh My Rockness"
   },
   {
@@ -11250,7 +9307,7 @@ window.EVENTS_DATA = {
    ],
    "description": "Don’t miss JKL Trio live with special guest Mateo Rodriguez – a night full of vibes and great tunes!",
    "soldOut": false,
-   "id": 432,
+   "id": 355,
    "shortDesc": "Don’t miss JKL Trio live with special guest Mateo Rodriguez – a night full of vibes and great tunes! — via Eventbrite"
   },
   {
@@ -11275,7 +9332,7 @@ window.EVENTS_DATA = {
    ],
    "description": "A soulful holiday celebration of live R&B, good people, and unforgettable moments. Featuring Lalah Hathaway's Holiday Lounge!",
    "soldOut": false,
-   "id": 433,
+   "id": 356,
    "shortDesc": "A soulful holiday celebration of live R&B, good people, and unforgettable moments. Featuring Lalah Hathaway's… — via Eventbrite"
   },
   {
@@ -11298,7 +9355,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Come see the premiere of the second episode of the cult webseries, Bushwick News Network! Featuring: Nikki Glaser",
    "soldOut": false,
-   "id": 434,
+   "id": 357,
    "shortDesc": "Come see the premiere of the second episode of the cult webseries, Bushwick News Network! Featuring: Nikki… — via Eventbrite"
   },
   {
@@ -11321,7 +9378,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "It's a comedy show. It's a fashion show. In a vintage store.",
    "soldOut": false,
-   "id": 435,
+   "id": 358,
    "shortDesc": "It's a comedy show. It's a fashion show. In a vintage store. — via Eventbrite"
   },
   {
@@ -11348,7 +9405,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 436,
+   "id": 359,
    "shortDesc": "Indie / Alt show at El Rey Theatre · All Ages — via Oh My Rockness"
   },
   {
@@ -11378,7 +9435,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 437,
+   "id": 360,
    "shortDesc": "Indie / Alt show at The Roxy · All Ages — via Oh My Rockness"
   },
   {
@@ -11409,7 +9466,7 @@ window.EVENTS_DATA = {
    ],
    "description": "21+",
    "soldOut": false,
-   "id": 438,
+   "id": 361,
    "shortDesc": "Indie / Alt show at Zebulon · 21+ — via Oh My Rockness"
   },
   {
@@ -11434,7 +9491,7 @@ window.EVENTS_DATA = {
    ],
    "description": "Buried in Velvet opens the night at Dragonfly Hollywood! Angela Frost Presents a night of great local live music!",
    "soldOut": false,
-   "id": 439,
+   "id": 362,
    "shortDesc": "Buried in Velvet opens the night at Dragonfly Hollywood! Angela Frost Presents a night of great local live… — via Eventbrite"
   },
   {
@@ -11457,7 +9514,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Two wild improv shows, one night!",
    "soldOut": false,
-   "id": 440,
+   "id": 363,
    "shortDesc": "Two wild improv shows, one night! — via Eventbrite"
   },
   {
@@ -11480,7 +9537,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "TALKIES: Comedy & Short Films",
    "soldOut": false,
-   "id": 441,
+   "id": 364,
    "shortDesc": "TALKIES: Comedy & Short Films — via Eventbrite"
   },
   {
@@ -11503,7 +9560,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Comedy Rumble: A hilarious showdown between improv and stand-up. Witness the best of both worlds in one electrifying night of laughter!",
    "soldOut": false,
-   "id": 442,
+   "id": 365,
    "shortDesc": "Comedy Rumble: A hilarious showdown between improv and stand-up. Witness the best of both worlds in one… — via Eventbrite"
   },
   {
@@ -11526,7 +9583,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Unleash the laughter at YOLO 4 Ever! Enjoy a whirlwind of improv and sketch comedy with LA’s finest!",
    "soldOut": false,
-   "id": 443,
+   "id": 366,
    "shortDesc": "Unleash the laughter at YOLO 4 Ever! Enjoy a whirlwind of improv and sketch comedy with LA’s finest! — via Eventbrite"
   },
   {
@@ -11549,7 +9606,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "MoviePass writes, directs, and stars in a TOTALLY new (Oscar-worthy) fully improvised movie each show just for you based on your suggestion!",
    "soldOut": false,
-   "id": 444,
+   "id": 367,
    "shortDesc": "MoviePass writes, directs, and stars in a TOTALLY new (Oscar-worthy) fully improvised movie each show just… — via Eventbrite"
   },
   {
@@ -11576,7 +9633,7 @@ window.EVENTS_DATA = {
    ],
    "description": "Landen Tusi blends modern country, rock & acoustic storytelling live at Mom Said Yes Pizza Torrance. South Bay country music. GA · SRO.",
    "soldOut": false,
-   "id": 445,
+   "id": 368,
    "shortDesc": "Landen Tusi blends modern country, rock & acoustic storytelling live at Mom Said Yes Pizza Torrance. South… — via Eventbrite"
   },
   {
@@ -11603,7 +9660,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 446,
+   "id": 369,
    "shortDesc": "Indie / Alt show at Largo · All Ages — via Oh My Rockness"
   },
   {
@@ -11633,7 +9690,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 447,
+   "id": 370,
    "shortDesc": "Indie / Alt show at The Observatory · All Ages — via Oh My Rockness"
   },
   {
@@ -11662,7 +9719,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 448,
+   "id": 371,
    "shortDesc": "Indie / Alt show at Garden Amphitheatre · All Ages — via Oh My Rockness"
   },
   {
@@ -11689,7 +9746,7 @@ window.EVENTS_DATA = {
    ],
    "description": "21+",
    "soldOut": false,
-   "id": 449,
+   "id": 372,
    "shortDesc": "Indie / Alt show at Gold-Diggers · 21+ — via Oh My Rockness"
   },
   {
@@ -11718,7 +9775,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 450,
+   "id": 373,
    "shortDesc": "Indie / Alt show at Lodge Room · All Ages — via Oh My Rockness"
   },
   {
@@ -11748,7 +9805,7 @@ window.EVENTS_DATA = {
    ],
    "description": "",
    "soldOut": false,
-   "id": 451,
+   "id": 374,
    "shortDesc": "Indie / Alt show at Los Angeles Ukrainian Cultural Center — via Oh My Rockness"
   },
   {
@@ -11776,7 +9833,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 452,
+   "id": 375,
    "shortDesc": "Indie / Alt show at Oblivion  · All Ages — via Oh My Rockness"
   },
   {
@@ -11804,7 +9861,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 453,
+   "id": 376,
    "shortDesc": "Indie / Alt show at Sid The Cat Auditorium · All Ages — via Oh My Rockness"
   },
   {
@@ -11832,7 +9889,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 454,
+   "id": 377,
    "shortDesc": "Indie / Alt show at Teragram Ballroom · All Ages — via Oh My Rockness"
   },
   {
@@ -11861,7 +9918,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 455,
+   "id": 378,
    "shortDesc": "Indie / Alt show at The Smell · All Ages — via Oh My Rockness"
   },
   {
@@ -11888,7 +9945,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 456,
+   "id": 379,
    "shortDesc": "Indie / Alt show at Troubadour · All Ages — via Oh My Rockness"
   },
   {
@@ -11915,7 +9972,7 @@ window.EVENTS_DATA = {
    ],
    "description": "21+",
    "soldOut": false,
-   "id": 457,
+   "id": 380,
    "shortDesc": "Indie / Alt show at Zebulon · 21+ — via Oh My Rockness"
   },
   {
@@ -11938,7 +9995,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Hear Rutter, Lauridsen, Biebl and treasured Christmas music in English and Spanish at this in-person Advent concert.",
    "soldOut": false,
-   "id": 458,
+   "id": 381,
    "shortDesc": "Hear Rutter, Lauridsen, Biebl and treasured Christmas music in English and Spanish at this in-person Advent… — via Eventbrite"
   },
   {
@@ -11961,7 +10018,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Let's celebrate Christmas and New year together!",
    "soldOut": false,
-   "id": 459,
+   "id": 382,
    "shortDesc": "Let's celebrate Christmas and New year together! — via Eventbrite"
   },
   {
@@ -11984,7 +10041,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Get ready to kick up your heels and have a blast with some lively Irish dance moves and great company!",
    "soldOut": false,
-   "id": 460,
+   "id": 383,
    "shortDesc": "Get ready to kick up your heels and have a blast with some lively Irish dance moves and great company! — via Eventbrite"
   },
   {
@@ -12009,7 +10066,7 @@ window.EVENTS_DATA = {
    ],
    "description": "Come join us for the Early Bird Special - dance party! You’re not old, you are old school! Dance till 10 in bed by 11!",
    "soldOut": false,
-   "id": 461,
+   "id": 384,
    "shortDesc": "Come join us for the Early Bird Special - dance party! You’re not old, you are old school! Dance till 10 in… — via Eventbrite"
   },
   {
@@ -12032,7 +10089,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Meet someone new at our Open Mic/Networking Event at the Guitar Merchant! Follow @creative__collective_ on Instagram for more information",
    "soldOut": false,
-   "id": 462,
+   "id": 385,
    "shortDesc": "Meet someone new at our Open Mic/Networking Event at the Guitar Merchant! Follow @creative__collective_ on… — via Eventbrite"
   },
   {
@@ -12055,7 +10112,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Join us for Baroque Collegium LA's next concert, Messiah Sing-Along.",
    "soldOut": false,
-   "id": 463,
+   "id": 386,
    "shortDesc": "Join us for Baroque Collegium LA's next concert, Messiah Sing-Along. — via Eventbrite"
   },
   {
@@ -12078,7 +10135,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Tapps, Nocera & DJ Nasty Nate live at The Globe Theatre on Dec 18 for Christmas Ladies Night Out! Presented by N.O.T.B. x Mob G. Buy now!",
    "soldOut": false,
-   "id": 464,
+   "id": 387,
    "shortDesc": "Tapps, Nocera & DJ Nasty Nate live at The Globe Theatre on Dec 18 for Christmas Ladies Night Out! Presented… — via Eventbrite"
   },
   {
@@ -12101,7 +10158,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Experience a staged reading of Paris Crayton III’s SNAPSHOTS and help bring Christmas joy to children in Inglewood.",
    "soldOut": false,
-   "id": 465,
+   "id": 388,
    "shortDesc": "Experience a staged reading of Paris Crayton III’s SNAPSHOTS and help bring Christmas joy to children in… — via Eventbrite"
   },
   {
@@ -12124,7 +10181,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Fri 12/18 + Sat 12/19 · 3 films, 2 parties, one bundle · Only 75 VIP Weekend bundles · 2026",
    "soldOut": false,
-   "id": 466,
+   "id": 389,
    "shortDesc": "Fri 12/18 + Sat 12/19 · 3 films, 2 parties, one bundle · Only 75 VIP Weekend bundles · 2026 — via Eventbrite"
   },
   {
@@ -12151,7 +10208,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 467,
+   "id": 390,
    "shortDesc": "Indie / Alt show at Echoplex · All Ages — via Oh My Rockness"
   },
   {
@@ -12180,7 +10237,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 468,
+   "id": 391,
    "shortDesc": "Indie / Alt show at El Rey Theatre · All Ages — via Oh My Rockness"
   },
   {
@@ -12210,7 +10267,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 469,
+   "id": 392,
    "shortDesc": "Indie / Alt show at Hollywood Palladium · All Ages — via Oh My Rockness"
   },
   {
@@ -12238,7 +10295,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 470,
+   "id": 393,
    "shortDesc": "Indie / Alt show at Kia Forum · All Ages — via Oh My Rockness"
   },
   {
@@ -12267,7 +10324,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 471,
+   "id": 394,
    "shortDesc": "Indie / Alt show at Pappy & Harriet's · All Ages — via Oh My Rockness"
   },
   {
@@ -12294,7 +10351,7 @@ window.EVENTS_DATA = {
    ],
    "description": "21+",
    "soldOut": false,
-   "id": 472,
+   "id": 395,
    "shortDesc": "Indie / Alt show at Redwood Bar · 21+ — via Oh My Rockness"
   },
   {
@@ -12322,7 +10379,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 473,
+   "id": 396,
    "shortDesc": "Indie / Alt show at The Echo · All Ages — via Oh My Rockness"
   },
   {
@@ -12349,7 +10406,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 474,
+   "id": 397,
    "shortDesc": "Indie / Alt show at The Glass House · All Ages — via Oh My Rockness"
   },
   {
@@ -12377,7 +10434,7 @@ window.EVENTS_DATA = {
    ],
    "description": "21+",
    "soldOut": false,
-   "id": 475,
+   "id": 398,
    "shortDesc": "Indie / Alt show at The Mint · 21+ — via Oh My Rockness"
   },
   {
@@ -12406,7 +10463,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 476,
+   "id": 399,
    "shortDesc": "Indie / Alt show at The Roxy · All Ages — via Oh My Rockness"
   },
   {
@@ -12429,7 +10486,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "MY Holiday Mixx Tape Tribute Show and Dance party",
    "soldOut": false,
-   "id": 477,
+   "id": 400,
    "shortDesc": "MY Holiday Mixx Tape Tribute Show and Dance party — via Eventbrite"
   },
   {
@@ -12452,7 +10509,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Open mic show we’re comics can come and showcase their talent for a chance to win $100 bucks crowd decides so bring your crowd",
    "soldOut": false,
-   "id": 478,
+   "id": 401,
    "shortDesc": "Open mic show we’re comics can come and showcase their talent for a chance to win $100 bucks crowd decides so… — via Eventbrite"
   },
   {
@@ -12475,7 +10532,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Variety show featuring improv, stand up, and more!",
    "soldOut": false,
-   "id": 479,
+   "id": 402,
    "shortDesc": "Variety show featuring improv, stand up, and more! — via Eventbrite"
   },
   {
@@ -12500,7 +10557,7 @@ window.EVENTS_DATA = {
    ],
    "description": "A Fan Space is back with a 1st western-themed rodeo night of house music, LED fans, arcade games, and a mechanical bull ride at Eastwood LA.",
    "soldOut": false,
-   "id": 480,
+   "id": 403,
    "shortDesc": "A Fan Space is back with a 1st western-themed rodeo night of house music, LED fans, arcade games, and a… — via Eventbrite"
   },
   {
@@ -12523,7 +10580,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Get your Mambo fix every 3rd Friday at Mambito!",
    "soldOut": false,
-   "id": 481,
+   "id": 404,
    "shortDesc": "Get your Mambo fix every 3rd Friday at Mambito! — via Eventbrite"
   },
   {
@@ -12550,7 +10607,7 @@ window.EVENTS_DATA = {
    ],
    "description": "21+",
    "soldOut": false,
-   "id": 482,
+   "id": 405,
    "shortDesc": "Indie / Alt show at The Venice West · 21+ — via Oh My Rockness"
   },
   {
@@ -12573,7 +10630,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "A live cartoon with T Green, Zero, puppets, and a different special guest as diner waitress Deb Sludge meets a new monster every month.",
    "soldOut": false,
-   "id": 483,
+   "id": 406,
    "shortDesc": "A live cartoon with T Green, Zero, puppets, and a different special guest as diner waitress Deb Sludge meets… — via Eventbrite"
   },
   {
@@ -12596,7 +10653,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Get your Ticket(s) for Southern California Nightlife's very own Just Dance in Los Angeles, CA on Friday, December 18th starting at 10pm!",
    "soldOut": false,
-   "id": 484,
+   "id": 407,
    "shortDesc": "Get your Ticket(s) for Southern California Nightlife's very own Just Dance in Los Angeles, CA on Friday… — via Eventbrite"
   },
   {
@@ -12623,7 +10680,7 @@ window.EVENTS_DATA = {
    ],
    "description": "Daft Punk Night",
    "soldOut": false,
-   "id": 485,
+   "id": 408,
    "shortDesc": "Daft Punk Night — via Eventbrite"
   },
   {
@@ -12649,7 +10706,7 @@ window.EVENTS_DATA = {
    ],
    "description": "LA's ultimate Y2K Holiday Party! 2000s Hip Hop, R&B, Pop, Dance & iconic party anthems inside a holiday-themed CHAPTER Hollywood.",
    "soldOut": false,
-   "id": 486,
+   "id": 409,
    "shortDesc": "LA's ultimate Y2K Holiday Party! 2000s Hip Hop, R&B, Pop, Dance & iconic party anthems inside a… — via Eventbrite"
   },
   {
@@ -12674,7 +10731,7 @@ window.EVENTS_DATA = {
    ],
    "description": "AI twins Neuro-sama & Evil Neuro with a live band will perform their first extended-reality live concert at 12:19pm (midday) Dec. 19 2026.",
    "soldOut": false,
-   "id": 487,
+   "id": 410,
    "shortDesc": "AI twins Neuro-sama & Evil Neuro with a live band will perform their first extended-reality live concert at… — via Eventbrite"
   },
   {
@@ -12702,7 +10759,7 @@ window.EVENTS_DATA = {
    ],
    "description": "",
    "soldOut": false,
-   "id": 488,
+   "id": 411,
    "shortDesc": "Indie / Alt show at Venue TBA — via Oh My Rockness"
   },
   {
@@ -12725,7 +10782,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Michael Curtiz's 1954 VistaVision holiday musical on 35mm · 4p · followed by It's a Wonderful Life + the Bedford Falls Ball · Michael Curtiz",
    "soldOut": false,
-   "id": 489,
+   "id": 412,
    "shortDesc": "Michael Curtiz's 1954 VistaVision holiday musical on 35mm · 4p · followed by It's a Wonderful Life + the… — via Eventbrite"
   },
   {
@@ -12759,7 +10816,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 490,
+   "id": 413,
    "shortDesc": "Indie / Alt show at The Echo · All Ages — via Oh My Rockness"
   },
   {
@@ -12784,7 +10841,7 @@ window.EVENTS_DATA = {
    ],
    "description": "Kick back and enjoy some festive tunes with the Burbank Community Band spreading holiday cheer live!",
    "soldOut": false,
-   "id": 491,
+   "id": 414,
    "shortDesc": "Kick back and enjoy some festive tunes with the Burbank Community Band spreading holiday cheer live! — via Eventbrite"
   },
   {
@@ -12807,7 +10864,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Poetry with Purpose: The Inland Empire’s go-to poetry experience where voices are heard, stories matter, and purpose is felt.",
    "soldOut": false,
-   "id": 492,
+   "id": 415,
    "shortDesc": "Poetry with Purpose: The Inland Empire’s go-to poetry experience where voices are heard, stories matter, and… — via Eventbrite"
   },
   {
@@ -12834,7 +10891,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 493,
+   "id": 416,
    "shortDesc": "Indie / Alt show at Largo · All Ages — via Oh My Rockness"
   },
   {
@@ -12862,7 +10919,7 @@ window.EVENTS_DATA = {
    ],
    "description": "21+",
    "soldOut": false,
-   "id": 494,
+   "id": 417,
    "shortDesc": "Indie / Alt show at Permanent Records Roadhouse · 21+ — via Oh My Rockness"
   },
   {
@@ -12888,7 +10945,7 @@ window.EVENTS_DATA = {
    ],
    "description": "Catch Tube Amp'd performing their original music live at the Viper Room on Hollywood’s Sunset Strip, for a night of rock, punk & good vibes!",
    "soldOut": false,
-   "id": 495,
+   "id": 418,
    "shortDesc": "Catch Tube Amp'd performing their original music live at the Viper Room on Hollywood’s Sunset Strip, for a… — via Eventbrite"
   },
   {
@@ -12915,7 +10972,7 @@ window.EVENTS_DATA = {
    ],
    "description": "",
    "soldOut": false,
-   "id": 496,
+   "id": 419,
    "shortDesc": "Indie / Alt show at Moroccan Lounge — via Oh My Rockness"
   },
   {
@@ -12941,7 +10998,7 @@ window.EVENTS_DATA = {
    ],
    "description": "High energy pop music with a rock edge in support of fiveALIVE.",
    "soldOut": false,
-   "id": 497,
+   "id": 420,
    "shortDesc": "High energy pop music with a rock edge in support of fiveALIVE. — via Eventbrite"
   },
   {
@@ -12964,7 +11021,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "This Dance event was inspired and created to bring a community together to find hope in the things we all loved, DANCE! Let’s Dance Again!!!",
    "soldOut": false,
-   "id": 498,
+   "id": 421,
    "shortDesc": "This Dance event was inspired and created to bring a community together to find hope in the things we all… — via Eventbrite"
   },
   {
@@ -12994,7 +11051,7 @@ window.EVENTS_DATA = {
    ],
    "description": "21+",
    "soldOut": false,
-   "id": 499,
+   "id": 422,
    "shortDesc": "Indie / Alt show at Aviator Nation Dreamland · 21+ — via Oh My Rockness"
   },
   {
@@ -13025,7 +11082,7 @@ window.EVENTS_DATA = {
    ],
    "description": "21+",
    "soldOut": false,
-   "id": 500,
+   "id": 423,
    "shortDesc": "Indie / Alt show at Gold-Diggers · 21+ — via Oh My Rockness"
   },
   {
@@ -13052,7 +11109,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 501,
+   "id": 424,
    "shortDesc": "Indie / Alt show at Grove of Anaheim · All Ages — via Oh My Rockness"
   },
   {
@@ -13080,7 +11137,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 502,
+   "id": 425,
    "shortDesc": "Indie / Alt show at Hollywood Palladium · All Ages — via Oh My Rockness"
   },
   {
@@ -13108,19 +11165,19 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 503,
+   "id": 426,
    "shortDesc": "Indie / Alt show at House Of Blues Anaheim · All Ages — via Oh My Rockness"
   },
   {
    "source": "ohmyrockness",
    "sourceLabel": "Oh My Rockness",
    "org": null,
-   "title": "Pokey LaFarge + Cicada Rhythm",
+   "title": "Pokey LaFarge + Jack Klatt",
    "artists": [
     "Pokey LaFarge",
-    "Cicada Rhythm"
+    "Jack Klatt"
    ],
-   "url": "https://losangeles.ohmyrockness.com/shows/471154-pokey-lafarge-cicada-rhythm-lodge-room",
+   "url": "https://losangeles.ohmyrockness.com/shows/471154-pokey-lafarge-jack-klatt-lodge-room",
    "ticketUrl": "https://www.lodgeroomhlp.com/shows/pokey-lafarge-3/",
    "imageUrl": null,
    "date": "2026-12-19",
@@ -13136,7 +11193,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 504,
+   "id": 427,
    "shortDesc": "Indie / Alt show at Lodge Room · All Ages — via Oh My Rockness"
   },
   {
@@ -13163,7 +11220,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 505,
+   "id": 428,
    "shortDesc": "Electronic show at Teragram Ballroom · All Ages — via Oh My Rockness"
   },
   {
@@ -13194,7 +11251,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 506,
+   "id": 429,
    "shortDesc": "Indie / Alt show at The Belasco · All Ages — via Oh My Rockness"
   },
   {
@@ -13222,7 +11279,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 507,
+   "id": 430,
    "shortDesc": "Indie / Alt show at The Philosophical Research Society · All Ages — via Oh My Rockness"
   },
   {
@@ -13249,7 +11306,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 508,
+   "id": 431,
    "shortDesc": "Indie / Alt show at Troubadour · All Ages — via Oh My Rockness"
   },
   {
@@ -13276,7 +11333,7 @@ window.EVENTS_DATA = {
    ],
    "description": "21+",
    "soldOut": false,
-   "id": 509,
+   "id": 432,
    "shortDesc": "Indie / Alt show at Zebulon · 21+ — via Oh My Rockness"
   },
   {
@@ -13299,7 +11356,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "APAC Presents: The New Randy Van Horne Singers – Holiday Concert Free Sing-A-Long, Optional Donation, Appetizers and Beverages",
    "soldOut": false,
-   "id": 510,
+   "id": 433,
    "shortDesc": "APAC Presents: The New Randy Van Horne Singers – Holiday Concert Free Sing-A-Long, Optional Donation… — via Eventbrite"
   },
   {
@@ -13322,7 +11379,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Get ready for a stunning live performance of The Messiah, featuring Opera Chorus of LA, Cathedral Choir, and world-class soloists.",
    "soldOut": false,
-   "id": 511,
+   "id": 434,
    "shortDesc": "Get ready for a stunning live performance of The Messiah, featuring Opera Chorus of LA, Cathedral Choir, and… — via Eventbrite"
   },
   {
@@ -13345,7 +11402,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "PsychicChrissyxo Live: tarot readings, r&b music from a popular singer, and stand-up from a rising comedian. One unforgettable night.",
    "soldOut": false,
-   "id": 512,
+   "id": 435,
    "shortDesc": "PsychicChrissyxo Live: tarot readings, r&b music from a popular singer, and stand-up from a rising comedian… — via Eventbrite"
   },
   {
@@ -13370,7 +11427,7 @@ window.EVENTS_DATA = {
    ],
    "description": "Celebrate Christmas with JUST US 4! Enjoy festive Christmas classics, Jazz & Swing, Italian food, and drinks at Visionarium.",
    "soldOut": false,
-   "id": 513,
+   "id": 436,
    "shortDesc": "Celebrate Christmas with JUST US 4! Enjoy festive Christmas classics, Jazz & Swing, Italian food, and drinks… — via Eventbrite"
   },
   {
@@ -13395,7 +11452,7 @@ window.EVENTS_DATA = {
    ],
    "description": "The best musical bingo night in the United States. Actor/Host Kenyon Long brings you a night of musical bingo fun with R&B vibes.",
    "soldOut": false,
-   "id": 514,
+   "id": 437,
    "shortDesc": "The best musical bingo night in the United States. Actor/Host Kenyon Long brings you a night of musical bingo… — via Eventbrite"
   },
   {
@@ -13418,7 +11475,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Celebrate the end of year with an intimate, up-close flamenco evening featuring the dancers of Rina Orellana Flamenco Company & Academy!",
    "soldOut": false,
-   "id": 515,
+   "id": 438,
    "shortDesc": "Celebrate the end of year with an intimate, up-close flamenco evening featuring the dancers of Rina Orellana… — via Eventbrite"
   },
   {
@@ -13441,7 +11498,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Come out and celebrate the end of year with the OC Poetry Slam!",
    "soldOut": false,
-   "id": 516,
+   "id": 439,
    "shortDesc": "Come out and celebrate the end of year with the OC Poetry Slam! — via Eventbrite"
   },
   {
@@ -13466,18 +11523,20 @@ window.EVENTS_DATA = {
    ],
    "description": "We’re bringing you a lineup of incredible Dark Wave bands AND super sexy performances by the Femme Domme Fatale dancers!",
    "soldOut": false,
-   "id": 517,
+   "id": 440,
    "shortDesc": "We’re bringing you a lineup of incredible Dark Wave bands AND super sexy performances by the Femme Domme… — via Eventbrite"
   },
   {
    "source": "ohmyrockness",
    "sourceLabel": "Oh My Rockness",
    "org": null,
-   "title": "First Day Back",
+   "title": "First Day Back + Gusty + Slate",
    "artists": [
-    "First Day Back"
+    "First Day Back",
+    "Gusty",
+    "Slate"
    ],
-   "url": "https://losangeles.ohmyrockness.com/shows/480906-first-day-back-el-rey-theatre",
+   "url": "https://losangeles.ohmyrockness.com/shows/480906-first-day-back-gusty-slate-el-rey-theatre",
    "ticketUrl": "https://www.axs.com/events/1657017/first-day-back-tickets",
    "imageUrl": null,
    "date": "2026-12-19",
@@ -13493,7 +11552,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 518,
+   "id": 441,
    "shortDesc": "Indie / Alt show at El Rey Theatre · All Ages — via Oh My Rockness"
   },
   {
@@ -13520,7 +11579,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 519,
+   "id": 442,
    "shortDesc": "Indie / Alt show at Intuit Dome · All Ages — via Oh My Rockness"
   },
   {
@@ -13548,7 +11607,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 520,
+   "id": 443,
    "shortDesc": "Indie / Alt show at Kia Forum · All Ages — via Oh My Rockness"
   },
   {
@@ -13575,7 +11634,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 521,
+   "id": 444,
    "shortDesc": "Indie / Alt show at The Bellwether · All Ages — via Oh My Rockness"
   },
   {
@@ -13602,7 +11661,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 522,
+   "id": 445,
    "shortDesc": "Indie / Alt show at The Novo  · All Ages — via Oh My Rockness"
   },
   {
@@ -13633,7 +11692,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 523,
+   "id": 446,
    "shortDesc": "Indie / Alt show at The Smell · All Ages — via Oh My Rockness"
   },
   {
@@ -13658,7 +11717,7 @@ window.EVENTS_DATA = {
    ],
    "description": "The Fantastic Fellinis LIVE, Northern Soul & ’60s Mod on vinyl 45s, go-go dancers and psychedelic oil projections. Pasadena, 8 PM–2 AM.",
    "soldOut": false,
-   "id": 524,
+   "id": 447,
    "shortDesc": "The Fantastic Fellinis LIVE, Northern Soul & ’60s Mod on vinyl 45s, go-go dancers and psychedelic oil… — via Eventbrite"
   },
   {
@@ -13683,7 +11742,7 @@ window.EVENTS_DATA = {
    ],
    "description": "Desperate Measures is rocking out the legendary Hollywood venue The Viper Room on December 19th at 8pm.",
    "soldOut": false,
-   "id": 525,
+   "id": 448,
    "shortDesc": "Desperate Measures is rocking out the legendary Hollywood venue The Viper Room on December 19th at 8pm. — via Eventbrite"
   },
   {
@@ -13706,7 +11765,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "cab·a·ret at the crow (noun) Live theater with singers, magicians, drag & comics. Broadway show tunes meets stand-up comedy. A must-see!",
    "soldOut": false,
-   "id": 526,
+   "id": 449,
    "shortDesc": "cab·a·ret at the crow (noun) Live theater with singers, magicians, drag & comics. Broadway show tunes meets… — via Eventbrite"
   },
   {
@@ -13732,7 +11791,7 @@ window.EVENTS_DATA = {
    ],
    "description": "7-piece SoCal band Country House Party blends modern country, pop & dance favorites live at Mom Said Yes Pizza Torrance. GA · Standing Room.",
    "soldOut": false,
-   "id": 527,
+   "id": 450,
    "shortDesc": "7-piece SoCal band Country House Party blends modern country, pop & dance favorites live at Mom Said Yes… — via Eventbrite"
   },
   {
@@ -13757,7 +11816,7 @@ window.EVENTS_DATA = {
    ],
    "description": "An R&B EXPERIENCE with a live Tribute Band",
    "soldOut": false,
-   "id": 528,
+   "id": 451,
    "shortDesc": "An R&B EXPERIENCE with a live Tribute Band — via Eventbrite"
   },
   {
@@ -13780,7 +11839,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Each month we write the first page of a sketch with some blanks left in and 7 teams have one week to complete the sketch and perform it",
    "soldOut": false,
-   "id": 529,
+   "id": 452,
    "shortDesc": "Each month we write the first page of a sketch with some blanks left in and 7 teams have one week to complete… — via Eventbrite"
   },
   {
@@ -13803,7 +11862,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Holiday Jam with DJs spinning all night. Dance floor indoors. Vinyl selectors outdoors. Creative playground with lots of surprises.",
    "soldOut": false,
-   "id": 530,
+   "id": 453,
    "shortDesc": "Holiday Jam with DJs spinning all night. Dance floor indoors. Vinyl selectors outdoors. Creative playground… — via Eventbrite"
   },
   {
@@ -13830,7 +11889,7 @@ window.EVENTS_DATA = {
    ],
    "description": "",
    "soldOut": false,
-   "id": 531,
+   "id": 454,
    "shortDesc": "Indie / Alt show at Moroccan Lounge — via Oh My Rockness"
   },
   {
@@ -13857,7 +11916,7 @@ window.EVENTS_DATA = {
    ],
    "description": "21+",
    "soldOut": false,
-   "id": 532,
+   "id": 455,
    "shortDesc": "Indie / Alt show at The Venice West · 21+ — via Oh My Rockness"
   },
   {
@@ -13884,8 +11943,38 @@ window.EVENTS_DATA = {
    ],
    "description": "21+",
    "soldOut": false,
-   "id": 533,
+   "id": 456,
    "shortDesc": "Indie / Alt show at Reframe Studios · 21+ — via Oh My Rockness"
+  },
+  {
+   "source": "ohmyrockness",
+   "sourceLabel": "Oh My Rockness",
+   "org": null,
+   "title": "Sushi Ceej + Zack Sekoff + Detroit Princess + and more!",
+   "artists": [
+    "Sushi Ceej",
+    "Zack Sekoff",
+    "Detroit Princess",
+    "and more!"
+   ],
+   "url": "https://losangeles.ohmyrockness.com/shows/483555-sushi-ceej-zack-sekoff-detroit-princess-and-more-zebulon",
+   "ticketUrl": "https://dice.fm/event/pgyy68-minaret-end-of-the-year-party-19th-dec-zebulon-los-angeles-tickets",
+   "imageUrl": null,
+   "date": "2026-12-19",
+   "time": "22:00",
+   "venue": "Zebulon",
+   "address": "2478 N Fletcher Drive, Los Angeles, CA 90039",
+   "isFree": true,
+   "priceText": "Free",
+   "category": "music",
+   "subcategory": null,
+   "genres": [
+    "Indie / Alt"
+   ],
+   "description": "21+",
+   "soldOut": false,
+   "id": 457,
+   "shortDesc": "Indie / Alt show at Zebulon · 21+ — via Oh My Rockness"
   },
   {
    "source": "eventbrite",
@@ -13907,7 +11996,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Your Favorite Improvisers ruin your Favorite books.",
    "soldOut": false,
-   "id": 534,
+   "id": 458,
    "shortDesc": "Your Favorite Improvisers ruin your Favorite books. — via Eventbrite"
   },
   {
@@ -13930,7 +12019,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Scene Kids is a party you don't want to miss! Music! Comedy! Pizza! FUN!",
    "soldOut": false,
-   "id": 535,
+   "id": 459,
    "shortDesc": "Scene Kids is a party you don't want to miss! Music! Comedy! Pizza! FUN! — via Eventbrite"
   },
   {
@@ -13953,7 +12042,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "7th House, the legendary Bob Baker Marionettes, & stop-motion studio Screen Novelties join festive forces for a holiday extravaganza at PRS!",
    "soldOut": false,
-   "id": 536,
+   "id": 460,
    "shortDesc": "7th House, the legendary Bob Baker Marionettes, & stop-motion studio Screen Novelties join festive forces for… — via Eventbrite"
   },
   {
@@ -13984,7 +12073,7 @@ window.EVENTS_DATA = {
    ],
    "description": "21+",
    "soldOut": false,
-   "id": 537,
+   "id": 461,
    "shortDesc": "Indie / Alt show at Alex's Bar · 21+ — via Oh My Rockness"
   },
   {
@@ -14011,7 +12100,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 538,
+   "id": 462,
    "shortDesc": "Indie / Alt show at Largo · All Ages — via Oh My Rockness"
   },
   {
@@ -14038,7 +12127,7 @@ window.EVENTS_DATA = {
    ],
    "description": "",
    "soldOut": false,
-   "id": 539,
+   "id": 463,
    "shortDesc": "Indie / Alt show at Echoplex — via Oh My Rockness"
   },
   {
@@ -14065,7 +12154,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 540,
+   "id": 464,
    "shortDesc": "Indie / Alt show at Garden Amphitheatre · All Ages — via Oh My Rockness"
   },
   {
@@ -14092,7 +12181,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 541,
+   "id": 465,
    "shortDesc": "Indie / Alt show at Lodge Room · All Ages — via Oh My Rockness"
   },
   {
@@ -14119,7 +12208,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 542,
+   "id": 466,
    "shortDesc": "Indie / Alt show at Sid The Cat Auditorium · All Ages — via Oh My Rockness"
   },
   {
@@ -14148,7 +12237,7 @@ window.EVENTS_DATA = {
    ],
    "description": "21+",
    "soldOut": false,
-   "id": 543,
+   "id": 467,
    "shortDesc": "Indie / Alt show at The Airliner · 21+ — via Oh My Rockness"
   },
   {
@@ -14178,7 +12267,7 @@ window.EVENTS_DATA = {
    ],
    "description": "21+",
    "soldOut": false,
-   "id": 544,
+   "id": 468,
    "shortDesc": "Indie / Alt show at Zebulon · 21+ — via Oh My Rockness"
   },
   {
@@ -14201,7 +12290,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "VENICE's Holiday Show is coming back, second show on December 20!",
    "soldOut": false,
-   "id": 545,
+   "id": 469,
    "shortDesc": "VENICE's Holiday Show is coming back, second show on December 20! — via Eventbrite"
   },
   {
@@ -14233,7 +12322,7 @@ window.EVENTS_DATA = {
    ],
    "description": "",
    "soldOut": false,
-   "id": 546,
+   "id": 470,
    "shortDesc": "Indie / Alt show at The Virgil — via Oh My Rockness"
   },
   {
@@ -14258,7 +12347,7 @@ window.EVENTS_DATA = {
    ],
    "description": "The Dennis Mitcheltree Quartet brings its live jazz sound to LA for an in-person performance.",
    "soldOut": false,
-   "id": 547,
+   "id": 471,
    "shortDesc": "The Dennis Mitcheltree Quartet brings its live jazz sound to LA for an in-person performance. — via Eventbrite"
   },
   {
@@ -14286,7 +12375,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 548,
+   "id": 472,
    "shortDesc": "Indie / Alt show at Kia Forum · All Ages — via Oh My Rockness"
   },
   {
@@ -14313,7 +12402,7 @@ window.EVENTS_DATA = {
    ],
    "description": "",
    "soldOut": false,
-   "id": 549,
+   "id": 473,
    "shortDesc": "Indie / Alt show at The Echo — via Oh My Rockness"
   },
   {
@@ -14340,7 +12429,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 550,
+   "id": 474,
    "shortDesc": "Indie / Alt show at The Regent Theater · All Ages — via Oh My Rockness"
   },
   {
@@ -14369,7 +12458,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 551,
+   "id": 475,
    "shortDesc": "Indie / Alt show at Lodge Room · All Ages — via Oh My Rockness"
   },
   {
@@ -14398,7 +12487,7 @@ window.EVENTS_DATA = {
    ],
    "description": "",
    "soldOut": false,
-   "id": 552,
+   "id": 476,
    "shortDesc": "Indie / Alt show at The Echo — via Oh My Rockness"
   },
   {
@@ -14428,7 +12517,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 553,
+   "id": 477,
    "shortDesc": "Indie / Alt show at Scribble · All Ages — via Oh My Rockness"
   },
   {
@@ -14441,7 +12530,7 @@ window.EVENTS_DATA = {
     "Kora Puckett",
     "Return Eternal"
    ],
-   "url": "https://losangeles.ohmyrockness.com/shows/483165-syko-friend-kora-puckett-return-eternal-cafe-trieste",
+   "url": "http://ohmyrockness.com/shows/483165-syko-friend-kora-puckett-return-eternal-cafe-trieste",
    "ticketUrl": "https://www.instagram.com/prettybutwicked/p/DgavlOEvLMA/?hl=en",
    "imageUrl": null,
    "date": "2026-12-21",
@@ -14457,7 +12546,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 554,
+   "id": 478,
    "shortDesc": "Indie / Alt show at Cafe Trieste · All Ages — via Oh My Rockness"
   },
   {
@@ -14483,7 +12572,7 @@ window.EVENTS_DATA = {
    ],
    "description": "DENNIS JONES - Blues-Rock Guitar Great from LA - in Tarzana!",
    "soldOut": false,
-   "id": 555,
+   "id": 479,
    "shortDesc": "DENNIS JONES - Blues-Rock Guitar Great from LA - in Tarzana! — via Eventbrite"
   },
   {
@@ -14510,7 +12599,7 @@ window.EVENTS_DATA = {
    ],
    "description": "",
    "soldOut": false,
-   "id": 556,
+   "id": 480,
    "shortDesc": "Indie / Alt show at Dynasty Typewriter — via Oh My Rockness"
   },
   {
@@ -14535,7 +12624,7 @@ window.EVENTS_DATA = {
    ],
    "description": "Enjoy an elegant evening of classical guitar, iconic covers, and original music with Gregory Porée at Visionarium in South Pasadena!",
    "soldOut": false,
-   "id": 557,
+   "id": 481,
    "shortDesc": "Enjoy an elegant evening of classical guitar, iconic covers, and original music with Gregory Porée at… — via Eventbrite"
   },
   {
@@ -14562,7 +12651,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 558,
+   "id": 482,
    "shortDesc": "Indie / Alt show at Blue Note Los Angeles · All Ages — via Oh My Rockness"
   },
   {
@@ -14585,7 +12674,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Claudia Lonow has tried everything to get over herself. There’s only one option left: getting rid of her parents.",
    "soldOut": false,
-   "id": 559,
+   "id": 483,
    "shortDesc": "Claudia Lonow has tried everything to get over herself. There’s only one option left: getting rid of her… — via Eventbrite"
   },
   {
@@ -14612,7 +12701,7 @@ window.EVENTS_DATA = {
    ],
    "description": "",
    "soldOut": false,
-   "id": 560,
+   "id": 484,
    "shortDesc": "Indie / Alt show at Dynasty Typewriter — via Oh My Rockness"
   },
   {
@@ -14635,7 +12724,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Free open mic stand-up comedy night at Above The Iron inside Grey Iron Brewing in Menifee! Come watch or sign up to perform.",
    "soldOut": false,
-   "id": 561,
+   "id": 485,
    "shortDesc": "Free open mic stand-up comedy night at Above The Iron inside Grey Iron Brewing in Menifee! Come watch or sign… — via Eventbrite"
   },
   {
@@ -14660,7 +12749,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All I want for Christmas is your USB We’re opening up the decks at Banana Bay on Christmas Eve. If you’ve been saving a track you want",
    "soldOut": false,
-   "id": 562,
+   "id": 486,
    "shortDesc": "All I want for Christmas is your USB We’re opening up the decks at Banana Bay on Christmas Eve. If you’ve… — via Eventbrite"
   },
   {
@@ -14683,7 +12772,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "A 90s themed comedy show. Everything 90s: music, clothes and vibes.",
    "soldOut": false,
-   "id": 563,
+   "id": 487,
    "shortDesc": "A 90s themed comedy show. Everything 90s: music, clothes and vibes. — via Eventbrite"
   },
   {
@@ -14706,7 +12795,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Live band karaoke every last Friday in Torrance. Real band, real mic, hundreds of songs. Sign up at the door. Free parking. $5.",
    "soldOut": false,
-   "id": 564,
+   "id": 488,
    "shortDesc": "Live band karaoke every last Friday in Torrance. Real band, real mic, hundreds of songs. Sign up at the door… — via Eventbrite"
   },
   {
@@ -14737,7 +12826,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 565,
+   "id": 489,
    "shortDesc": "Indie / Alt show at Oblivion  · All Ages — via Oh My Rockness"
   },
   {
@@ -14760,7 +12849,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Come hang out and enjoy some live music with Joe's Band at our daytime show! 21 and up.",
    "soldOut": false,
-   "id": 566,
+   "id": 490,
    "shortDesc": "Come hang out and enjoy some live music with Joe's Band at our daytime show! 21 and up. — via Eventbrite"
   },
   {
@@ -14789,7 +12878,7 @@ window.EVENTS_DATA = {
    ],
    "description": "21+",
    "soldOut": false,
-   "id": 567,
+   "id": 491,
    "shortDesc": "Indie / Alt show at Gold-Diggers · 21+ — via Oh My Rockness"
   },
   {
@@ -14812,7 +12901,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "A wild night of music and furry friends at The Sound and the Furry! Join us for several of our favorite improv teams, followed by our show!",
    "soldOut": false,
-   "id": 568,
+   "id": 492,
    "shortDesc": "A wild night of music and furry friends at The Sound and the Furry! Join us for several of our favorite… — via Eventbrite"
   },
   {
@@ -14837,7 +12926,7 @@ window.EVENTS_DATA = {
    ],
    "description": "We bring unforgettable experiences to life, curating events that blend great vibes, music, and community. Our mission is to create moments.",
    "soldOut": false,
-   "id": 569,
+   "id": 493,
    "shortDesc": "We bring unforgettable experiences to life, curating events that blend great vibes, music, and community. Our… — via Eventbrite"
   },
   {
@@ -14860,7 +12949,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "12/26 Fusion Odyssey #36 (Every 4th Saturday) Fusion Dance Social",
    "soldOut": false,
-   "id": 570,
+   "id": 494,
    "shortDesc": "12/26 Fusion Odyssey #36 (Every 4th Saturday) Fusion Dance Social — via Eventbrite"
   },
   {
@@ -14885,7 +12974,7 @@ window.EVENTS_DATA = {
    ],
    "description": "Join us for an afternoon of live jazz, community and culture on the fourth Sunday of each month.",
    "soldOut": false,
-   "id": 571,
+   "id": 495,
    "shortDesc": "Join us for an afternoon of live jazz, community and culture on the fourth Sunday of each month. — via Eventbrite"
   },
   {
@@ -14914,7 +13003,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 572,
+   "id": 496,
    "shortDesc": "Indie / Alt show at Oblivion  · All Ages — via Oh My Rockness"
   },
   {
@@ -14941,7 +13030,7 @@ window.EVENTS_DATA = {
    ],
    "description": "21+",
    "soldOut": false,
-   "id": 573,
+   "id": 497,
    "shortDesc": "Indie / Alt show at Zebulon · 21+ — via Oh My Rockness"
   },
   {
@@ -14971,7 +13060,7 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 574,
+   "id": 498,
    "shortDesc": "Indie / Alt show at Lodge Room · All Ages — via Oh My Rockness"
   },
   {
@@ -14998,7 +13087,7 @@ window.EVENTS_DATA = {
    ],
    "description": "",
    "soldOut": false,
-   "id": 575,
+   "id": 499,
    "shortDesc": "Indie / Alt show at The Wiltern — via Oh My Rockness"
   },
   {
@@ -15027,8 +13116,37 @@ window.EVENTS_DATA = {
    ],
    "description": "All Ages",
    "soldOut": false,
-   "id": 576,
+   "id": 500,
    "shortDesc": "Indie / Alt show at Cafe Trieste · All Ages — via Oh My Rockness"
+  },
+  {
+   "source": "ohmyrockness",
+   "sourceLabel": "Oh My Rockness",
+   "org": null,
+   "title": "The Heaven + Decay + Little Truck",
+   "artists": [
+    "The Heaven",
+    "Decay",
+    "Little Truck"
+   ],
+   "url": "https://losangeles.ohmyrockness.com/shows/482507-the-heaven-decay-little-truck-zebulon",
+   "ticketUrl": "https://dice.fm/event/pgo2rk-the-heaven-decay-little-truck-28th-dec-zebulon-los-angeles-tickets?lng=en-US",
+   "imageUrl": null,
+   "date": "2026-12-28",
+   "time": "20:00",
+   "venue": "Zebulon",
+   "address": "2478 N Fletcher Drive, Los Angeles, CA 90039",
+   "isFree": null,
+   "priceText": "",
+   "category": "music",
+   "subcategory": null,
+   "genres": [
+    "Indie / Alt"
+   ],
+   "description": "21+",
+   "soldOut": false,
+   "id": 501,
+   "shortDesc": "Indie / Alt show at Zebulon · 21+ — via Oh My Rockness"
   },
   {
    "source": "eventbrite",
@@ -15052,7 +13170,7 @@ window.EVENTS_DATA = {
    ],
    "description": "Get ready to show off your star power at The Hollywood Idol Contest - where you can shine like a true star! Win a prize and more!",
    "soldOut": false,
-   "id": 577,
+   "id": 502,
    "shortDesc": "Get ready to show off your star power at The Hollywood Idol Contest - where you can shine like a true star!… — via Eventbrite"
   },
   {
@@ -15075,8 +13193,121 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "The stars are out tonight at the World Famous Laugh Factory. Roll out the red carpet and enjoy a lineup of comedy’s best.",
    "soldOut": false,
-   "id": 578,
+   "id": 503,
    "shortDesc": "The stars are out tonight at the World Famous Laugh Factory. Roll out the red carpet and enjoy a lineup of… — via Eventbrite"
+  },
+  {
+   "source": "ohmyrockness",
+   "sourceLabel": "Oh My Rockness",
+   "org": null,
+   "title": "Spout + Playground + Smother + Vons Island",
+   "artists": [
+    "Spout",
+    "Playground",
+    "Smother",
+    "Vons Island"
+   ],
+   "url": "https://losangeles.ohmyrockness.com/shows/482958-spout-playground-smother-vons-island-oblivion",
+   "ticketUrl": "https://dice.fm/event/pgodkw-spout-playground-smother-vons-island-29th-dec-oblivion-los-angeles-tickets?lng=en-US",
+   "imageUrl": null,
+   "date": "2026-12-29",
+   "time": "19:00",
+   "venue": "Oblivion ",
+   "address": "6118 N Figueroa St, Los Angeles, CA 90042",
+   "isFree": null,
+   "priceText": "",
+   "category": "music",
+   "subcategory": null,
+   "genres": [
+    "Indie / Alt"
+   ],
+   "description": "All Ages",
+   "soldOut": false,
+   "id": 504,
+   "shortDesc": "Indie / Alt show at Oblivion  · All Ages — via Oh My Rockness"
+  },
+  {
+   "source": "ohmyrockness",
+   "sourceLabel": "Oh My Rockness",
+   "org": null,
+   "title": "John Mulaney",
+   "artists": [
+    "John Mulaney"
+   ],
+   "url": "https://losangeles.ohmyrockness.com/shows/482928-john-mulaney-the-wiltern",
+   "ticketUrl": "https://ticketmaster.evyy.net/c/255026/264167/4272?subId1=la&u=https%3A%2F%2Fwww.ticketmaster.com%2Fevent%2F0900652A0E951C1B",
+   "imageUrl": null,
+   "date": "2026-12-29",
+   "time": "19:30",
+   "venue": "The Wiltern",
+   "address": "3790 Wilshire Boulevard, Los Angeles, CA 90010",
+   "isFree": null,
+   "priceText": "",
+   "category": "music",
+   "subcategory": null,
+   "genres": [
+    "Indie / Alt"
+   ],
+   "description": "",
+   "soldOut": false,
+   "id": 505,
+   "shortDesc": "Indie / Alt show at The Wiltern — via Oh My Rockness"
+  },
+  {
+   "source": "ohmyrockness",
+   "sourceLabel": "Oh My Rockness",
+   "org": null,
+   "title": "Donavon Frankenreiter + Hendrix Frankenreiter",
+   "artists": [
+    "Donavon Frankenreiter",
+    "Hendrix Frankenreiter"
+   ],
+   "url": "https://losangeles.ohmyrockness.com/shows/478737-donavon-frankenreiter-hendrix-frankenreiter-aviator-nation-dreamland",
+   "ticketUrl": "https://www.tixr.com/groups/dreamland/events/donavon-frankenreiter-206480",
+   "imageUrl": null,
+   "date": "2026-12-29",
+   "time": "20:00",
+   "venue": "Aviator Nation Dreamland",
+   "address": "22969 Pacific Coast Hwy, Malibu, CA 90265",
+   "isFree": null,
+   "priceText": "",
+   "category": "music",
+   "subcategory": null,
+   "genres": [
+    "Indie / Alt"
+   ],
+   "description": "21+",
+   "soldOut": false,
+   "id": 506,
+   "shortDesc": "Indie / Alt show at Aviator Nation Dreamland · 21+ — via Oh My Rockness"
+  },
+  {
+   "source": "ohmyrockness",
+   "sourceLabel": "Oh My Rockness",
+   "org": null,
+   "title": "Maybellene Ryder + Brookelen",
+   "artists": [
+    "Maybellene Ryder",
+    "Brookelen"
+   ],
+   "url": "http://ohmyrockness.com/shows/483556-maybellene-ryder-brookelen-zebulon",
+   "ticketUrl": "https://dice.fm/event/vv3827-maybellene-ryder-brookelen-plus-special-guests-29th-dec-zebulon-los-angeles-tickets",
+   "imageUrl": null,
+   "date": "2026-12-29",
+   "time": "20:00",
+   "venue": "Zebulon",
+   "address": "2478 N Fletcher Drive, Los Angeles, CA 90039",
+   "isFree": true,
+   "priceText": "Free",
+   "category": "music",
+   "subcategory": null,
+   "genres": [
+    "Indie / Alt"
+   ],
+   "description": "21+",
+   "soldOut": false,
+   "id": 507,
+   "shortDesc": "Indie / Alt show at Zebulon · 21+ — via Oh My Rockness"
   },
   {
    "source": "eventbrite",
@@ -15098,7 +13329,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "An Evening of Classic Cinema Night at The Hollywood Roosevelt Cinegrill Theater hosted by Film Critic and Wine Maker José Ignacio Cuenca.",
    "soldOut": false,
-   "id": 579,
+   "id": 508,
    "shortDesc": "An Evening of Classic Cinema Night at The Hollywood Roosevelt Cinegrill Theater hosted by Film Critic and… — via Eventbrite"
   },
   {
@@ -15121,8 +13352,123 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Free open mic stand-up comedy night at Above The Iron inside Grey Iron Brewing in Menifee! Come watch or sign up to perform.",
    "soldOut": false,
-   "id": 580,
+   "id": 509,
    "shortDesc": "Free open mic stand-up comedy night at Above The Iron inside Grey Iron Brewing in Menifee! Come watch or sign… — via Eventbrite"
+  },
+  {
+   "source": "ohmyrockness",
+   "sourceLabel": "Oh My Rockness",
+   "org": null,
+   "title": "John Mulaney",
+   "artists": [
+    "John Mulaney"
+   ],
+   "url": "https://losangeles.ohmyrockness.com/shows/478812-john-mulaney-the-wiltern",
+   "ticketUrl": "https://www.johnmulaney.com/",
+   "imageUrl": null,
+   "date": "2026-12-30",
+   "time": "19:30",
+   "venue": "The Wiltern",
+   "address": "3790 Wilshire Boulevard, Los Angeles, CA 90010",
+   "isFree": null,
+   "priceText": "",
+   "category": "music",
+   "subcategory": null,
+   "genres": [
+    "Indie / Alt"
+   ],
+   "description": "",
+   "soldOut": false,
+   "id": 510,
+   "shortDesc": "Indie / Alt show at The Wiltern — via Oh My Rockness"
+  },
+  {
+   "source": "ohmyrockness",
+   "sourceLabel": "Oh My Rockness",
+   "org": null,
+   "title": "Rocco Deluca + LEF",
+   "artists": [
+    "Rocco Deluca",
+    "LEF"
+   ],
+   "url": "https://losangeles.ohmyrockness.com/shows/482727-rocco-deluca-lef-zebulon",
+   "ticketUrl": "https://dice.fm/event/8v3rdr-rocco-deluca-lef-30th-dec-zebulon-los-angeles-tickets?lng=en-US",
+   "imageUrl": null,
+   "date": "2026-12-30",
+   "time": "20:00",
+   "venue": "Zebulon",
+   "address": "2478 N Fletcher Drive, Los Angeles, CA 90039",
+   "isFree": true,
+   "priceText": "Free",
+   "category": "music",
+   "subcategory": null,
+   "genres": [
+    "Indie / Alt"
+   ],
+   "description": "21+",
+   "soldOut": false,
+   "id": 511,
+   "shortDesc": "Indie / Alt show at Zebulon · 21+ — via Oh My Rockness"
+  },
+  {
+   "source": "ohmyrockness",
+   "sourceLabel": "Oh My Rockness",
+   "org": null,
+   "title": "The Ritornello Form + No Leaders Please + Slate + Smother + Sounds Like Sunday",
+   "artists": [
+    "The Ritornello Form",
+    "No Leaders Please",
+    "Slate",
+    "Smother",
+    "Sounds Like Sunday"
+   ],
+   "url": "https://losangeles.ohmyrockness.com/shows/483234-the-ritornello-form-no-leaders-please-slate-smother-sounds-like-sunday-above-the-bridge",
+   "ticketUrl": "https://slingshot.events/abovethebridge_/post-everything-fest-ii-pre-show-ft-the-ritornello-form",
+   "imageUrl": null,
+   "date": "2026-12-31",
+   "time": "19:00",
+   "venue": "Above The Bridge",
+   "address": ", ,    ",
+   "isFree": null,
+   "priceText": "",
+   "category": "music",
+   "subcategory": null,
+   "genres": [
+    "Indie / Alt"
+   ],
+   "description": "",
+   "soldOut": false,
+   "id": 512,
+   "shortDesc": "Indie / Alt show at Above The Bridge — via Oh My Rockness"
+  },
+  {
+   "source": "ohmyrockness",
+   "sourceLabel": "Oh My Rockness",
+   "org": null,
+   "title": "LA Dead Night Allstars + Peenus (Ween Tribute) + Heads of Steele (Steely Dan Tribute)",
+   "artists": [
+    "LA Dead Night Allstars",
+    "Peenus (Ween Tribute)",
+    "Heads of Steele (Steely Dan Tribute)"
+   ],
+   "url": "https://losangeles.ohmyrockness.com/shows/483544-la-dead-night-allstars-peenus-ween-tribute-heads-of-steele-steely-dan-tribute-lodge-room",
+   "ticketUrl": "https://www.lodgeroomhlp.com/shows/a-new-years-eve-celebration-with-la-dead-night-allstars/",
+   "imageUrl": null,
+   "date": "2026-12-31",
+   "time": "19:00",
+   "venue": "Lodge Room",
+   "address": "104 N. Ave 56, 2nd Floor, Los Angeles, CA 90042",
+   "isFree": null,
+   "priceText": "",
+   "category": "music",
+   "subcategory": null,
+   "genres": [
+    "Indie / Alt"
+   ],
+   "description": "All Ages",
+   "soldOut": false,
+   "id": 513,
+   "shortDesc": "Indie / Alt show at Lodge Room · All Ages — via Oh My Rockness"
   },
   {
    "source": "eventbrite",
@@ -15146,8 +13492,62 @@ window.EVENTS_DATA = {
    ],
    "description": "Ring in 2027 with Soto Band! ✨ Enjoy New Year’s Eve filled with live music, dancing, and unforgettable memories.",
    "soldOut": false,
-   "id": 581,
+   "id": 514,
    "shortDesc": "Ring in 2027 with Soto Band! ✨ Enjoy New Year’s Eve filled with live music, dancing, and unforgettable… — via Eventbrite"
+  },
+  {
+   "source": "ohmyrockness",
+   "sourceLabel": "Oh My Rockness",
+   "org": null,
+   "title": "John Mulaney",
+   "artists": [
+    "John Mulaney"
+   ],
+   "url": "https://losangeles.ohmyrockness.com/shows/478813-john-mulaney-the-wiltern",
+   "ticketUrl": "https://www.johnmulaney.com/",
+   "imageUrl": null,
+   "date": "2026-12-31",
+   "time": "19:30",
+   "venue": "The Wiltern",
+   "address": "3790 Wilshire Boulevard, Los Angeles, CA 90010",
+   "isFree": null,
+   "priceText": "",
+   "category": "music",
+   "subcategory": null,
+   "genres": [
+    "Indie / Alt"
+   ],
+   "description": "",
+   "soldOut": false,
+   "id": 515,
+   "shortDesc": "Indie / Alt show at The Wiltern — via Oh My Rockness"
+  },
+  {
+   "source": "ohmyrockness",
+   "sourceLabel": "Oh My Rockness",
+   "org": null,
+   "title": "Egyptian Lover",
+   "artists": [
+    "Egyptian Lover"
+   ],
+   "url": "https://losangeles.ohmyrockness.com/shows/477959-egyptian-lover-zebulon",
+   "ticketUrl": "https://link.dice.fm/ob3cdc7fc01c?pid=9da1d235",
+   "imageUrl": null,
+   "date": "2026-12-31",
+   "time": "20:00",
+   "venue": "Zebulon",
+   "address": "2478 N Fletcher Drive, Los Angeles, CA 90039",
+   "isFree": null,
+   "priceText": "",
+   "category": "music",
+   "subcategory": null,
+   "genres": [
+    "Indie / Alt"
+   ],
+   "description": "21+",
+   "soldOut": false,
+   "id": 516,
+   "shortDesc": "Indie / Alt show at Zebulon · 21+ — via Oh My Rockness"
   },
   {
    "source": "eventbrite",
@@ -15171,7 +13571,7 @@ window.EVENTS_DATA = {
    ],
    "description": "LA, GET READY! GEO is bringing in 2027 with a massive New Year's Eve party at the Globe Theatre on Thursday, December 31. Don't miss out!",
    "soldOut": false,
-   "id": 582,
+   "id": 517,
    "shortDesc": "LA, GET READY! GEO is bringing in 2027 with a massive New Year's Eve party at the Globe Theatre on Thursday… — via Eventbrite"
   },
   {
@@ -15196,7 +13596,7 @@ window.EVENTS_DATA = {
    ],
    "description": "Ring in 2027 at LA's premier Caribbean NYE Dance featuring Soca Legend RUPEE, Piece of Paradise Band, Steven McFarlane, & top DJs!",
    "soldOut": false,
-   "id": 583,
+   "id": 518,
    "shortDesc": "Ring in 2027 at LA's premier Caribbean NYE Dance featuring Soca Legend RUPEE, Piece of Paradise Band, Steven… — via Eventbrite"
   },
   {
@@ -15219,7 +13619,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Celebrate New Years Eve 2027 with Legendary supstar MARTIK LIVE!",
    "soldOut": false,
-   "id": 584,
+   "id": 519,
    "shortDesc": "Celebrate New Years Eve 2027 with Legendary supstar MARTIK LIVE! — via Eventbrite"
   },
   {
@@ -15242,7 +13642,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "New Year's Eve Party at Keys Dance and Music Club - Sunset Strip Nightlife Mega Club Usher in the New Year at Keys Nightclub, the crown j",
    "soldOut": false,
-   "id": 585,
+   "id": 520,
    "shortDesc": "New Year's Eve Party at Keys Dance and Music Club - Sunset Strip Nightlife Mega Club Usher in the New Year at… — via Eventbrite"
   },
   {
@@ -15265,8 +13665,89 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "start the new year off right by kicking it with all your friends and dancing into the new year. 9pm-4am",
    "soldOut": false,
-   "id": 586,
+   "id": 521,
    "shortDesc": "start the new year off right by kicking it with all your friends and dancing into the new year. 9pm-4am — via Eventbrite"
+  },
+  {
+   "source": "ohmyrockness",
+   "sourceLabel": "Oh My Rockness",
+   "org": null,
+   "title": "Duke Dumont",
+   "artists": [
+    "Duke Dumont"
+   ],
+   "url": "https://losangeles.ohmyrockness.com/shows/479412-duke-dumont-reframe-studios",
+   "ticketUrl": "https://dice.fm/event/avky7x-duke-dumont-nye-31st-dec-reframe-studios-indoors-los-angeles-tickets",
+   "imageUrl": null,
+   "date": "2026-12-31",
+   "time": "22:00",
+   "venue": "Reframe Studios",
+   "address": "4594 Electronics Place, Los Angeles, CA 90039",
+   "isFree": null,
+   "priceText": "",
+   "category": "music",
+   "subcategory": null,
+   "genres": [
+    "Indie / Alt"
+   ],
+   "description": "21+",
+   "soldOut": false,
+   "id": 522,
+   "shortDesc": "Indie / Alt show at Reframe Studios · 21+ — via Oh My Rockness"
+  },
+  {
+   "source": "ohmyrockness",
+   "sourceLabel": "Oh My Rockness",
+   "org": null,
+   "title": "Murda Beatz",
+   "artists": [
+    "Murda Beatz"
+   ],
+   "url": "https://losangeles.ohmyrockness.com/shows/482196-murda-beatz-sound-nightclub",
+   "ticketUrl": "https://dice.fm/event/r32v2v-murda-beatz-house-set-31st-dec-sound-nightclub-los-angeles-tickets?lng=en-US",
+   "imageUrl": null,
+   "date": "2026-12-31",
+   "time": "22:00",
+   "venue": "Sound Nightclub",
+   "address": "1642 North Las Palmas Avenue, Los Angeles, CA 90028",
+   "isFree": null,
+   "priceText": "",
+   "category": "music",
+   "subcategory": null,
+   "genres": [
+    "Indie / Alt"
+   ],
+   "description": "21+",
+   "soldOut": false,
+   "id": 523,
+   "shortDesc": "Indie / Alt show at Sound Nightclub · 21+ — via Oh My Rockness"
+  },
+  {
+   "source": "ohmyrockness",
+   "sourceLabel": "Oh My Rockness",
+   "org": null,
+   "title": "Polo & Pan",
+   "artists": [
+    "Polo & Pan"
+   ],
+   "url": "https://losangeles.ohmyrockness.com/shows/482049-polo-pan-venue-tba",
+   "ticketUrl": "https://dice.fm/event/ekgl5w-polo-pan-new-years-eve-31st-dec-los-angeles-los-angeles-tickets?lng=en-US",
+   "imageUrl": null,
+   "date": "2026-12-31",
+   "time": "22:00",
+   "venue": "Venue TBA",
+   "address": ", ,    ",
+   "isFree": null,
+   "priceText": "",
+   "category": "music",
+   "subcategory": null,
+   "genres": [
+    "Indie / Alt"
+   ],
+   "description": "21+",
+   "soldOut": false,
+   "id": 524,
+   "shortDesc": "Indie / Alt show at Venue TBA · 21+ — via Oh My Rockness"
   },
   {
    "source": "eventbrite",
@@ -15288,7 +13769,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Natasha Leggero, Moshe Kasher, Frankie Quinones and more!",
    "soldOut": false,
-   "id": 587,
+   "id": 525,
    "shortDesc": "Natasha Leggero, Moshe Kasher, Frankie Quinones and more! — via Eventbrite"
   },
   {
@@ -15311,8 +13792,52 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "LA'S BIGGEST BOLLYWOOD NYE PARTY @ the upscale FITOOR on December 31st. Upscale Crowd, Premium Night, Elevated Vibes.",
    "soldOut": false,
-   "id": 588,
+   "id": 526,
    "shortDesc": "LA'S BIGGEST BOLLYWOOD NYE PARTY @ the upscale FITOOR on December 31st. Upscale Crowd, Premium Night… — via Eventbrite"
+  },
+  {
+   "source": "ohmyrockness",
+   "sourceLabel": "Oh My Rockness",
+   "org": null,
+   "title": "...And Its Name Was Epyon + Clay Birds + Nuvolascura + Punxsutawney + Push Ups + Spring Breeding + Imagine We Had Antlers + My Friend, My Urn + Rx.Pinknoise + Mildred + Placeholder + Stitching + Alyvia + Screenshot + George Children + Taciturn + Finnish Postcard + and more!",
+   "artists": [
+    "...And Its Name Was Epyon",
+    "Clay Birds",
+    "Nuvolascura",
+    "Punxsutawney",
+    "Push Ups",
+    "Spring Breeding",
+    "Imagine We Had Antlers",
+    "My Friend, My Urn",
+    "Rx.Pinknoise",
+    "Mildred",
+    "Placeholder",
+    "Stitching",
+    "Alyvia",
+    "Screenshot",
+    "George Children",
+    "Taciturn",
+    "Finnish Postcard",
+    "and more!"
+   ],
+   "url": "https://losangeles.ohmyrockness.com/shows/481717-and-its-name-was-epyon-clay-birds-nuvolascura-punxsutawney-push-ups-spring-breeding-imagine-we-had-antlers-my-friend-my-urn-rx-pinknoise-mildred-placeholder-stitching-alyvia-screenshot-george-children-taciturn-finnish-postcard-and-more-coyote-studios",
+   "ticketUrl": "https://www.tickettailor.com/events/deadmotherscollective/2424707",
+   "imageUrl": null,
+   "date": "2027-01-01",
+   "time": "16:00",
+   "venue": "Coyote Studios",
+   "address": "3501 Union Pacific Ave, Los Angeles, CA 90023",
+   "isFree": null,
+   "priceText": "",
+   "category": "music",
+   "subcategory": null,
+   "genres": [
+    "Indie / Alt"
+   ],
+   "description": "",
+   "soldOut": false,
+   "id": 527,
+   "shortDesc": "Indie / Alt show at Coyote Studios — via Oh My Rockness"
   },
   {
    "source": "eventbrite",
@@ -15336,7 +13861,7 @@ window.EVENTS_DATA = {
    ],
    "description": "A New Year Party in Downtown Los Angeles on New Year Day",
    "soldOut": false,
-   "id": 589,
+   "id": 528,
    "shortDesc": "A New Year Party in Downtown Los Angeles on New Year Day — via Eventbrite"
   },
   {
@@ -15359,8 +13884,62 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "A comedian takes five shots of whiskey in a row and tries to perform an improvised play with five sober comedians. What could go wrong?!",
    "soldOut": false,
-   "id": 590,
+   "id": 529,
    "shortDesc": "A comedian takes five shots of whiskey in a row and tries to perform an improvised play with five sober… — via Eventbrite"
+  },
+  {
+   "source": "ohmyrockness",
+   "sourceLabel": "Oh My Rockness",
+   "org": null,
+   "title": "Sidepiece",
+   "artists": [
+    "Sidepiece"
+   ],
+   "url": "https://losangeles.ohmyrockness.com/shows/482197-sidepiece-sound-nightclub",
+   "ticketUrl": "https://dice.fm/event/yy232r-sidepiece-1st-jan-sound-nightclub-los-angeles-tickets?lng=en-US",
+   "imageUrl": null,
+   "date": "2027-01-01",
+   "time": "22:00",
+   "venue": "Sound Nightclub",
+   "address": "1642 North Las Palmas Avenue, Los Angeles, CA 90028",
+   "isFree": null,
+   "priceText": "",
+   "category": "music",
+   "subcategory": null,
+   "genres": [
+    "Indie / Alt"
+   ],
+   "description": "21+",
+   "soldOut": false,
+   "id": 530,
+   "shortDesc": "Indie / Alt show at Sound Nightclub · 21+ — via Oh My Rockness"
+  },
+  {
+   "source": "ohmyrockness",
+   "sourceLabel": "Oh My Rockness",
+   "org": null,
+   "title": "TEED",
+   "artists": [
+    "TEED"
+   ],
+   "url": "https://losangeles.ohmyrockness.com/shows/483060-teed-the-spotlight",
+   "ticketUrl": "https://dice.fm/event/w83e9g-teed-1st-jan-the-spotlight-los-angeles-tickets?lng=en-US",
+   "imageUrl": null,
+   "date": "2027-01-01",
+   "time": "22:00",
+   "venue": "The Spotlight",
+   "address": "1601 North Cahuenga Boulevard, Los Angeles, CA 90028",
+   "isFree": null,
+   "priceText": "",
+   "category": "music",
+   "subcategory": null,
+   "genres": [
+    "Indie / Alt"
+   ],
+   "description": "21+",
+   "soldOut": false,
+   "id": 531,
+   "shortDesc": "Indie / Alt show at The Spotlight · 21+ — via Oh My Rockness"
   },
   {
    "source": "eventbrite",
@@ -15384,7 +13963,7 @@ window.EVENTS_DATA = {
    ],
    "description": "R&B Brunch with Singalong vibes.",
    "soldOut": false,
-   "id": 591,
+   "id": 532,
    "shortDesc": "R&B Brunch with Singalong vibes. — via Eventbrite"
   },
   {
@@ -15409,8 +13988,62 @@ window.EVENTS_DATA = {
    ],
    "description": "KIRK FLETCHER, ALEX SCHULTZ & DAVE MELTON - Blues Guitar Summit - Arcadia!",
    "soldOut": false,
-   "id": 592,
+   "id": 533,
    "shortDesc": "KIRK FLETCHER, ALEX SCHULTZ & DAVE MELTON - Blues Guitar Summit - Arcadia! — via Eventbrite"
+  },
+  {
+   "source": "ohmyrockness",
+   "sourceLabel": "Oh My Rockness",
+   "org": null,
+   "title": "Winyah",
+   "artists": [
+    "Winyah"
+   ],
+   "url": "https://losangeles.ohmyrockness.com/shows/481335-winyah-aviator-nation-dreamland",
+   "ticketUrl": "https://www.tixr.com/groups/dreamland/events/winyah-207938",
+   "imageUrl": null,
+   "date": "2027-01-02",
+   "time": "20:00",
+   "venue": "Aviator Nation Dreamland",
+   "address": "22969 Pacific Coast Hwy, Malibu, CA 90265",
+   "isFree": null,
+   "priceText": "",
+   "category": "music",
+   "subcategory": null,
+   "genres": [
+    "Indie / Alt"
+   ],
+   "description": "21+",
+   "soldOut": false,
+   "id": 534,
+   "shortDesc": "Indie / Alt show at Aviator Nation Dreamland · 21+ — via Oh My Rockness"
+  },
+  {
+   "source": "ohmyrockness",
+   "sourceLabel": "Oh My Rockness",
+   "org": null,
+   "title": "Azyr",
+   "artists": [
+    "Azyr"
+   ],
+   "url": "https://losangeles.ohmyrockness.com/shows/480897-azyr-hollywood-palladium",
+   "ticketUrl": "https://ticketmaster.evyy.net/c/255026/264167/4272?subId1=la&u=https%3A%2F%2Fwww.ticketmaster.com%2Fevent%2F090065523DBF1F9B",
+   "imageUrl": null,
+   "date": "2027-01-02",
+   "time": "20:00",
+   "venue": "Hollywood Palladium",
+   "address": "6215 Sunset Blvd, Hollywood, CA 90028",
+   "isFree": null,
+   "priceText": "",
+   "category": "music",
+   "subcategory": null,
+   "genres": [
+    "Indie / Alt"
+   ],
+   "description": "All Ages",
+   "soldOut": false,
+   "id": 535,
+   "shortDesc": "Indie / Alt show at Hollywood Palladium · All Ages — via Oh My Rockness"
   },
   {
    "source": "eventbrite",
@@ -15432,7 +14065,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Kpop Dance Class",
    "soldOut": false,
-   "id": 593,
+   "id": 536,
    "shortDesc": "Kpop Dance Class — via Eventbrite"
   },
   {
@@ -15455,7 +14088,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Comedians Nick Stargu and Chad Opitz present a night of experimental comedy and music at Roguelike Tavern with special guests",
    "soldOut": false,
-   "id": 594,
+   "id": 537,
    "shortDesc": "Comedians Nick Stargu and Chad Opitz present a night of experimental comedy and music at Roguelike Tavern… — via Eventbrite"
   },
   {
@@ -15480,7 +14113,7 @@ window.EVENTS_DATA = {
    ],
    "description": "Experience an unforgettable night of live music with B. Able at the legendary Whisky a Go-Go! Enjoy an electrifying saxophone performance.",
    "soldOut": false,
-   "id": 595,
+   "id": 538,
    "shortDesc": "Experience an unforgettable night of live music with B. Able at the legendary Whisky a Go-Go! Enjoy an… — via Eventbrite"
   },
   {
@@ -15506,7 +14139,7 @@ window.EVENTS_DATA = {
    ],
    "description": "Enjoy an evening of live jazz, funk, and retro hits with Vinyl Sunsets, paired with authentic Italian food and drinks at Visionarium!",
    "soldOut": false,
-   "id": 596,
+   "id": 539,
    "shortDesc": "Enjoy an evening of live jazz, funk, and retro hits with Vinyl Sunsets, paired with authentic Italian food… — via Eventbrite"
   },
   {
@@ -15531,7 +14164,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Live performance",
    "soldOut": false,
-   "id": 597,
+   "id": 540,
    "shortDesc": "Live performance at The Nimoy — via CAP UCLA"
   },
   {
@@ -15556,7 +14189,7 @@ window.EVENTS_DATA = {
    ],
    "description": "Powered by community. Welcome to a new chapter in the Southern California performing arts arena. Proudly representing the 626.",
    "soldOut": false,
-   "id": 598,
+   "id": 541,
    "shortDesc": "Powered by community. Welcome to a new chapter in the Southern California performing arts arena. Proudly… — via Eventbrite"
   },
   {
@@ -15582,7 +14215,7 @@ window.EVENTS_DATA = {
    ],
    "description": "SONNY GREEN - Los Angeles Soul Blues Legend - in Arcadia!",
    "soldOut": false,
-   "id": 599,
+   "id": 542,
    "shortDesc": "SONNY GREEN - Los Angeles Soul Blues Legend - in Arcadia! — via Eventbrite"
   },
   {
@@ -15605,7 +14238,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "We were recognized as the best open mic in the nation. Don't miss this show hosted by Mason Granger in LA! wanpoetry.com",
    "soldOut": false,
-   "id": 600,
+   "id": 543,
    "shortDesc": "We were recognized as the best open mic in the nation. Don't miss this show hosted by Mason Granger in LA!… — via Eventbrite"
   },
   {
@@ -15630,7 +14263,7 @@ window.EVENTS_DATA = {
    ],
    "description": "Enjoy a special jazz evening with Sharon Marie Cline & The Bad Boys of Jazz. $25 redeemable ticket for food & drinks and table reservation.",
    "soldOut": false,
-   "id": 601,
+   "id": 544,
    "shortDesc": "Enjoy a special jazz evening with Sharon Marie Cline & The Bad Boys of Jazz. $25 redeemable ticket for food &… — via Eventbrite"
   },
   {
@@ -15653,7 +14286,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "The Pack proudly presents one of our all-time best Sketch Comedy teams.",
    "soldOut": false,
-   "id": 602,
+   "id": 545,
    "shortDesc": "The Pack proudly presents one of our all-time best Sketch Comedy teams. — via Eventbrite"
   },
   {
@@ -15676,7 +14309,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Join @twogaymatts for their New Year, Same Us live show! Expect a live podcast recording, interactive moments & more!",
    "soldOut": false,
-   "id": 603,
+   "id": 546,
    "shortDesc": "Join @twogaymatts for their New Year, Same Us live show! Expect a live podcast recording, interactive moments… — via Eventbrite"
   },
   {
@@ -15699,7 +14332,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "The Pack proudly presents one of our all-time best Sketch Comedy teams doing a 1-hour show!",
    "soldOut": false,
-   "id": 604,
+   "id": 547,
    "shortDesc": "The Pack proudly presents one of our all-time best Sketch Comedy teams doing a 1-hour show! — via Eventbrite"
   },
   {
@@ -15722,7 +14355,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Sketch comedy from one of our favorite teams, Pregame!",
    "soldOut": false,
-   "id": 605,
+   "id": 548,
    "shortDesc": "Sketch comedy from one of our favorite teams, Pregame! — via Eventbrite"
   },
   {
@@ -15745,7 +14378,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Catch Better Daze live on Sunday—grab one of the limited free tickets and enjoy the day!",
    "soldOut": false,
-   "id": 606,
+   "id": 549,
    "shortDesc": "Catch Better Daze live on Sunday—grab one of the limited free tickets and enjoy the day! — via Eventbrite"
   },
   {
@@ -15770,7 +14403,7 @@ window.EVENTS_DATA = {
    ],
    "description": "Get ready to celebrate a decade of awesome tunes and good vibes at the ultimate New Year's jam!",
    "soldOut": false,
-   "id": 607,
+   "id": 550,
    "shortDesc": "Get ready to celebrate a decade of awesome tunes and good vibes at the ultimate New Year's jam! — via Eventbrite"
   },
   {
@@ -15795,7 +14428,7 @@ window.EVENTS_DATA = {
    ],
    "description": "The Beatles Abbey Road live/complete and highlights from The Rolling Stones' Hot Rocks w. Bernard Fowler, Laurence Juber. John Jorgenson ++",
    "soldOut": false,
-   "id": 608,
+   "id": 551,
    "shortDesc": "The Beatles Abbey Road live/complete and highlights from The Rolling Stones' Hot Rocks w. Bernard Fowler… — via Eventbrite"
   },
   {
@@ -15818,7 +14451,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "The world premiere of Save Your Life, Melanie Marden’s documentary seventeen years in the making. Walk the red carpet with a VIP ticket.",
    "soldOut": false,
-   "id": 609,
+   "id": 552,
    "shortDesc": "The world premiere of Save Your Life, Melanie Marden’s documentary seventeen years in the making. Walk the… — via Eventbrite"
   },
   {
@@ -15843,7 +14476,7 @@ window.EVENTS_DATA = {
    ],
    "description": "Open Mic event free to the public featuring up & coming music artists, established performing acoustic live music original and cover songs",
    "soldOut": false,
-   "id": 610,
+   "id": 553,
    "shortDesc": "Open Mic event free to the public featuring up & coming music artists, established performing acoustic live… — via Eventbrite"
   },
   {
@@ -15866,7 +14499,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Part sleepover, part game show, part VHS séance. Yell at bad tapes, play chaotic games, win dumb prizes. Stupid fun for nostalgic weirdos.",
    "soldOut": false,
-   "id": 611,
+   "id": 554,
    "shortDesc": "Part sleepover, part game show, part VHS séance. Yell at bad tapes, play chaotic games, win dumb prizes… — via Eventbrite"
   },
   {
@@ -15891,7 +14524,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "K–12 programs",
    "soldOut": false,
-   "id": 612,
+   "id": 555,
    "shortDesc": "K–12 programs at The Nimoy — via CAP UCLA"
   },
   {
@@ -15914,7 +14547,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "The Experience L.A. series takes USC students on trips throughout the city to experience Los Angeles's dynamic cultural landscape firsthand.",
    "soldOut": false,
-   "id": 613,
+   "id": 556,
    "shortDesc": "The Experience L.A. series takes USC students on trips throughout the city to experience Los Angeles's… — via Eventbrite"
   },
   {
@@ -15937,7 +14570,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "True Moments That Stay With Us.",
    "soldOut": false,
-   "id": 614,
+   "id": 557,
    "shortDesc": "True Moments That Stay With Us. — via Eventbrite"
   },
   {
@@ -15960,7 +14593,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "In honor of Rev. Dr. Martin Luther King Jr.",
    "soldOut": false,
-   "id": 615,
+   "id": 558,
    "shortDesc": "In honor of Rev. Dr. Martin Luther King Jr. — via Eventbrite"
   },
   {
@@ -15985,7 +14618,7 @@ window.EVENTS_DATA = {
    ],
    "description": "KID RAMOS with BRIAN TEMPLETON - Two Blues Legends - in Arcadia!",
    "soldOut": false,
-   "id": 616,
+   "id": 559,
    "shortDesc": "KID RAMOS with BRIAN TEMPLETON - Two Blues Legends - in Arcadia! — via Eventbrite"
   },
   {
@@ -16008,7 +14641,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Luke Capasso live the JAXX Theater: doors 7, showtime 7.30",
    "soldOut": false,
-   "id": 617,
+   "id": 560,
    "shortDesc": "Luke Capasso live the JAXX Theater: doors 7, showtime 7.30 — via Eventbrite"
   },
   {
@@ -16035,7 +14668,7 @@ window.EVENTS_DATA = {
    ],
    "description": "Experience Eclectic Fusion live! Enjoy Latin rhythms, swing, funky grooves, and pop jazz at Visionarium on January 16.",
    "soldOut": false,
-   "id": 618,
+   "id": 561,
    "shortDesc": "Experience Eclectic Fusion live! Enjoy Latin rhythms, swing, funky grooves, and pop jazz at Visionarium on… — via Eventbrite"
   },
   {
@@ -16058,7 +14691,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Richard Weiss headlines a night of stand-up at intimate cabaret tables in Hermosa Beach. Only a few dozen seats, so grab yours early!",
    "soldOut": false,
-   "id": 619,
+   "id": 562,
    "shortDesc": "Richard Weiss headlines a night of stand-up at intimate cabaret tables in Hermosa Beach. Only a few dozen… — via Eventbrite"
   },
   {
@@ -16083,7 +14716,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Live performance",
    "soldOut": false,
-   "id": 620,
+   "id": 563,
    "shortDesc": "Live performance at The Nimoy — via CAP UCLA"
   },
   {
@@ -16106,7 +14739,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Catch us at the Illusion Magic Lounge theater in downtown Santa Monica featuring Burlesque, Aerial, Singing, Group Dances, & more",
    "soldOut": false,
-   "id": 621,
+   "id": 564,
    "shortDesc": "Catch us at the Illusion Magic Lounge theater in downtown Santa Monica featuring Burlesque, Aerial, Singing… — via Eventbrite"
   },
   {
@@ -16129,7 +14762,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Luke Capasso Live at the Jaxx Theatre doors 9.45, showtime 10.15",
    "soldOut": false,
-   "id": 622,
+   "id": 565,
    "shortDesc": "Luke Capasso Live at the Jaxx Theatre doors 9.45, showtime 10.15 — via Eventbrite"
   },
   {
@@ -16154,7 +14787,7 @@ window.EVENTS_DATA = {
    ],
    "description": "Get ready to rock out to 80s hits with 61 Candles—an in-person night of big hair, great tunes, and dancing! 21 and up only please",
    "soldOut": false,
-   "id": 623,
+   "id": 566,
    "shortDesc": "Get ready to rock out to 80s hits with 61 Candles—an in-person night of big hair, great tunes, and dancing!… — via Eventbrite"
   },
   {
@@ -16177,7 +14810,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Concert Share 2027: Bringing music lovers together for epic live jams and unforgettable vibes!",
    "soldOut": false,
-   "id": 624,
+   "id": 567,
    "shortDesc": "Concert Share 2027: Bringing music lovers together for epic live jams and unforgettable vibes! — via Eventbrite"
   },
   {
@@ -16200,7 +14833,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Malcolm Cills & Friends is bringing the funny from every angle. Expect surprising moments and a lineup ready to shake up your night.",
    "soldOut": false,
-   "id": 625,
+   "id": 568,
    "shortDesc": "Malcolm Cills & Friends is bringing the funny from every angle. Expect surprising moments and a lineup ready… — via Eventbrite"
   },
   {
@@ -16223,7 +14856,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Join a special a behind-the-scenes conversation of Meow Wolf’s newest Los Angeles installation filled with whimsy and mystery.",
    "soldOut": false,
-   "id": 626,
+   "id": 569,
    "shortDesc": "Join a special a behind-the-scenes conversation of Meow Wolf’s newest Los Angeles installation filled with… — via Eventbrite"
   },
   {
@@ -16248,7 +14881,7 @@ window.EVENTS_DATA = {
    ],
    "description": "Acclaimed jazz pianist, Michael Ragonese presents his advanced students to the Birds' stage for a night of burning JAZZ.",
    "soldOut": false,
-   "id": 627,
+   "id": 570,
    "shortDesc": "Acclaimed jazz pianist, Michael Ragonese presents his advanced students to the Birds' stage for a night of… — via Eventbrite"
   },
   {
@@ -16271,7 +14904,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "We’re thrilled to welcome Astghik Martirosyan to Motivo on Friday, January 22nd for a very special concert.",
    "soldOut": false,
-   "id": 628,
+   "id": 571,
    "shortDesc": "We’re thrilled to welcome Astghik Martirosyan to Motivo on Friday, January 22nd for a very special concert. — via Eventbrite"
   },
   {
@@ -16294,7 +14927,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "YOU'RE INVITED TO THE COOKOUT! A night filled with laughter, music, and good energy back-to-back with Hot Coffee and Series Finale!",
    "soldOut": false,
-   "id": 629,
+   "id": 572,
    "shortDesc": "YOU'RE INVITED TO THE COOKOUT! A night filled with laughter, music, and good energy back-to-back with Hot… — via Eventbrite"
   },
   {
@@ -16319,7 +14952,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Live performance",
    "soldOut": false,
-   "id": 630,
+   "id": 573,
    "shortDesc": "Live performance at The Nimoy — via CAP UCLA"
   },
   {
@@ -16345,7 +14978,7 @@ window.EVENTS_DATA = {
    ],
    "description": "ERIC JOHANSON - Rising Blues-Rock Great From Louisiana! - in Arcadia!",
    "soldOut": false,
-   "id": 631,
+   "id": 574,
    "shortDesc": "ERIC JOHANSON - Rising Blues-Rock Great From Louisiana! - in Arcadia! — via Eventbrite"
   },
   {
@@ -16370,7 +15003,7 @@ window.EVENTS_DATA = {
    ],
    "description": "APAC Presents: Dan Olivo & His lil BIG Band performing timeless jazz, swing & Great American Songbook classics. Free admission.",
    "soldOut": false,
-   "id": 632,
+   "id": 575,
    "shortDesc": "APAC Presents: Dan Olivo & His lil BIG Band performing timeless jazz, swing & Great American Songbook… — via Eventbrite"
   },
   {
@@ -16395,7 +15028,7 @@ window.EVENTS_DATA = {
    ],
    "description": "Sing along to Taylor Swift’s biggest hits at this fun, all-ages tribute show—under-18s must attend with a parent or guardian!",
    "soldOut": false,
-   "id": 633,
+   "id": 576,
    "shortDesc": "Sing along to Taylor Swift’s biggest hits at this fun, all-ages tribute show—under-18s must attend with a… — via Eventbrite"
   },
   {
@@ -16418,7 +15051,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "A night of storytelling and stand-up comedy, live on stage in West LA",
    "soldOut": false,
-   "id": 634,
+   "id": 577,
    "shortDesc": "A night of storytelling and stand-up comedy, live on stage in West LA — via Eventbrite"
   },
   {
@@ -16441,7 +15074,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "You’ll laugh. You’ll cry. You might poop your pants. Either way, we’ve got you covered.",
    "soldOut": false,
-   "id": 635,
+   "id": 578,
    "shortDesc": "You’ll laugh. You’ll cry. You might poop your pants. Either way, we’ve got you covered. — via Eventbrite"
   },
   {
@@ -16466,7 +15099,7 @@ window.EVENTS_DATA = {
    ],
    "description": "Black Metal invasion at Slipper Clutch",
    "soldOut": false,
-   "id": 636,
+   "id": 579,
    "shortDesc": "Black Metal invasion at Slipper Clutch — via Eventbrite"
   },
   {
@@ -16489,7 +15122,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "An Evening of Music and Comedy About Motherhood",
    "soldOut": false,
-   "id": 637,
+   "id": 580,
    "shortDesc": "An Evening of Music and Comedy About Motherhood — via Eventbrite"
   },
   {
@@ -16512,7 +15145,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Emmy Award Winner/Impressionist Chi Chi Rones! Liza! Cher! GAGA! Jennifer Coolidge!! Shirley Bassey! Billie Holiday! Judy Garland and more!",
    "soldOut": false,
-   "id": 638,
+   "id": 581,
    "shortDesc": "Emmy Award Winner/Impressionist Chi Chi Rones! Liza! Cher! GAGA! Jennifer Coolidge!! Shirley Bassey! Billie… — via Eventbrite"
   },
   {
@@ -16537,7 +15170,7 @@ window.EVENTS_DATA = {
    ],
    "description": "Enjoy live jazz with Elliott Caine, Italian food, and drinks at Visionarium every fourth Thursday of the month!",
    "soldOut": false,
-   "id": 639,
+   "id": 582,
    "shortDesc": "Enjoy live jazz with Elliott Caine, Italian food, and drinks at Visionarium every fourth Thursday of the… — via Eventbrite"
   },
   {
@@ -16560,7 +15193,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Get ready for a night full of laughs and surprises you didn’t see coming!",
    "soldOut": false,
-   "id": 640,
+   "id": 583,
    "shortDesc": "Get ready for a night full of laughs and surprises you didn’t see coming! — via Eventbrite"
   },
   {
@@ -16586,7 +15219,7 @@ window.EVENTS_DATA = {
    ],
    "description": "Experience B. Able live at Visionarium with an inspiring blend of Hip-Hop, R&B, and Jazz! Redeemable Tickets!",
    "soldOut": false,
-   "id": 641,
+   "id": 584,
    "shortDesc": "Experience B. Able live at Visionarium with an inspiring blend of Hip-Hop, R&B, and Jazz! Redeemable Tickets! — via Eventbrite"
   },
   {
@@ -16609,7 +15242,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Showcasing the talents of students in beginning, intermediate, and advanced theatre. Enjoy a night of intimate theatre of songs and scenes.",
    "soldOut": false,
-   "id": 642,
+   "id": 585,
    "shortDesc": "Showcasing the talents of students in beginning, intermediate, and advanced theatre. Enjoy a night of… — via Eventbrite"
   },
   {
@@ -16634,7 +15267,7 @@ window.EVENTS_DATA = {
    ],
    "description": "Celebrate years of unforgettable dance nights with Jerk the DJ spinning the tunes in person!",
    "soldOut": false,
-   "id": 643,
+   "id": 586,
    "shortDesc": "Celebrate years of unforgettable dance nights with Jerk the DJ spinning the tunes in person! — via Eventbrite"
   },
   {
@@ -16657,7 +15290,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "A screening of John Waters' cult classic Polyester (1981) the way audiences first encountered it—with Odorama!",
    "soldOut": false,
-   "id": 644,
+   "id": 587,
    "shortDesc": "A screening of John Waters' cult classic Polyester (1981) the way audiences first encountered it—with Odorama! — via Eventbrite"
   },
   {
@@ -16680,7 +15313,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Attend a guided tour of 3 L.A. community spaces designed by Paul R. Williams, the first Black architect licensed west of the Mississippi.",
    "soldOut": false,
-   "id": 645,
+   "id": 588,
    "shortDesc": "Attend a guided tour of 3 L.A. community spaces designed by Paul R. Williams, the first Black architect… — via Eventbrite"
   },
   {
@@ -16703,7 +15336,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Guided tour of Are Connected: Highlights From the USC Pacific Asia Museum Himalayan Collection",
    "soldOut": false,
-   "id": 646,
+   "id": 589,
    "shortDesc": "Guided tour of Are Connected: Highlights From the USC Pacific Asia Museum Himalayan Collection — via Eventbrite"
   },
   {
@@ -16726,7 +15359,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Join us for an enchanting evening of musical masterpieces with our acclaimed orchestra and featured soloists from Vineyard Touring Opera.",
    "soldOut": false,
-   "id": 647,
+   "id": 590,
    "shortDesc": "Join us for an enchanting evening of musical masterpieces with our acclaimed orchestra and featured soloists… — via Eventbrite"
   },
   {
@@ -16752,7 +15385,7 @@ window.EVENTS_DATA = {
    ],
    "description": "Get ready for an unforgettable night of live music as Cowboy Lunchbox returns to Visionarium in South Pasadena!",
    "soldOut": false,
-   "id": 648,
+   "id": 591,
    "shortDesc": "Get ready for an unforgettable night of live music as Cowboy Lunchbox returns to Visionarium in South… — via Eventbrite"
   },
   {
@@ -16775,7 +15408,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Local dance companies and international dance films unite in this one night only dance show.",
    "soldOut": false,
-   "id": 649,
+   "id": 592,
    "shortDesc": "Local dance companies and international dance films unite in this one night only dance show. — via Eventbrite"
   },
   {
@@ -16801,7 +15434,7 @@ window.EVENTS_DATA = {
    ],
    "description": "Enjoy an evening of songs and some silliness at Kulak's Woodshed with Dean Friedman's (3 days before) 'Groundhog's Day Concert' !",
    "soldOut": false,
-   "id": 650,
+   "id": 593,
    "shortDesc": "Enjoy an evening of songs and some silliness at Kulak's Woodshed with Dean Friedman's (3 days before)… — via Eventbrite"
   },
   {
@@ -16826,7 +15459,7 @@ window.EVENTS_DATA = {
    ],
    "description": "L.A.vation brings U2’s biggest hits to life with an electrifying in-person tribute you won’t want to miss! 21 and up only please",
    "soldOut": false,
-   "id": 651,
+   "id": 594,
    "shortDesc": "L.A.vation brings U2’s biggest hits to life with an electrifying in-person tribute you won’t want to miss! 21… — via Eventbrite"
   },
   {
@@ -16851,7 +15484,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Live performance",
    "soldOut": false,
-   "id": 652,
+   "id": 595,
    "shortDesc": "Live performance at Freud Playhouse — via CAP UCLA"
   },
   {
@@ -16876,7 +15509,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "K–12 programs",
    "soldOut": false,
-   "id": 653,
+   "id": 596,
    "shortDesc": "K–12 programs at Freud Playhouse — via CAP UCLA"
   },
   {
@@ -16901,7 +15534,7 @@ window.EVENTS_DATA = {
    ],
    "description": "Join us for an unforgettable evening of live jazz as Robert Kyle and Riner Scivally return to Visionarium!",
    "soldOut": false,
-   "id": 654,
+   "id": 597,
    "shortDesc": "Join us for an unforgettable evening of live jazz as Robert Kyle and Riner Scivally return to Visionarium! — via Eventbrite"
   },
   {
@@ -16928,7 +15561,7 @@ window.EVENTS_DATA = {
    ],
    "description": "Join floodlit as we support Heal the Hurt, Cultist, and Small Voice! Limited, special priced tix just for our peeps! Set time is 7pm!",
    "soldOut": false,
-   "id": 655,
+   "id": 598,
    "shortDesc": "Join floodlit as we support Heal the Hurt, Cultist, and Small Voice! Limited, special priced tix just for our… — via Eventbrite"
   },
   {
@@ -16951,7 +15584,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "A playful father-and-son performance celebrating the absurd, the useless, and the poetic pleasures of everyday life through humor and word.",
    "soldOut": false,
-   "id": 656,
+   "id": 599,
    "shortDesc": "A playful father-and-son performance celebrating the absurd, the useless, and the poetic pleasures of… — via Eventbrite"
   },
   {
@@ -16976,7 +15609,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Live performance",
    "soldOut": false,
-   "id": 657,
+   "id": 600,
    "shortDesc": "Live performance at Freud Playhouse — via CAP UCLA"
   },
   {
@@ -17002,7 +15635,7 @@ window.EVENTS_DATA = {
    ],
    "description": "\"a little pop twist on a traditional folk/Americana sound\"",
    "soldOut": false,
-   "id": 658,
+   "id": 601,
    "shortDesc": "\"a little pop twist on a traditional folk/Americana sound\" — via Eventbrite"
   },
   {
@@ -17027,7 +15660,7 @@ window.EVENTS_DATA = {
    ],
    "description": "FIRST SATURDAYS LINE DANCE BRUNCH RETURNS @thekidponyboy",
    "soldOut": false,
-   "id": 659,
+   "id": 602,
    "shortDesc": "FIRST SATURDAYS LINE DANCE BRUNCH RETURNS @thekidponyboy — via Eventbrite"
   },
   {
@@ -17052,7 +15685,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "K–12 programs",
    "soldOut": false,
-   "id": 660,
+   "id": 603,
    "shortDesc": "K–12 programs at The Nimoy — via CAP UCLA"
   },
   {
@@ -17077,7 +15710,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Live performance",
    "soldOut": false,
-   "id": 661,
+   "id": 604,
    "shortDesc": "Live performance at The Nimoy — via CAP UCLA"
   },
   {
@@ -17102,7 +15735,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Live performance",
    "soldOut": false,
-   "id": 662,
+   "id": 605,
    "shortDesc": "Live performance at The Nimoy — via CAP UCLA"
   },
   {
@@ -17125,7 +15758,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "An authentic burlesque cabaret show featuring LA's best and most notable burlesque performers set in an intimate speakeasy!",
    "soldOut": false,
-   "id": 663,
+   "id": 606,
    "shortDesc": "An authentic burlesque cabaret show featuring LA's best and most notable burlesque performers set in an… — via Eventbrite"
   },
   {
@@ -17150,7 +15783,7 @@ window.EVENTS_DATA = {
    ],
    "description": "ROB49 LIVE @ THE GLOBE THEATER",
    "soldOut": false,
-   "id": 664,
+   "id": 607,
    "shortDesc": "ROB49 LIVE @ THE GLOBE THEATER — via Eventbrite"
   },
   {
@@ -17175,7 +15808,7 @@ window.EVENTS_DATA = {
    ],
    "description": "ROB49 performs live at the Globe Theatre in DTLA on Saturday, October 24 for a full concert at one of LA’s biggest Halloween events.",
    "soldOut": false,
-   "id": 665,
+   "id": 608,
    "shortDesc": "ROB49 performs live at the Globe Theatre in DTLA on Saturday, October 24 for a full concert at one of LA’s… — via Eventbrite"
   },
   {
@@ -17200,7 +15833,7 @@ window.EVENTS_DATA = {
    ],
    "description": "Experience another spectacular night of live jazz as RC & Noir return to Visionarium Live Italian!",
    "soldOut": false,
-   "id": 666,
+   "id": 609,
    "shortDesc": "Experience another spectacular night of live jazz as RC & Noir return to Visionarium Live Italian! — via Eventbrite"
   },
   {
@@ -17225,7 +15858,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Live performance",
    "soldOut": false,
-   "id": 667,
+   "id": 610,
    "shortDesc": "Live performance at The Nimoy — via CAP UCLA"
   },
   {
@@ -17250,7 +15883,7 @@ window.EVENTS_DATA = {
    ],
    "description": "Internationally acclaimed pianist Nadejda Vlaeva brings her Fire, Fate and Forgotten Worlds Concert to the stage in NoHo",
    "soldOut": false,
-   "id": 668,
+   "id": 611,
    "shortDesc": "Internationally acclaimed pianist Nadejda Vlaeva brings her Fire, Fate and Forgotten Worlds Concert to the… — via Eventbrite"
   },
   {
@@ -17277,7 +15910,7 @@ window.EVENTS_DATA = {
    ],
    "description": "Experience the return of Catatonic to Visionarium for an unforgettable night of original jazz fusion, funk, Latin, and rock!",
    "soldOut": false,
-   "id": 669,
+   "id": 612,
    "shortDesc": "Experience the return of Catatonic to Visionarium for an unforgettable night of original jazz fusion, funk… — via Eventbrite"
   },
   {
@@ -17302,7 +15935,7 @@ window.EVENTS_DATA = {
    ],
    "description": "It's a unique project created by 70s music lovers in jukebox format! Only you decide which song is next!",
    "soldOut": false,
-   "id": 670,
+   "id": 613,
    "shortDesc": "It's a unique project created by 70s music lovers in jukebox format! Only you decide which song is next! — via Eventbrite"
   },
   {
@@ -17327,7 +15960,7 @@ window.EVENTS_DATA = {
    ],
    "description": "APAC Presents: Webern Quartet live in concert. Enjoy an evening of chamber music plus complimentary gourmet food tastings.",
    "soldOut": false,
-   "id": 671,
+   "id": 614,
    "shortDesc": "APAC Presents: Webern Quartet live in concert. Enjoy an evening of chamber music plus complimentary gourmet… — via Eventbrite"
   },
   {
@@ -17352,7 +15985,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Live performance",
    "soldOut": false,
-   "id": 672,
+   "id": 615,
    "shortDesc": "Live performance at Royce Hall — via CAP UCLA"
   },
   {
@@ -17377,7 +16010,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Live performance",
    "soldOut": false,
-   "id": 673,
+   "id": 616,
    "shortDesc": "Live performance at The Nimoy — via CAP UCLA"
   },
   {
@@ -17400,7 +16033,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "The TASTE AWARDS, the premier awards celebrating the year's best in Food, Fashion, and Lifestyle programs on TV, Film, Online and Streaming",
    "soldOut": false,
-   "id": 674,
+   "id": 617,
    "shortDesc": "The TASTE AWARDS, the premier awards celebrating the year's best in Food, Fashion, and Lifestyle programs on… — via Eventbrite"
   },
   {
@@ -17425,7 +16058,7 @@ window.EVENTS_DATA = {
    ],
    "description": "LUH TYLER @ THE GLOBE THEATER",
    "soldOut": false,
-   "id": 675,
+   "id": 618,
    "shortDesc": "LUH TYLER @ THE GLOBE THEATER — via Eventbrite"
   },
   {
@@ -17450,7 +16083,7 @@ window.EVENTS_DATA = {
    ],
    "description": "Luh Tyler performing live at the Globe Theatre Saturday, March 6",
    "soldOut": false,
-   "id": 676,
+   "id": 619,
    "shortDesc": "Luh Tyler performing live at the Globe Theatre Saturday, March 6 — via Eventbrite"
   },
   {
@@ -17473,7 +16106,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Arcadia Stage Theatre Company proudly presents this unforgettable journey to Hadestown (Teen Edition) where a song can change your fate.",
    "soldOut": false,
-   "id": 677,
+   "id": 620,
    "shortDesc": "Arcadia Stage Theatre Company proudly presents this unforgettable journey to Hadestown (Teen Edition) where a… — via Eventbrite"
   },
   {
@@ -17498,7 +16131,7 @@ window.EVENTS_DATA = {
    ],
    "description": "Get ready for an incredible night of live music as Miz C Productions brings together seven killer bands for one seriously impressive lineup!",
    "soldOut": false,
-   "id": 678,
+   "id": 621,
    "shortDesc": "Get ready for an incredible night of live music as Miz C Productions brings together seven killer bands for… — via Eventbrite"
   },
   {
@@ -17521,7 +16154,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Arcadia Stage Theatre Company proudly presents this unforgettable journey to Hadestown (Teen Edition) where a song can change your fate.",
    "soldOut": false,
-   "id": 679,
+   "id": 622,
    "shortDesc": "Arcadia Stage Theatre Company proudly presents this unforgettable journey to Hadestown (Teen Edition) where a… — via Eventbrite"
   },
   {
@@ -17546,7 +16179,7 @@ window.EVENTS_DATA = {
    ],
    "description": "After 5 years, Giorgos Tsalikis returns to the west coast for an unforgettable night of Greek Music and entertainment",
    "soldOut": false,
-   "id": 680,
+   "id": 623,
    "shortDesc": "After 5 years, Giorgos Tsalikis returns to the west coast for an unforgettable night of Greek Music and… — via Eventbrite"
   },
   {
@@ -17571,7 +16204,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Live performance",
    "soldOut": false,
-   "id": 681,
+   "id": 624,
    "shortDesc": "Live performance at The Nimoy — via CAP UCLA"
   },
   {
@@ -17594,7 +16227,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "“Centering Creativity as a Means for Collective Healing and Radical Imagination\"",
    "soldOut": false,
-   "id": 682,
+   "id": 625,
    "shortDesc": "“Centering Creativity as a Means for Collective Healing and Radical Imagination\" — via Eventbrite"
   },
   {
@@ -17619,7 +16252,7 @@ window.EVENTS_DATA = {
    ],
    "description": "APAC Presents: pianist Brendan White performing Bach, Gershwin, Scriabin & more. Free admission with gourmet food tastings.",
    "soldOut": false,
-   "id": 683,
+   "id": 626,
    "shortDesc": "APAC Presents: pianist Brendan White performing Bach, Gershwin, Scriabin & more. Free admission with gourmet… — via Eventbrite"
   },
   {
@@ -17644,7 +16277,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Live performance",
    "soldOut": false,
-   "id": 684,
+   "id": 627,
    "shortDesc": "Live performance at The Nimoy — via CAP UCLA"
   },
   {
@@ -17669,7 +16302,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Live performance",
    "soldOut": false,
-   "id": 685,
+   "id": 628,
    "shortDesc": "Live performance at The Nimoy — via CAP UCLA"
   },
   {
@@ -17694,7 +16327,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "K–12 programs",
    "soldOut": false,
-   "id": 686,
+   "id": 629,
    "shortDesc": "K–12 programs — via CAP UCLA"
   },
   {
@@ -17717,7 +16350,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "See the Drama students perform their DTASC (Drama Teachers Association of Southern California) competition performances!",
    "soldOut": false,
-   "id": 687,
+   "id": 630,
    "shortDesc": "See the Drama students perform their DTASC (Drama Teachers Association of Southern California) competition… — via Eventbrite"
   },
   {
@@ -17742,7 +16375,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Live performance",
    "soldOut": false,
-   "id": 688,
+   "id": 631,
    "shortDesc": "Live performance at The Nimoy — via CAP UCLA"
   },
   {
@@ -17768,7 +16401,7 @@ window.EVENTS_DATA = {
    ],
    "description": "APAC Presents: The South Pasadena Transit Authority live in concert. Free admission including gourmet food tastings.",
    "soldOut": false,
-   "id": 689,
+   "id": 632,
    "shortDesc": "APAC Presents: The South Pasadena Transit Authority live in concert. Free admission including gourmet food… — via Eventbrite"
   },
   {
@@ -17793,7 +16426,7 @@ window.EVENTS_DATA = {
    ],
    "description": "Join us for an unforgettable evening of the iconic music of the legendary composer John Williams.",
    "soldOut": false,
-   "id": 690,
+   "id": 633,
    "shortDesc": "Join us for an unforgettable evening of the iconic music of the legendary composer John Williams. — via Eventbrite"
   },
   {
@@ -17818,7 +16451,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Live performance",
    "soldOut": false,
-   "id": 691,
+   "id": 634,
    "shortDesc": "Live performance at The Nimoy — via CAP UCLA"
   },
   {
@@ -17841,7 +16474,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Intermediate Theatre performs a tale set in the Smoky Mountains that tells of the love between \"witch boy\" John and the mortal Barbara Allen",
    "soldOut": false,
-   "id": 692,
+   "id": 635,
    "shortDesc": "Intermediate Theatre performs a tale set in the Smoky Mountains that tells of the love between \"witch boy\"… — via Eventbrite"
   },
   {
@@ -17864,7 +16497,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Cinema’s symphonic power takes center stage, from Korngold’s luminous Violin Concerto to iconic Hollywood scores.",
    "soldOut": false,
-   "id": 693,
+   "id": 636,
    "shortDesc": "Cinema’s symphonic power takes center stage, from Korngold’s luminous Violin Concerto to iconic Hollywood… — via Eventbrite"
   },
   {
@@ -17889,7 +16522,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Live performance",
    "soldOut": false,
-   "id": 694,
+   "id": 637,
    "shortDesc": "Live performance at The Nimoy — via CAP UCLA"
   },
   {
@@ -17912,7 +16545,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Get ready for an electrifying night as The Lyris Quartet lights up the stage in NoHo with their Edge of Expression concert!",
    "soldOut": false,
-   "id": 695,
+   "id": 638,
    "shortDesc": "Get ready for an electrifying night as The Lyris Quartet lights up the stage in NoHo with their Edge of… — via Eventbrite"
   },
   {
@@ -17937,7 +16570,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Live performance",
    "soldOut": false,
-   "id": 696,
+   "id": 639,
    "shortDesc": "Live performance at The Nimoy — via CAP UCLA"
   },
   {
@@ -17962,7 +16595,7 @@ window.EVENTS_DATA = {
    ],
    "description": "APAC Presents: Isabel Smith & Strada Swing live in concert. Enjoy swing and jazz plus complimentary gourmet food tastings.",
    "soldOut": false,
-   "id": 697,
+   "id": 640,
    "shortDesc": "APAC Presents: Isabel Smith & Strada Swing live in concert. Enjoy swing and jazz plus complimentary gourmet… — via Eventbrite"
   },
   {
@@ -17985,7 +16618,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Join us for the One Act Play Festival, a fun-filled evening featuring two one-act plays with music",
    "soldOut": false,
-   "id": 698,
+   "id": 641,
    "shortDesc": "Join us for the One Act Play Festival, a fun-filled evening featuring two one-act plays with music — via Eventbrite"
   },
   {
@@ -18008,7 +16641,7 @@ window.EVENTS_DATA = {
    "genres": [],
    "description": "Pack a picnic with friends/family and enjoy an enchanting evening of orchestral music under the stars at Bellflower Caruthers Park!",
    "soldOut": false,
-   "id": 699,
+   "id": 642,
    "shortDesc": "Pack a picnic with friends/family and enjoy an enchanting evening of orchestral music under the stars at… — via Eventbrite"
   }
  ]
